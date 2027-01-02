@@ -1,0 +1,540 @@
+{
+"checked": "2026-12-30",
+"schools": {
+"175342": {
+"u": "https://www.alcorn.edu/offices/finance-and-administration/human-resources-management/sec/"
+},
+"161767": {
+"u": "https://www.aacc.edu/costs-and-paying/credit-costs-and-payment/financial-aid-and-scholarships/student-employment-programs/",
+"on": "the career portal",
+"fafsa": 1
+},
+"231420": {
+"u": "https://www.averett.edu/financial-aid/apply-for-financial-aid/federal-work-study-fws/",
+"h": 20
+},
+"102030": {
+"u": "https://www.bishop.edu/financial-aid/student-employment/",
+"fafsa": 1
+},
+"231536": {
+"u": "https://www.brcc.edu/financial-aid/work-study/",
+"fafsa": 1
+},
+"237215": {
+"u": "https://bluefieldstate.edu/student-affairs/careers/campus-student-jobs/",
+"pay": "$11 an hour"
+},
+"231554": {
+"u": "https://www.bluefield.edu/employment/student-job-board/"
+},
+"162007": {
+"u": "https://bowiestate.edu/admissions-and-aid/financial-aid/federal-college-work-study-positions.php"
+},
+"231581": {
+"u": "https://www.bridgewater.edu/careers/student-employment-positions/",
+"on": "Handshake"
+},
+"232450": {
+"u": "https://www.brightpoint.edu/services/career-services/jobs-internships/",
+"on": "Handshake",
+"any": 1
+},
+"231697": {
+"u": "https://centralvirginia.edu/work-study-program",
+"pay": "$13.75 an hour",
+"fafsa": 1
+},
+"211608": {
+"u": "https://cheyney.edu/campus-experience/employment-opportunities/"
+},
+"231712": {
+"u": "https://cnu.edu/financialaid/types/workstudy/",
+"h": 20,
+"fafsa": 1
+},
+"175519": {
+"u": "https://www.coahomacc.edu/student-life/services/student-employment/index.html",
+"fafsa": 1
+},
+"162122": {
+"u": "https://www.csmd.edu/costs-aid/scholarships-financial-aid/work-study/index.html"
+},
+"434672": {
+"u": "https://www.ccbcmd.edu/Paying-for-College/Financial-Aid/Federal-Work-Study/index.html",
+"h": 15,
+"fafsa": 1
+},
+"231882": {
+"u": "https://danville.edu/federal-work-study-fws-program",
+"fafsa": 1
+},
+"232043": {
+"u": "https://emu.edu/financial-aid/work-study/",
+"fafsa": 1
+},
+"232052": {
+"u": "https://es.vccs.edu/admissions/financial-aid/federal-work-study/",
+"fafsa": 1
+},
+"198543": {
+"u": "https://www.uncfsu.edu/faculty-and-staff/departments-and-offices/office-of-scholarships-and-financial-aid/federal-work-study-program",
+"h": 10,
+"fafsa": 1
+},
+"232089": {
+"u": "https://www.ferrum.edu/academics/career-services/",
+"on": "Handshake"
+},
+"220181": {
+"u": "https://www.fisk.edu/office-of-financial-aid/federal-work-study/",
+"pay": "$10 an hour",
+"fafsa": 1
+},
+"162584": {
+"u": "https://frostburg.edu/admissions-and-cost/financial-aid/types-of-aid/work-study.php",
+"h": 20,
+"on": "Handshake",
+"fafsa": 1
+},
+"131496": {
+"u": "https://finaid.georgetown.edu/financial-resources/student-employment/",
+"any": 1
+},
+"130989": {
+"u": "https://www.gbc.edu/admissions-aid/financial-aid/federal-work-study/",
+"on": "Handshake",
+"fafsa": 1
+},
+"162654": {
+"u": "https://www.goucher.edu/career-education-office/student-employment",
+"h": 20,
+"on": "Handshake",
+"fafsa": 1
+},
+"162690": {
+"u": "https://www.hagerstowncc.edu/federal-work-study"
+},
+"232256": {
+"u": "https://www.hsc.edu/admission-and-financial-aid/financial-aid/types-of-aid/employment-and-work-study",
+"any": 1
+},
+"162706": {
+"u": "https://www.harford.edu/admissions/financial-aid/types/federal-work-study.php",
+"fafsa": 1
+},
+"232308": {
+"u": "https://www.hollins.edu/admission-aid/financial-aid/student-employment/",
+"h": 20,
+"any": 1
+},
+"162760": {
+"u": "https://www.hood.edu/admission-aid/financial-aid/types-financial-aid/federal-work-study",
+"h": 11,
+"on": "Handshake",
+"fafsa": 1
+},
+"162779": {
+"u": "https://howardcc.edu/admissions-aid/pay-for-college/financial-aid/student-employment-program/",
+"on": "the school’s job site",
+"fafsa": 1
+},
+"483780": {
+"u": "https://wust.edu/on-campus-employment",
+"h": 20
+},
+"232414": {
+"u": "https://www.reynolds.edu/pay_for_college/financial_aid/work_study.html",
+"pay": "$14 an hour",
+"fafsa": 1
+},
+"175856": {
+"u": "https://www.jsums.edu/financialaid/federal-work-study/",
+"fafsa": 1
+},
+"232423": {
+"u": "https://www.jmu.edu/student-employment/index.shtml"
+},
+"157058": {
+"u": "https://kysu.edu/finance-and-administration/financial-aid/federal-work-study/index.php",
+"fafsa": 1
+},
+"207209": {
+"u": "https://langston.edu/student-experience/students-services/student-employment/"
+},
+"232566": {
+"u": "https://www.longwood.edu/offices/student-employment/",
+"on": "Handshake",
+"fafsa": 1
+},
+"163046": {
+"u": "https://www.loyola.edu/department/financial-aid/undergraduate/programs/student-employment/",
+"pay": "$15 an hour",
+"h": 20,
+"on": "Handshake",
+"fafsa": 1
+},
+"232706": {
+"u": "https://marymount.edu/admissions/financial-aid/types-of-aid/on-campus-employment-for-students/",
+"h": 20,
+"on": "Handshake",
+"any": 1
+},
+"163426": {
+"u": "https://www.montgomerycollege.edu/life-at-mc/student-career-and-employment-services/index.html"
+},
+"140553": {
+"u": "https://morehouse.edu/aid/financial-aid/work-study",
+"pay": "$6 to $12 an hour",
+"h": 20,
+"on": "the school’s job site",
+"fafsa": 1
+},
+"163453": {
+"u": "https://www.morgan.edu/university-student-center/student-employment"
+},
+"218399": {
+"u": "https://www.morris.edu/aid/financial-aid-scholarships/work-study/",
+"fafsa": 1
+},
+"232867": {
+"u": "https://www.nr.edu/fa/workstudy.php",
+"fafsa": 1
+},
+"232937": {
+"u": "https://www.nsu.edu/Campus-Life/Student-Organizations-and-Activities/Student-Center/Work-Study",
+"h": 20
+},
+"199102": {
+"u": "https://www.ncat.edu/admissions/financial-aid/types-of-aid/federal-work-study/index.php",
+"pay": "$9 an hour on campus",
+"fafsa": 1
+},
+"232946": {
+"u": "https://nvcc.studentemployment.ngwebsolutions.com/JobX_FindAJob.aspx",
+"on": "the student job site"
+},
+"163578": {
+"u": "https://ndm.edu/financial-aid/federal-work-study/",
+"fafsa": 1
+},
+"232982": {
+"u": "https://www.odu.edu/career-leadership/experience",
+"on": "Handshake",
+"fafsa": 1
+},
+"233037": {
+"u": "https://www.pdc.edu/financial-aid/work-study"
+},
+"233295": {
+"u": "https://www.rmc.edu/admissions-and-aid/tuition-and-aid/student-employment/",
+"h": 20,
+"on": "the career portal"
+},
+"231651": {
+"u": "https://www.regent.edu/tuition-aid/financial-aid/student-employment/"
+},
+"233338": {
+"u": "https://www.rbc.edu/student-employment/"
+},
+"140960": {
+"u": "https://savannahstate.edu/financial-aid/types-of-aid/work-study-programs/",
+"pay": "$8 an hour",
+"h": 19,
+"fafsa": 1
+},
+"160621": {
+"u": "https://www.subr.edu/page/financial-aid-20242025-federal-work-study",
+"pay": "$10 an hour",
+"h": 20,
+"on": "the student job site"
+},
+"160630": {
+"u": "https://www.suno.edu/page/federal-work-study-program",
+"pay": "From $10 an hour",
+"h": 20,
+"fafsa": 1
+},
+"160649": {
+"u": "https://www.susla.edu/page/work-study",
+"on": "the student job site"
+},
+"233639": {
+"u": "https://docs.google.com/spreadsheets/d/1IufAkH0otEnnTANkftkGHaUeuj3EaLwkq7ud3anAqQs/edit?gid=0",
+"pay": "$12.77 an hour"
+},
+"228486": {
+"u": "https://www.swcc.edu/work-study.html",
+"h": 20,
+"fafsa": 1
+},
+"141060": {
+"u": "https://www.spelman.edu/career-planning-and-development/services/on-campus-employment.html",
+"on": "the student job site"
+},
+"227854": {
+"u": "https://www.alamo.edu/admission--aid/paying-for-college/financial-aid/types-of-aid/work-study/",
+"pay": "$17.12 an hour",
+"h": 19,
+"fafsa": 1
+},
+"164173": {
+"u": "https://www.stevenson.edu/admissions-aid/scholarships-financial-aid/types-of-aid/work-study/",
+"on": "the school’s job site",
+"fafsa": 1
+},
+"228884": {
+"u": "https://texascollege.edu/work-study-request",
+"pay": "$13 an hour",
+"h": 20,
+"fafsa": 1
+},
+"229063": {
+"u": "https://tsu.edu/admissions/financial-aid/work-study/faqs.php",
+"h": 20,
+"fafsa": 1
+},
+"131283": {
+"u": "https://success.catholic.edu/current-students/student-employment/index.html",
+"h": 19
+},
+"164076": {
+"u": "https://www.towson.edu/careercenter/campus-jobs/",
+"on": "Handshake"
+},
+"131876": {
+"u": "https://www2.trinitydc.edu/hr/student-employment/",
+"pay": "From $18.40 an hour",
+"h": 15
+},
+"106412": {
+"u": "https://uapb.edu/administration/division-of-enrollment-management-and-student-success/office-of-student-financial-aid/work-study/",
+"pay": "$11 an hour",
+"h": 20,
+"on": "Workday",
+"fafsa": 1
+},
+"130943": {
+"u": "https://www.udel.edu/faculty-staff/human-resources/careers/student-employment/",
+"h": 20,
+"fafsa": 1
+},
+"232609": {
+"u": "https://www.lynchburg.edu/about/human-resources/student-jobs/",
+"fafsa": 1
+},
+"232681": {
+"u": "https://www.umw.edu/financialaid/student-employment/",
+"fafsa": 1
+},
+"163338": {
+"u": "https://www.umes.edu/hr/student-job-board/"
+},
+"163268": {
+"u": "https://careers.umbc.edu/students/find/on-campus-employment/",
+"on": "the career portal"
+},
+"163286": {
+"u": "https://uhr.umd.edu/work-at-umd/student-employment"
+},
+"233374": {
+"u": "https://studentjobs.richmond.edu/"
+},
+"131399": {
+"u": "https://www.udc.edu/financial-aid/types-of-financial-aid/student-employment-program",
+"h": 20,
+"fafsa": 1
+},
+"243665": {
+"u": "https://uvi.edu/student-life/student-affairs/counseling-career-svc/career-services/student-employment-database/index.html",
+"any": 1
+},
+"234030": {
+"u": "https://careers.vcu.edu/experience/search-tools/handshake/",
+"on": "Handshake"
+},
+"233903": {
+"u": "https://vhcc.edu/work-study-program",
+"fafsa": 1
+},
+"233754": {
+"u": "https://www.vpcc.edu/admissions/financial-aid/federal-work-study-and-loan-programs/",
+"pay": "$15 an hour",
+"h": 20,
+"fafsa": 1
+},
+"233921": {
+"u": "https://jobs.vt.edu/student-employment.html",
+"on": "Handshake"
+},
+"234155": {
+"u": "https://www.vsu.edu/financial-aid/types-of-aid/work-study.php",
+"h": 20,
+"fafsa": 1
+},
+"218919": {
+"u": "https://voorhees.edu/office-of-admissions/office-of-financial-aid/work-study/"
+},
+"164216": {
+"u": "https://www.washcoll.edu/financial-aid/student-employment.php",
+"on": "the student job site",
+"fafsa": 1
+},
+"234207": {
+"u": "https://www.wlu.edu/office-of-financial-aid/student-employment",
+"any": 1
+},
+"231624": {
+"u": "https://www.wm.edu/admission/financialaid/types/student-employment/"
+},
+"199999": {
+"u": "https://wssu.edu/student-life/career-development-services/student-employment/index.html",
+"on": "the career portal"
+},
+"100654": {
+"u": "https://www.aamu.edu/admissions-aid/financial-aid/work-study/bi-weekly.html",
+"h": 20
+},
+"100724": {
+"u": "https://www.alasu.edu/financial-aid/types-of-aid/work-study.php",
+"pay": "$10 to $14 an hour",
+"h": 20,
+"fafsa": 1
+},
+"138716": {
+"u": "https://www.asurams.edu/enrollment-management/financial-aid/student_employment.php",
+"h": 20,
+"on": "Handshake",
+"fafsa": 1
+},
+"161688": {
+"u": "https://www.allegany.edu/workstudy/index.html"
+},
+"232025": {
+"u": "https://www.emoryhenry.edu/career-center/student-employment/",
+"pay": "$12 an hour",
+"h": 10,
+"on": "Handshake",
+"any": 1
+},
+"232186": {
+"u": "https://www.gmu.edu/financial-aid/types-aid/federal-work-study",
+"h": 20,
+"fafsa": 1
+},
+"101569": {
+"u": "https://www.lawsonstate.edu/paying_for_college/types_of_aid/work_study.aspx",
+"h": 19,
+"fafsa": 1
+},
+"177940": {
+"u": "https://www.lincolnu.edu/admissions/financial-aid/types-of-aid/student-employment.html",
+"any": 1
+},
+"213598": {
+"u": "https://www.lincoln.edu/academics/experiential-learning/career-development/student-employment-program/index.html",
+"any": 1
+},
+"232672": {
+"u": "https://marybaldwin.edu/admissions-aid/cost-and-aid/work-study/",
+"fafsa": 1
+},
+"101675": {
+"u": "https://www.miles.edu/student-employment",
+"h": 20,
+"fafsa": 1
+},
+"451927": {
+"u": "https://www.phc.edu/student-employment",
+"pay": "$12.41 an hour"
+},
+"233310": {
+"u": "https://www.rappahannock.edu//pay-for-rcc/financial-aid/fa-resources-and-forms/work-study.html",
+"pay": "$15 an hour",
+"h": 20,
+"fafsa": 1
+},
+"233426": {
+"u": "https://www.roanoke.edu/inside/colket_center/staff/student_workers"
+},
+"199582": {
+"u": "https://www.st-aug.edu/admissions/financial-aid/types-of-aid/work-study/",
+"pay": "Up to $11 an hour"
+},
+"163851": {
+"u": "https://www.salisbury.edu/libraries/about/student-employment.aspx",
+"h": 20
+},
+"163976": {
+"u": "https://www.sjc.edu/admissions-and-aid/financial-aid/aid-types/campus-employment"
+},
+"221838": {
+"u": "https://www.tnstate.edu/admissions/federal-work-study/",
+"h": 20,
+"on": "Handshake",
+"any": 1
+},
+"233772": {
+"u": "https://www.tcc.edu/paying-for-college/work-study/",
+"h": 20,
+"fafsa": 1
+},
+"161873": {
+"u": "https://www.ubalt.edu/library/about-us/student-jobs.cfm"
+},
+"234173": {
+"u": "https://www.batten.edu/enrollment-aid/financial-aid/work-and-learn/federal-work-study",
+"fafsa": 1
+},
+"233949": {
+"u": "https://www.virginiawestern.edu/financial-aid/work-study/policies/",
+"fafsa": 1
+},
+"237899": {
+"u": "https://wvstateu.edu/students/current-students/career-services-and-cooperative-education/federal-college-work-study/",
+"pay": "$15 an hour on campus",
+"h": 20,
+"on": "Handshake"
+},
+"131113": {
+"u": "https://www.wilmu.edu/financialaid/federal-work-study-program.aspx",
+"any": 1
+},
+"164313": {
+"u": "https://www.worwic.edu/services-support/career-services/federal-work-study-program/"
+},
+"131520": {
+"u": "https://financialservices.howard.edu/fws",
+"h": 20,
+"fafsa": 1
+},
+"131469": {
+"u": "https://careerservices.gwu.edu/student-employment",
+"on": "Handshake",
+"any": 1
+},
+"162928": {
+"u": "https://sfs.jhu.edu/types-of-aid/student-employment/",
+"any": 1
+},
+"160904": {
+"u": "https://www.xula.edu/workstudy/",
+"fafsa": 1
+},
+"227526": {
+"u": "https://www.pvamu.edu/hr/student-employment/"
+},
+"133650": {
+"u": "https://www.famu.edu/students/student-activities/student-employment.php",
+"fafsa": 1
+},
+"130934": {
+"u": "https://www.desu.edu/student-life/student-employment",
+"on": "the student employment portal"
+},
+"131159": {
+"u": "https://www.american.edu/studentjobs/",
+"h": 20
+}
+}
+}

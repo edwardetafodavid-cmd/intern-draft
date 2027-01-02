@@ -1,0 +1,680 @@
+{
+"checked": "2026-12-31",
+"certs": [
+{
+"id": "nfhs",
+"n": "Fundamentals of Coaching",
+"by": "NFHS",
+"f": [
+"sport",
+"education"
+],
+"cost": "Paid. The price depends on your state",
+"s": "A 12-hour online course in coaching high school athletes. It is the main course in NFHS Level 1. Check that your state accepts it.",
+"w": "Best first step to coach at a high school",
+"url": "https://nfhslearn.com/courses/fundamentals-of-coaching",
+"k": "\\bcoach|camp|youth|athlete ic train|physical education",
+"lv": "now"
+},
+{
+"id": "concussion",
+"n": "Concussion in Sports",
+"by": "NFHS and the CDC",
+"f": [
+"sport",
+"education",
+"health"
+],
+"cost": "Free",
+"s": "A short online course on spotting a concussion and what to do next. It also counts toward NFHS Level 1.",
+"w": "Quick to finish and useful around any team",
+"url": "https://nfhslearn.com/courses/concussion-in-sports-2",
+"k": "\\bcoach|camp|youth|athletic train|physical education",
+"lv": "now"
+},
+{
+"id": "safesport",
+"n": "SafeSport Trained Core",
+"by": "U.S. Center for SafeSport",
+"f": [
+"sport"
+],
+"cost": "$20, or free for members of a national sport body",
+"s": "A 90-minute course on preventing abuse in sport. Adults in regular contact with young athletes in Olympic sports must take it. It lasts 12 months.",
+"w": "Expected in many youth and Olympic sport jobs",
+"url": "https://uscenterforsafesport.org/training-and-education/get-safesport-trained/",
+"k": "\\bcoach|camp|youth|olympic|athlete ",
+"lv": "now",
+"keep": "12 months"
+},
+{
+"id": "usatf",
+"n": "USATF Level 1 Coach",
+"by": "USA Track & Field",
+"f": [
+"sport"
+],
+"cost": "Paid, plus USATF membership",
+"s": "The first coaching certificate in track and field. You must be 18 or older.",
+"w": "For anyone who wants to coach track",
+"url": "https://www.usatf.org/programs/coaches/level-1",
+"k": "track|coach",
+"lv": "now",
+"keep": "4 years"
+},
+{
+"id": "cpr",
+"n": "CPR and AED",
+"by": "American Red Cross",
+"f": [
+"sport",
+"health",
+"education",
+"hospitality"
+],
+"cost": "Paid. Ask if your school runs a free class",
+"s": "A short class with hands-on practice. Many coaching, camp and fitness jobs ask for it.",
+"w": "Counts in more jobs than almost anything else here",
+"url": "https://www.redcross.org/take-a-class/cpr/cpr-certification",
+"k": "\\bcoach|camp|trainer|fitness|youth|lifeguard|recreation|wellness",
+"lv": "now"
+},
+{
+"id": "cscs",
+"n": "CSCS, strength and conditioning",
+"by": "NSCA",
+"f": [
+"sport",
+"health"
+],
+"cost": "Paid exam",
+"s": "For strength coaches. You can take it as a senior or with a bachelor’s degree, and you need CPR and AED. The degree rules get stricter in the 2030s.",
+"w": "The big one for strength coaching",
+"url": "https://www.nsca.com/certification/cscs/",
+"k": "strength|performance|conditioning|exercise",
+"lv": "senior"
+},
+{
+"id": "ncaa",
+"n": "NCAA rules, through your compliance office",
+"by": "Your athletics department",
+"f": [
+"sport"
+],
+"cost": "Free",
+"s": "College coaches must complete rules training through their school before recruiting off campus. There is no public certificate to buy. Ask your compliance office to help or shadow, and read the rulebook online.",
+"w": "For college coaching, compliance and administration",
+"url": "https://web3.ncaa.org/lsdbi/",
+"k": "complian|ncaa|college athletic|athletic department|\\bcoach",
+"lv": "now"
+},
+{
+"id": "bls",
+"n": "Basic Life Support",
+"by": "American Heart Association",
+"f": [
+"health"
+],
+"cost": "Paid. Ask your program first",
+"s": "CPR for people who care for patients. Check which provider your program accepts before you pay.",
+"w": "Many clinical placements ask for it",
+"url": "https://cpr.heart.org/en/courses/basic-life-support-course-options",
+"k": "clinical|patient|nurs|medical|hospital|care",
+"lv": "now"
+},
+{
+"id": "mhfa",
+"n": "Mental Health First Aid",
+"by": "National Council for Mental Wellbeing",
+"f": [
+"health",
+"education",
+"sport"
+],
+"cost": "Varies by class",
+"s": "A class on noticing when someone is struggling and what to say. Look for one your school or city hosts.",
+"w": "Good for residence life, teaching and care work",
+"url": "https://mentalhealthfirstaid.org/",
+"k": "youth|student|counsel|wellness|camp|community",
+"lv": "now"
+},
+{
+"id": "ga",
+"n": "Google Analytics Certification",
+"by": "Google Skillshop",
+"f": [
+"media",
+"business",
+"sport",
+"tech"
+],
+"cost": "Google says most Skillshop certifications are free",
+"s": "Shows you can read website numbers and explain them. You finish with a test.",
+"w": "For marketing and social media jobs",
+"url": "https://skillshop.docebosaas.com/learn/courses/18609/google-analytics-certification-2026",
+"k": "market|social|digital|audience|growth|brand|content|analytics",
+"lv": "now",
+"keep": "1 year"
+},
+{
+"id": "hubsocial",
+"n": "Social Media Marketing",
+"by": "HubSpot Academy",
+"f": [
+"media",
+"business",
+"sport",
+"arts",
+"hospitality"
+],
+"cost": "Free",
+"s": "About 5 hours of lessons on planning, posting and measuring.",
+"w": "Free, and you can finish it in a weekend",
+"url": "https://academy.hubspot.com/courses/social-media",
+"k": "social|market|content|brand|communic|community",
+"lv": "now"
+},
+{
+"id": "hubcontent",
+"n": "Content Marketing",
+"by": "HubSpot Academy",
+"f": [
+"media",
+"arts"
+],
+"cost": "Free",
+"s": "About 8 hours on planning and writing content people want.",
+"w": "Pairs well with a portfolio",
+"url": "https://academy.hubspot.com/courses/content-marketing",
+"k": "content|editor|market|writ|communic",
+"lv": "now"
+},
+{
+"id": "sie",
+"n": "Securities Industry Essentials (SIE)",
+"by": "FINRA",
+"f": [
+"business"
+],
+"cost": "$100",
+"s": "A finance exam you can take without a job in finance. You must be 18, and you do not have to be a US citizen. You need more exams later to be licensed.",
+"w": "Shows banks you are serious before you apply",
+"url": "https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam",
+"k": "financ|invest|wealth|trading|capital|bank|equity|advis",
+"lv": "now",
+"keep": "4 years"
+},
+{
+"id": "aws",
+"n": "AWS Certified Cloud Practitioner",
+"by": "Amazon Web Services",
+"f": [
+"tech",
+"business"
+],
+"cost": "$100",
+"s": "A beginner exam on cloud basics. No tech background is needed.",
+"w": "A first cloud certificate",
+"url": "https://aws.amazon.com/certification/certified-cloud-practitioner/",
+"k": "cloud|software|data|infrastructure|\\bit\\b|technology|devops|platform",
+"lv": "now",
+"keep": "3 years"
+},
+{
+"id": "secplus",
+"n": "Security+",
+"by": "CompTIA",
+"f": [
+"tech"
+],
+"cost": "Paid exam",
+"s": "Covers core cybersecurity skills. A new version is out, and the old English exam ends June 11, 2027, so study for the right one.",
+"w": "Asked for in many security jobs",
+"url": "https://www.comptia.org/en-us/certifications/security/",
+"k": "secur|cyber|\\bit\\b|network",
+"lv": "now"
+},
+{
+"id": "fe",
+"n": "Fundamentals of Engineering (FE)",
+"by": "NCEES",
+"f": [
+"engineering"
+],
+"cost": "$225",
+"s": "The first step to becoming a licensed engineer. It is made for students close to finishing an accredited engineering degree.",
+"w": "Take it while your classes are fresh",
+"url": "https://ncees.org/exams/fe-exam/",
+"k": "civil|structur|construction|mechanical|electrical|engineer",
+"lv": "senior"
+},
+{
+"id": "cswa",
+"n": "SOLIDWORKS Associate (CSWA)",
+"by": "SOLIDWORKS",
+"f": [
+"engineering",
+"arts"
+],
+"cost": "$99, or free with a school or student license voucher",
+"s": "A hands-on 3D design exam. Ask your engineering lab if the school has free vouchers.",
+"w": "Proof you can model a real part",
+"url": "https://www.solidworks.com/solidworks-certification-program",
+"k": "mechanical|design|cad|manufactur|hardware|product",
+"lv": "now"
+},
+{
+"id": "osha",
+"n": "OSHA 10-hour card",
+"by": "OSHA-authorized trainers",
+"f": [
+"engineering",
+"ag",
+"science"
+],
+"cost": "Paid. Price depends on the trainer",
+"s": "Basic safety training for construction or general industry. Use OSHA’s own list to find a real trainer.",
+"w": "Common on job sites and in plants",
+"url": "https://www.osha.gov/training/outreach",
+"k": "construct|manufactur|plant|safety|site|field|maintenance|civil",
+"lv": "now"
+},
+{
+"id": "drone",
+"n": "FAA drone pilot certificate",
+"by": "Federal Aviation Administration",
+"f": [
+"media",
+"arts",
+"engineering",
+"ag",
+"sport"
+],
+"cost": "Paid test",
+"s": "You need this to fly a drone for work in the US. You must be 16 or older and pass a knowledge test.",
+"w": "For video, sports, farming and survey work",
+"url": "https://www.faa.gov/uas/commercial_operators/become_a_drone_pilot",
+"k": "video|drone|photo|film|survey|media production",
+"lv": "now",
+"keep": "Free online refresher every 24 months"
+},
+{
+"id": "adobe",
+"n": "Adobe Certified Professional",
+"by": "Adobe",
+"f": [
+"arts",
+"media"
+],
+"cost": "Paid exam. Ask if your school covers it",
+"s": "Exams in Photoshop, Illustrator, InDesign, Premiere and more.",
+"w": "Helpful, but your portfolio matters more",
+"url": "https://certifiedprofessional.adobe.com/",
+"k": "design|creative|graphic|video|editor|art|visual",
+"lv": "now"
+},
+{
+"id": "foodhandler",
+"n": "ServSafe Food Handler",
+"by": "National Restaurant Association",
+"f": [
+"hospitality",
+"ag"
+],
+"cost": "Paid",
+"s": "A basic food safety course and test you can take online. Some places have their own rules, so check your county.",
+"w": "A fast yes for food and event jobs",
+"url": "https://www.servsafe.com/ServSafe-Food-Handler",
+"k": "food|restaurant|culinary|kitchen|cater|hotel|event|dining",
+"lv": "now"
+},
+{
+"id": "alcohol",
+"n": "ServSafe Alcohol",
+"by": "National Restaurant Association",
+"f": [
+"hospitality"
+],
+"cost": "Paid",
+"s": "Training on serving alcohol responsibly. State and local rules differ, so check yours first.",
+"w": "For bars, hotels and event venues",
+"url": "https://www.servsafe.com/ServSafe-Alcohol",
+"k": "restaurant|event|hotel|bar|venue|beverage",
+"lv": "now"
+},
+{
+"id": "praxis",
+"n": "Praxis tests",
+"by": "ETS",
+"f": [
+"education"
+],
+"cost": "Paid. Free study guides",
+"s": "Teacher tests used by many states. Your state and your subject decide which ones, so ask your education program before you sign up.",
+"w": "Part of getting licensed in many states",
+"url": "https://praxis.ets.org/",
+"k": "teach|classroom|school|education",
+"lv": "jr"
+},
+{
+"id": "citi",
+"n": "Research ethics training",
+"by": "CITI Program",
+"f": [
+"science",
+"health"
+],
+"cost": "Often free through your school",
+"s": "Training on doing research safely and fairly. Your school may require it before you work with a professor, so ask first.",
+"w": "Lets you start in a lab sooner",
+"url": "https://about.citiprogram.org/",
+"k": "research|clinical|lab|scien|biolog",
+"lv": "now"
+},
+{
+"id": "paralegal",
+"n": "Certified Paralegal",
+"by": "NALA",
+"f": [
+"law"
+],
+"cost": "Paid exam",
+"s": "A national certificate for paralegals. It has education rules, so check them before you plan on it.",
+"w": "For law work before or instead of law school",
+"url": "https://www.nala.org/certification/",
+"k": "legal|paralegal|law|complian|litigat",
+"lv": "senior"
+},
+{
+"id": "titleix",
+"n": "Title IX basics",
+"by": "Your school’s Title IX office",
+"f": [
+"law",
+"education",
+"sport"
+],
+"cost": "Free to ask",
+"s": "Title IX certificates are mostly paid courses for school staff. As a student, ask the Title IX office about free training, peer educator roles or a chance to help.",
+"w": "For athletics, student affairs and policy",
+"url": "https://learning.naspa.org/title-ix",
+"k": "complian|title ix|student affairs|college athletic|equity|civil rights",
+"lv": "now"
+},
+{
+"id": "cca",
+"n": "Certified Crop Adviser exams",
+"by": "American Society of Agronomy",
+"f": [
+"ag"
+],
+"cost": "Paid exams",
+"s": "Two exams for people who advise farmers. You can pass them at 18 and add the work experience after. Supervised internships can count.",
+"w": "Start in college, finish after graduation",
+"url": "https://www.certifiedcropadviser.org/exams/registration/",
+"k": "crop|agron|farm|plant|soil|seed|field",
+"lv": "jr"
+},
+{
+"id": "ics100",
+"n": "Incident Command System (IS-100)",
+"by": "FEMA",
+"f": [
+"law",
+"hospitality",
+"sport",
+"health"
+],
+"cost": "Free",
+"s": "A two-hour online course on how teams run an emergency or a big event. There is a test at the end.",
+"w": "Good for events, venues, security and government jobs",
+"url": "https://training.fema.gov/programs/independent-study/courseoverview.aspx?code=IS-100.c&lang=en",
+"k": "event|emergency|security|safety|venue|stadium|operations|government|public",
+"lv": "now"
+},
+{
+"id": "notary",
+"n": "Notary Public",
+"by": "Your state",
+"f": [
+"law",
+"business"
+],
+"cost": "From under $100 to $600 or more, depending on your state",
+"s": "You check IDs and watch people sign papers. Most states want you to be 18 and live there. Some need a class or a test.",
+"w": "Law offices, banks and real estate offices use one",
+"url": "https://www.nationalnotary.org/knowledge-center/about-notaries/how-to-become-a-notary-public",
+"k": "legal|law|paralegal|bank|real estate|court",
+"lv": "now"
+},
+{
+"id": "github",
+"n": "GitHub Foundations",
+"by": "GitHub",
+"f": [
+"tech",
+"engineering"
+],
+"cost": "Free for verified students while vouchers last",
+"s": "Shows you can work on code with other people. Sign up for the student pack to ask for a voucher.",
+"w": "A first certificate for coding jobs",
+"url": "https://education.github.com/experiences/foundations_certificate",
+"k": "software|developer|engineer|data|code|programming",
+"lv": "now"
+},
+{
+"id": "fcc",
+"n": "freeCodeCamp certifications",
+"by": "freeCodeCamp",
+"f": [
+"tech",
+"arts"
+],
+"cost": "Free",
+"s": "Learn to code by building projects in your browser. You earn a certificate for each part you finish.",
+"w": "Start here if you have never coded",
+"url": "https://www.freecodecamp.org/learn",
+"k": "software|web|developer|front.?end|data|code",
+"lv": "now"
+},
+{
+"id": "ccst-intro",
+"n": "Introduction to Cybersecurity",
+"by": "Cisco Networking Academy",
+"f": [
+"tech",
+"business",
+"law"
+],
+"cost": "Free",
+"s": "A beginner online course on how attacks happen and how to stop them.",
+"w": "See if you like security before you pay for a test",
+"url": "https://www.netacad.com/courses/introduction-to-cybersecurity",
+"k": "cyber|security|information tech|\\bit\\b|network",
+"lv": "now"
+},
+{
+"id": "azure",
+"n": "Azure Fundamentals",
+"by": "Microsoft",
+"f": [
+"tech",
+"business"
+],
+"cost": "Paid exam. The price shows when you book",
+"s": "A beginner exam on cloud basics at Microsoft. The study material online is free.",
+"w": "For employers that run on Microsoft",
+"url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/",
+"k": "cloud|azure|microsoft|infrastructure|\\bit\\b",
+"lv": "now"
+},
+{
+"id": "mos",
+"n": "Microsoft Office Specialist, Excel",
+"by": "Microsoft, through Certiport",
+"f": [
+"business",
+"sport",
+"hospitality"
+],
+"cost": "Paid. Ask if your school covers it",
+"s": "A test that proves you can really use Excel.",
+"w": "Almost every office job asks about Excel",
+"url": "https://certiport.pearsonvue.com/Certifications/Microsoft/MOS/Overview",
+"k": "financ|account|analyst|operations|admin|business|ticket|sales",
+"lv": "now"
+},
+{
+"id": "esri",
+"n": "Mapping courses (GIS)",
+"by": "Esri",
+"f": [
+"science",
+"ag",
+"engineering",
+"tech"
+],
+"cost": "Free",
+"s": "Online classes of four to six weeks on making maps from data. They open and close through the year.",
+"w": "Used in farming, cities, environment and research",
+"url": "https://www.esri.com/en-us/training/catalog/live-training-seminars-moocs",
+"k": "gis|map|environment|conserv|geograph|planning|ecolog|agronom",
+"lv": "now"
+},
+{
+"id": "bqa",
+"n": "Beef Quality Assurance",
+"by": "National Beef Quality Assurance program",
+"f": [
+"ag"
+],
+"cost": "Check the cost with your state",
+"s": "Learn safe cattle care. Two to three hours online, or a class in person.",
+"w": "For ranch, feedlot and animal science jobs",
+"url": "https://www.bqa.org/beef-quality-assurance-certification",
+"k": "animal|livestock|cattle|beef|ranch|farm",
+"lv": "now"
+},
+{
+"id": "gcp",
+"n": "Good Clinical Practice",
+"by": "National Institute on Drug Abuse trials network",
+"f": [
+"health",
+"science"
+],
+"cost": "Check the cost when you sign up",
+"s": "A six-hour online course on doing research with people the right way.",
+"w": "Hospitals ask for it before you help with a study",
+"url": "https://gcp.nidatraining.org/",
+"k": "clinical|research|trial|patient|lab",
+"lv": "now"
+},
+{
+"id": "emt",
+"n": "Emergency Medical Technician (EMT)",
+"by": "National Registry of EMTs",
+"f": [
+"health",
+"sport"
+],
+"cost": "Paid class and exam. Prices vary by school",
+"s": "You take a full class first, then the exam. You learn to care for people on the way to the hospital.",
+"w": "Strong if you want medical, PA or nursing school",
+"url": "https://www.nremt.org/EMT/Certification",
+"k": "emergency|patient|clinical|medical|health|athletic train",
+"lv": "now"
+},
+{
+"id": "stb",
+"n": "Stop the Bleed",
+"by": "American College of Surgeons",
+"f": [
+"health",
+"sport",
+"education"
+],
+"cost": "Cost depends on the class",
+"s": "A short class on stopping heavy bleeding before help comes. In person or online.",
+"w": "Useful around teams, camps and events",
+"url": "https://www.stopthebleed.org/get-trained/",
+"k": "camp|athletic|emergency|event|youth|medical",
+"lv": "now"
+},
+{
+"id": "lifeguard",
+"n": "Lifeguarding",
+"by": "American Red Cross",
+"f": [
+"sport",
+"education",
+"hospitality"
+],
+"cost": "Paid. The price depends on the class",
+"s": "Water rescue, first aid and CPR in one class.",
+"w": "Gets you summer work at pools, camps and hotels",
+"url": "https://www.redcross.org/take-a-class/lifeguarding",
+"k": "aquatic|pool|swim|camp|recreation|resort",
+"lv": "now"
+},
+{
+"id": "nasm",
+"n": "Certified Personal Trainer",
+"by": "NASM",
+"f": [
+"sport",
+"health"
+],
+"cost": "Self-study is $999 at full price. Sales are common",
+"s": "A well-known trainer certificate. You need a current CPR and AED card to take the exam.",
+"w": "For gyms, wellness and strength jobs",
+"url": "https://www.nasm.org/products/become-a-personal-trainer",
+"k": "fitness|trainer|strength|wellness|gym|recreation",
+"lv": "jr"
+},
+{
+"id": "servsafe-m",
+"n": "ServSafe Manager",
+"by": "National Restaurant Association",
+"f": [
+"hospitality"
+],
+"cost": "Paid. The price depends on the class",
+"s": "The step up from Food Handler. It covers running a safe kitchen.",
+"w": "For restaurant, hotel and catering leads",
+"url": "https://www.servsafe.com/ServSafe-Manager",
+"k": "food|restaurant|kitchen|culinary|catering|hotel",
+"lv": "jr"
+},
+{
+"id": "leed",
+"n": "LEED Green Associate",
+"by": "US Green Building Council",
+"f": [
+"engineering",
+"arts",
+"ag"
+],
+"cost": "Paid exam",
+"s": "A two-hour exam on buildings that use less energy and water.",
+"w": "For architecture, construction and sustainability jobs",
+"url": "https://www.usgbc.org/credentials/leed-green-associate",
+"k": "architect|construct|sustainab|civil|building|design|environment",
+"lv": "senior"
+},
+{
+"id": "parapro",
+"n": "Teacher’s aide tests (ParaPro and ParaPathways)",
+"by": "ETS",
+"f": [
+"education"
+],
+"cost": "Paid. Rules depend on your state",
+"s": "Many schools use these to hire classroom aides. Look up your state first.",
+"w": "Lets you work in a classroom before you graduate",
+"url": "https://parapro.ets.org/",
+"k": "teach|classroom|school|tutor|education|parapro",
+"lv": "now"
+}
+]
+}

@@ -1,0 +1,2 @@
+/* Major pages are made when the site is uploaded, so hide anything whose last date has passed since then. */
+{const d=new Date(),t=[d.getFullYear(),d.getMonth()+1,d.getDate()].map(n=>String(n).padStart(2,'0')).join('-');for(const l of document.querySelectorAll('[data-end]'))if(l.dataset.end&&l.dataset.end<t)l.remove();for(const u of document.querySelectorAll('.opps'))if(!u.children.length)u.closest('section').remove()}

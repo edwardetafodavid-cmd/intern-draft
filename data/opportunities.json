@@ -1,0 +1,5763 @@
+[
+{
+"id": "suli",
+"name": "Department of Energy SULI",
+"type": "Research",
+"fields": [
+"engineering",
+"science",
+"tech",
+"ag"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-01-06",
+"k": "close",
+"t": "5 PM ET"
+}
+],
+"roll": "",
+"pay": "About $650 a week",
+"what": "Ten-week research internship at a national lab.",
+"cit": "us",
+"gpa": "3.0",
+"need": [
+"Transcript",
+"2 recommendation letters, due the same day"
+],
+"note": "You need 12 college credits, 6 of them in STEM, by the deadline. The weekly pay comes from a third-party guide.",
+"src": "official",
+"hbcu": 0,
+"url": "https://science.osti.gov/wdts/suli/How-to-Apply",
+"checked": "2026-12-29"
+},
+{
+"id": "tmcf-molson",
+"name": "TMCF Molson Coors Scholarship",
+"type": "Scholarship",
+"fields": [
+"all"
+],
+"years": [
+"fr",
+"so",
+"jr"
+],
+"dates": [
+{
+"d": "2027-01-08",
+"k": "close",
+"t": "11:59 PM EST"
+}
+],
+"roll": "",
+"pay": "Up to $8,200",
+"what": "Need-based scholarship for students at TMCF member schools, any major.",
+"cit": "us",
+"gpa": "3.0",
+"need": [
+"2-minute video",
+"2027–28 FAFSA on file"
+],
+"note": "For the 2027–28 school year, when you still have to be an undergraduate. Six students are chosen.",
+"src": "official",
+"hbcu": 1,
+"url": "https://tmcf.org/open-scholarships/2027-2028-tmcf-molsoncoors-scholarship/",
+"checked": "2026-12-31"
+},
+{
+"id": "maip",
+"name": "MAIP advertising fellowship (4A's Foundation)",
+"type": "Program",
+"fields": [
+"media",
+"arts",
+"business"
+],
+"years": [
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-01-08",
+"k": "close",
+"t": "11:59 PM EST"
+}
+],
+"roll": "",
+"pay": "Paid agency placement; check terms",
+"what": "Training plus a summer placement at an advertising agency.",
+"cit": "check",
+"gpa": "",
+"need": [
+"Recommendation letter by Jan 7"
+],
+"note": "Has costs: a $25 application fee and a $1,000 program fee if you are selected. Confirm class-year rules before paying.",
+"src": "listed",
+"hbcu": 0,
+"url": "https://www.aaaa.org/4as-foundation/maip/frequently-asked-questions/",
+"checked": "2026-12-29"
+},
+{
+"id": "fox",
+"name": "FOX Sports internship, Los Angeles",
+"type": "Internship",
+"fields": [
+"sport",
+"media"
+],
+"years": [
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-01-10",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "$20 an hour",
+"what": "Summer placement across studio shows, production and business teams.",
+"cit": "auth",
+"gpa": "",
+"need": [
+"1-page resume",
+"Cover letter"
+],
+"note": "You arrange your own housing and must be enrolled during the program.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.foxcareers.com/Search/JobDetail/R50033964/summer-2027-fox-sports-internship-program-los-angeles-fox-sports?pageLanguage=en-US",
+"checked": "2026-12-29"
+},
+{
+"id": "met",
+"name": "The Metropolitan Museum of Art",
+"type": "Internship",
+"fields": [
+"arts",
+"education",
+"media"
+],
+"years": [
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-01-13",
+"k": "close",
+"t": "5 PM ET"
+}
+],
+"roll": "",
+"pay": "$26 an hour, $1,500 for housing or travel",
+"what": "Ten-week museum internship in New York, June 4 to August 13.",
+"cit": "auth",
+"gpa": "",
+"need": [
+"Recommendation letters, due the same day"
+],
+"note": "No visa sponsorship and no late materials.",
+"src": "listed",
+"hbcu": 0,
+"url": "https://www.metmuseum.org/opportunities/internships/summer-internships-for-undergraduate-and-graduate-students",
+"checked": "2026-12-30"
+},
+{
+"id": "breakthrough",
+"name": "Breakthrough Teaching Fellowship",
+"type": "Program",
+"fields": [
+"education"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-01-14",
+"k": "close",
+"t": "early deadline"
+},
+{
+"d": "2027-02-25",
+"k": "close",
+"t": "regular deadline"
+}
+],
+"roll": "",
+"pay": "Living stipend, set by each site",
+"what": "Nine weeks leading your own classroom of middle schoolers. Any major.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "",
+"src": "official",
+"hbcu": 0,
+"url": "https://breakthroughcollaborative.org/apply-fellow/",
+"checked": "2026-12-29"
+},
+{
+"id": "scbi",
+"name": "Smithsonian Conservation Biology REU",
+"type": "Research",
+"fields": [
+"science",
+"ag"
+],
+"years": [
+"fr",
+"so",
+"jr"
+],
+"dates": [
+{
+"d": "2027-01-15",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "$7,000 plus room, board and travel help",
+"what": "Ten weeks of hands-on conservation research in Virginia.",
+"cit": "us",
+"gpa": "",
+"need": [],
+"note": "",
+"src": "official",
+"hbcu": 0,
+"url": "https://smconservation.gmu.edu/nsf-reu/",
+"checked": "2026-12-29"
+},
+{
+"id": "mlt",
+"name": "MLT Career Prep",
+"type": "Program",
+"fields": [
+"business",
+"tech"
+],
+"years": [
+"so"
+],
+"dates": [
+{
+"d": "2027-01-15",
+"k": "close",
+"t": "second round"
+},
+{
+"d": "2027-02-15",
+"k": "close",
+"t": "final round"
+}
+],
+"roll": "",
+"pay": "Free coaching program",
+"what": "About 20 months of coaching toward business and tech internships and first jobs.",
+"cit": "us",
+"gpa": "3.0 is competitive",
+"need": [],
+"note": "DACA students can also apply.",
+"src": "official",
+"hbcu": 0,
+"url": "https://mlt.org/career-prep/",
+"checked": "2026-12-29"
+},
+{
+"id": "nwm",
+"name": "Northwestern Medicine nurse extern",
+"type": "Internship",
+"fields": [
+"health"
+],
+"years": [
+"jr"
+],
+"dates": [
+{
+"d": "2027-01-15",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "$17.05 to $25 an hour",
+"what": "Chicago externship in 12-hour day or night shifts, starting May 26.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "",
+"src": "listed",
+"hbcu": 0,
+"url": "https://nursingjobs.now/nurse-externship-deadlines",
+"checked": "2026-12-29"
+},
+{
+"id": "hunterdon",
+"name": "Hunterdon Health nurse extern",
+"type": "Internship",
+"fields": [
+"health"
+],
+"years": [
+"jr"
+],
+"dates": [
+{
+"d": "2027-01-15",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "See posting",
+"what": "New Jersey externship for rising seniors who finish core clinicals by spring.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "",
+"src": "listed",
+"hbcu": 0,
+"url": "https://nursingjobs.now/nurse-externship-deadlines",
+"checked": "2026-12-29"
+},
+{
+"id": "nurse-list",
+"name": "Summer 2027 nurse externships: 81 hospitals",
+"type": "Internship",
+"fields": [
+"health"
+],
+"years": [
+"so",
+"jr"
+],
+"dates": [],
+"roll": "Different date for each hospital",
+"pay": "Usually hourly pay",
+"what": "A dated list of hospital externships. Start with the hospitals closest to home or school.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "Third-party list. Always finish on the hospital's own page.",
+"src": "listed",
+"hbcu": 0,
+"url": "https://nursingjobs.now/nurse-externship-deadlines",
+"checked": "2026-12-29"
+},
+{
+"id": "kpmg",
+"name": "KPMG early-career roles",
+"type": "Internship",
+"fields": [
+"business",
+"tech"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-01-20",
+"k": "open",
+"t": ""
+}
+],
+"roll": "",
+"pay": "Paid",
+"what": "New internship and pre-internship applications open for the next recruiting season.",
+"cit": "check",
+"gpa": "",
+"need": [
+"Resume"
+],
+"note": "You can only have a small number of active applications, so pick carefully.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.kpmguscareers.com/early-career/",
+"checked": "2026-12-29"
+},
+{
+"id": "stj",
+"name": "Stephanie Tubbs Jones congressional internship",
+"type": "Internship",
+"fields": [
+"law",
+"media"
+],
+"years": [
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-01-25",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "$3,000 plus room and board",
+"what": "Summer in a congressional office in Washington, DC.",
+"cit": "auth",
+"gpa": "",
+"need": [],
+"note": "",
+"src": "official",
+"hbcu": 0,
+"url": "https://deltafoundation.net/stj-summer-internship-program/",
+"checked": "2026-12-29"
+},
+{
+"id": "fitz",
+"name": "NABJ Larry Fitzgerald Sr. Scholarship",
+"type": "Scholarship",
+"fields": [
+"media",
+"sport"
+],
+"years": [
+"fr",
+"so",
+"jr"
+],
+"dates": [
+{
+"d": "2027-01-25",
+"k": "close",
+"t": "11:59 PM PT"
+}
+],
+"roll": "",
+"pay": "Five awards of $5,000",
+"what": "For journalism students with a sports focus and at least a year of school left.",
+"cit": "check",
+"gpa": "3.0",
+"need": [
+"Official transcript",
+"Current NABJ membership"
+],
+"note": "",
+"src": "listed",
+"hbcu": 0,
+"url": "https://jobs.jou.ufl.edu/job/2027-nabj-larry-fitzgerald-sr-scholarships/",
+"checked": "2026-12-29"
+},
+{
+"id": "nih",
+"name": "NIH Summer Internship Program",
+"type": "Research",
+"fields": [
+"science",
+"health"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-01-26",
+"k": "close",
+"t": "noon ET"
+}
+],
+"roll": "",
+"pay": "About $3,010 to $3,310 a month",
+"what": "Full-time biomedical research at the National Institutes of Health.",
+"cit": "us",
+"gpa": "",
+"need": [
+"Reference letters by Feb 2"
+],
+"note": "Labs choose their own interns. Email researchers whose work interests you as soon as you apply.",
+"src": "listed",
+"hbcu": 0,
+"url": "https://www.training.nih.gov/research-training/pb/sip/",
+"checked": "2026-12-29"
+},
+{
+"id": "fidelity",
+"name": "Fidelity Scholars Program (UNCF)",
+"type": "Scholarship",
+"fields": [
+"all"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-01-28",
+"k": "close",
+"t": "11:59 PM EST"
+}
+],
+"roll": "",
+"pay": "See listing",
+"what": "Scholarship with coaching, mentors and career training.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "UNCF's page says both \"open\" and \"opens Jan 28\" for this date. Apply early to be safe.",
+"src": "official",
+"hbcu": 0,
+"url": "https://uncf.org/programs/fidelity-scholars-program",
+"checked": "2026-12-29"
+},
+{
+"id": "ignite",
+"name": "Teach For America Ignite",
+"type": "Job",
+"fields": [
+"education"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-01-27",
+"k": "open",
+"t": "fall 2027 applications"
+},
+{
+"d": "2027-04-28",
+"k": "close",
+"t": "fall 2027 cohort"
+}
+],
+"roll": "",
+"pay": "Up to $1,200 a term",
+"what": "Virtual tutoring you can do during the semester. Any major, no experience needed.",
+"cit": "auth",
+"gpa": "2.5",
+"need": [],
+"note": "",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.teachforamerica.org/apply/ignite-application-process",
+"checked": "2026-12-29"
+},
+{
+"id": "aspire",
+"name": "NC State ASPIRE agroecology internship",
+"type": "Research",
+"fields": [
+"ag",
+"science"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-01-29",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "$5,500 plus housing",
+"what": "Research, extension and farm tours across North Carolina.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "",
+"src": "listed",
+"hbcu": 0,
+"url": "https://career.svu.app/jobs/center-for-environmental-farming-systems-agroecology-scholars-program-in-research-and-extension-aspire-summer-internship/",
+"checked": "2026-12-29"
+},
+{
+"id": "codepath",
+"name": "CodePath courses, spring 2027",
+"type": "Course",
+"fields": [
+"tech"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-01-31",
+"k": "close",
+"t": "rolling, apply early"
+}
+],
+"roll": "",
+"pay": "Free",
+"what": "Ten-week evening classes in web, AI, cybersecurity and interview prep.",
+"cit": "check",
+"gpa": "",
+"need": [
+"Placement assessment"
+],
+"note": "",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.codepath.org/courses",
+"checked": "2026-12-29"
+},
+{
+"id": "airspace",
+"name": "National Air and Space Museum",
+"type": "Internship",
+"fields": [
+"arts",
+"science",
+"education",
+"media",
+"engineering"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-01-31",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "$8,000",
+"what": "Ten-week full-time summer internship, June 1 to August 6.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "A third-party guide says there is no citizenship requirement. Confirm if you are on a visa.",
+"src": "official",
+"hbcu": 0,
+"url": "https://airandspace.si.edu/get-involved/internships",
+"checked": "2026-12-29"
+},
+{
+"id": "uark",
+"name": "University of Arkansas Experiential Scholars",
+"type": "Internship",
+"fields": [
+"ag"
+],
+"years": [
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-01-31",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "Paid",
+"what": "Nine-week summer internship in agriculture and extension.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "",
+"src": "listed",
+"hbcu": 0,
+"url": "https://uaex.uada.edu/farm-ranch/special-programs/Education_in_Agriculture/internships/experiential-scholars.aspx",
+"checked": "2026-12-29"
+},
+{
+"id": "lsacplus",
+"name": "LSAC Plus, Guided Journey",
+"type": "Program",
+"fields": [
+"law"
+],
+"years": [
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-01-31",
+"k": "close",
+"t": "11:59 PM"
+}
+],
+"roll": "",
+"pay": "LSAT registration covered",
+"what": "Coaching for students applying to law school in the coming cycle.",
+"cit": "us",
+"gpa": "",
+"need": [],
+"note": "Some other immigration statuses qualify. Read the list on the page.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.lsac.org/discover-law/access-and-community-law-school/plus-program",
+"checked": "2026-12-29"
+},
+{
+"id": "umn",
+"name": "University of Minnesota chemistry REU",
+"type": "Research",
+"fields": [
+"science",
+"engineering"
+],
+"years": [
+"so",
+"jr"
+],
+"dates": [
+{
+"d": "2027-02-01",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "$9,747",
+"what": "Summer chemistry research.",
+"cit": "open",
+"gpa": "",
+"need": [
+"Transcript",
+"2 recommendation letters"
+],
+"note": "Runs June 7 to August 13, 2027. For chemistry or closely related majors. A dorm room is about $2,400, taken out of your pay. International students must already be at a US college and must live on campus. University of Minnesota Twin Cities students cannot apply.",
+"src": "official",
+"hbcu": 0,
+"url": "https://cse.umn.edu/chem/nsf-reulandocsp-program",
+"checked": "2027-01-02"
+},
+{
+"id": "truman",
+"name": "Truman Scholarship",
+"type": "Scholarship",
+"fields": [
+"law",
+"education",
+"health",
+"all"
+],
+"years": [
+"jr"
+],
+"dates": [
+{
+"d": "2027-02-02",
+"k": "close",
+"t": "your campus deadline is earlier"
+}
+],
+"roll": "",
+"pay": "$30,000 for graduate school",
+"what": "For juniors headed into public service, in any major.",
+"cit": "usc",
+"gpa": "",
+"need": [
+"Nomination by your school"
+],
+"note": "US citizens, US nationals, or people who will be citizens by the award date. Most campuses pick nominees in the fall. Sophomores: find your campus representative now.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.truman.gov/apply/applying/important-dates",
+"checked": "2026-12-30"
+},
+{
+"id": "rangelsep",
+"name": "Rangel Summer Enrichment Program",
+"type": "Program",
+"fields": [
+"law",
+"media",
+"business"
+],
+"years": [
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-02-04",
+"k": "close",
+"t": "date from a third-party guide"
+}
+],
+"roll": "",
+"pay": "$3,300 plus tuition, travel and housing",
+"what": "Six weeks in Washington, DC on international affairs.",
+"cit": "usc",
+"gpa": "3.2",
+"need": [],
+"note": "The official page says \"early February\". Aim for the first days of the month.",
+"src": "listed",
+"hbcu": 0,
+"url": "https://rangelprogram.org/summer-enrichment-program/",
+"checked": "2026-12-30"
+},
+{
+"id": "princeton",
+"name": "Princeton University Art Museum",
+"type": "Internship",
+"fields": [
+"arts",
+"education"
+],
+"years": [
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-02-05",
+"k": "close",
+"t": "8 PM EST"
+}
+],
+"roll": "",
+"pay": "Up to $6,400 including housing and meals",
+"what": "Eight-week summer museum program.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "",
+"src": "listed",
+"hbcu": 0,
+"url": "https://artmuseum.princeton.edu/teaching-research/students/summer-internships",
+"checked": "2026-12-29"
+},
+{
+"id": "seo-fy",
+"name": "SEO Tech Developer: First-Year Academy",
+"type": "Program",
+"fields": [
+"tech"
+],
+"years": [
+"fr"
+],
+"dates": [
+{
+"d": "2027-02-07",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "Free training",
+"what": "Learn Python and computer science basics online. Undecided majors welcome.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "",
+"src": "official",
+"hbcu": 0,
+"url": "https://tech.seo-usa.org/",
+"checked": "2026-12-29"
+},
+{
+"id": "ncma",
+"name": "North Carolina Museum of Art",
+"type": "Internship",
+"fields": [
+"arts",
+"education",
+"media"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-02-07",
+"k": "close",
+"t": "11:59 PM"
+}
+],
+"roll": "",
+"pay": "Paid",
+"what": "Ten-week internships; an art major is usually not required.",
+"cit": "check",
+"gpa": "2.8",
+"need": [
+"Resume",
+"Cover letter",
+"2 recommendation letters"
+],
+"note": "",
+"src": "official",
+"hbcu": 0,
+"url": "https://ncartmuseum.org/get-involved/internships/",
+"checked": "2026-12-29"
+},
+{
+"id": "lagrant",
+"name": "LAGRANT Foundation Scholarship",
+"type": "Scholarship",
+"fields": [
+"media",
+"business"
+],
+"years": [
+"fr",
+"so",
+"jr"
+],
+"dates": [
+{
+"d": "2027-02-15",
+"k": "close",
+"t": "5 PM PST"
+}
+],
+"roll": "",
+"pay": "$2,500 for 30 undergraduates",
+"what": "For students in advertising, marketing and public relations.",
+"cit": "us",
+"gpa": "3.0",
+"need": [],
+"note": "DACA students can apply. You must be free for the April 25–28 trip.",
+"src": "official",
+"hbcu": 0,
+"url": "https://lagrantfoundation.org/scholarship-application-process/",
+"checked": "2026-12-29"
+},
+{
+"id": "berkeley",
+"name": "UC Berkeley biology REU",
+"type": "Research",
+"fields": [
+"science"
+],
+"years": [
+"fr",
+"so",
+"jr"
+],
+"dates": [
+{
+"d": "2027-02-15",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "$7,000 plus housing and food allowance",
+"what": "Ten weeks in a biology lab, June 7 to August 13.",
+"cit": "us",
+"gpa": "",
+"need": [
+"Recommendation form"
+],
+"note": "You need one biology and one chemistry course first.",
+"src": "official",
+"hbcu": 0,
+"url": "https://mcb.berkeley.edu/nsfreu/",
+"checked": "2026-12-29"
+},
+{
+"id": "purdue",
+"name": "Purdue biochemistry REU",
+"type": "Research",
+"fields": [
+"science",
+"ag"
+],
+"years": [
+"fr",
+"so",
+"jr"
+],
+"dates": [
+{
+"d": "2027-02-15",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "$7,000 plus housing and travel",
+"what": "Ten weeks of protein research.",
+"cit": "us",
+"gpa": "3.0",
+"need": [
+"Career goals statement",
+"Recommendations"
+],
+"note": "",
+"src": "official",
+"hbcu": 0,
+"url": "https://ag.purdue.edu/department/biochem/research/reu-program-information.html",
+"checked": "2026-12-29"
+},
+{
+"id": "msu-reu",
+"name": "Mississippi State food, energy and water REU",
+"type": "Research",
+"fields": [
+"science",
+"engineering",
+"ag"
+],
+"years": [
+"fr",
+"so",
+"jr"
+],
+"dates": [
+{
+"d": "2027-02-15",
+"k": "close",
+"t": "5 PM Central"
+}
+],
+"roll": "",
+"pay": "$7,000 plus housing and meals",
+"what": "Chemistry research on food, energy and water.",
+"cit": "us",
+"gpa": "",
+"need": [],
+"note": "",
+"src": "listed",
+"hbcu": 0,
+"url": "https://www.chemistry.msstate.edu/academics/undergraduate/reu",
+"checked": "2026-12-29"
+},
+{
+"id": "serc",
+"name": "Smithsonian Environmental Research Center",
+"type": "Research",
+"fields": [
+"ag",
+"science"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-02-15",
+"k": "close",
+"t": "11:59 PM ET"
+}
+],
+"roll": "",
+"pay": "$750 a week",
+"what": "Environmental research on the Chesapeake Bay in Edgewater, Maryland.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "",
+"src": "listed",
+"hbcu": 0,
+"url": "https://serc.si.edu/internships/opportunities/2027-summer-internships",
+"checked": "2026-12-29"
+},
+{
+"id": "cabbi",
+"name": "CABBI RISE plant and bioenergy internship",
+"type": "Research",
+"fields": [
+"ag",
+"science",
+"engineering"
+],
+"years": [
+"fr",
+"so",
+"jr"
+],
+"dates": [
+{
+"d": "2027-02-16",
+"k": "close",
+"t": "11:59 PM CST"
+}
+],
+"roll": "",
+"pay": "$6,000 plus housing and travel",
+"what": "Ten weeks of plant and bioenergy research.",
+"cit": "us",
+"gpa": "",
+"need": [
+"References, contacted that same week"
+],
+"note": "Finish two semesters of college first.",
+"src": "official",
+"hbcu": 0,
+"url": "https://cabbi.bio/outreach/rise-summer-internships/",
+"checked": "2026-12-29"
+},
+{
+"id": "sfmoma",
+"name": "SFMOMA summer internship",
+"type": "Internship",
+"fields": [
+"arts",
+"media"
+],
+"years": [
+"sr",
+"jr",
+"so"
+],
+"dates": [
+{
+"d": "2027-01-04",
+"k": "open",
+"t": ""
+},
+{
+"d": "2027-02-28",
+"k": "close",
+"t": "some close sooner"
+}
+],
+"roll": "",
+"pay": "Paid stipend",
+"what": "Nine weeks at the San Francisco Museum of Modern Art.",
+"cit": "auth",
+"gpa": "",
+"need": [
+"Resume",
+"Cover letter",
+"2 recommendation letters"
+],
+"note": "",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.sfmoma.org/join-the-team/internship-program/",
+"checked": "2026-12-29"
+},
+{
+"id": "inroads",
+"name": "INROADS",
+"type": "Program",
+"fields": [
+"business",
+"tech",
+"engineering"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-03-01",
+"k": "close",
+"t": "next priority date"
+}
+],
+"roll": "Rolling",
+"pay": "Paid internships",
+"what": "Leadership training that matches students with company internships.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "Priority date carried over from our December check. An info session comes first.",
+"src": "listed",
+"hbcu": 0,
+"url": "https://inroads.org/",
+"checked": "2026-12-29"
+},
+{
+"id": "nasa",
+"name": "NASA internships, summer 2027",
+"type": "Internship",
+"fields": [
+"engineering",
+"tech",
+"science"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-03-01",
+"k": "close",
+"t": "11:59 PM EST"
+}
+],
+"roll": "",
+"pay": "Paid stipend for most interns",
+"what": "Ten weeks on real NASA projects with a mentor.",
+"cit": "usc",
+"gpa": "3.0",
+"need": [],
+"note": "",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.nasa.gov/learning-resources/internship-programs/",
+"checked": "2026-12-30"
+},
+{
+"id": "seo-so",
+"name": "SEO Tech Developer: sophomore residency",
+"type": "Program",
+"fields": [
+"tech"
+],
+"years": [
+"so"
+],
+"dates": [
+{
+"d": "2027-01-12",
+"k": "open",
+"t": ""
+},
+{
+"d": "2027-03-01",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "$5,000 stipend",
+"what": "Virtual summer training with a tech coach and interview prep.",
+"cit": "usc",
+"gpa": "3.0 preferred",
+"need": [
+"Resume",
+"Coding skills profile"
+],
+"note": "The page asks for US citizenship and one programming language.",
+"src": "official",
+"hbcu": 0,
+"url": "https://tech.seo-usa.org/",
+"checked": "2026-12-30"
+},
+{
+"id": "ahla",
+"name": "AHLA Foundation scholarships",
+"type": "Scholarship",
+"fields": [
+"hospitality"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-03-05",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "Nine programs, one application",
+"what": "For hotel and hospitality students, first-years through graduate school.",
+"cit": "check",
+"gpa": "2.0",
+"need": [],
+"note": "",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.ahlafoundation.org/scholarships/",
+"checked": "2026-12-29"
+},
+{
+"id": "usda1890",
+"name": "USDA 1890 National Scholars",
+"type": "Scholarship",
+"fields": [
+"ag",
+"science"
+],
+"years": [
+"fr",
+"so"
+],
+"dates": [
+{
+"d": "2027-01-08",
+"k": "open",
+"t": ""
+},
+{
+"d": "2027-03-08",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "Full tuition, fees, books, room and board",
+"what": "For students in food, agriculture and natural resources at 1890 land-grant HBCUs. Includes paid summer work at USDA.",
+"cit": "usc",
+"gpa": "3.0",
+"need": [
+"ACT of 21 or SAT of 1080"
+],
+"note": "For high school seniors starting college, and college students going into sophomore or junior year at one of the 19 1890 land-grant universities. You agree to work for USDA one year for each year of funding.",
+"src": "official",
+"hbcu": 1,
+"url": "https://www.usda.gov/about-usda/working-usda/usda-1890-national-scholars-program",
+"checked": "2026-12-30"
+},
+{
+"id": "ncaapg",
+"name": "NCAA Postgraduate Scholarship",
+"type": "Scholarship",
+"fields": [
+"all"
+],
+"years": [
+"sr"
+],
+"dates": [
+{
+"d": "2027-01-05",
+"k": "close",
+"t": "fall sports nominations"
+},
+{
+"d": "2027-03-09",
+"k": "close",
+"t": "winter sports nominations"
+},
+{
+"d": "2027-05-04",
+"k": "close",
+"t": "spring sports nominations"
+}
+],
+"roll": "",
+"pay": "See listing",
+"what": "For varsity athletes going to graduate school, any major.",
+"cit": "check",
+"gpa": "3.2",
+"need": [
+"Nomination by your athletics department"
+],
+"note": "",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.ncaa.org/what-we-do/scholarships-grants/postgraduate-scholarship-program/",
+"checked": "2026-12-29"
+},
+{
+"id": "nraef",
+"name": "National Restaurant Association scholarships",
+"type": "Scholarship",
+"fields": [
+"hospitality"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-01-15",
+"k": "open",
+"t": ""
+},
+{
+"d": "2027-03-15",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "$2,500 to $10,000",
+"what": "For students in restaurant, foodservice and hospitality programs.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "",
+"src": "official",
+"hbcu": 0,
+"url": "https://chooserestaurants.org/programs/scholarships-grants/scholarships/",
+"checked": "2026-12-29"
+},
+{
+"id": "aicpa",
+"name": "AICPA Foundation accounting scholarships",
+"type": "Scholarship",
+"fields": [
+"business"
+],
+"years": [
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-03-15",
+"k": "close",
+"t": "11:59 PM ET"
+}
+],
+"roll": "",
+"pay": "Up to $10,000",
+"what": "For accounting majors planning to become CPAs.",
+"cit": "check",
+"gpa": "3.0 on most awards",
+"need": [],
+"note": "Several awards share this deadline, and each has its own rules.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.thiswaytocpa.com/education/scholarship-search/",
+"checked": "2026-12-29"
+},
+{
+"id": "uncf-gen",
+"name": "UNCF General Scholarship",
+"type": "Scholarship",
+"fields": [
+"all"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-03-31",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "About $500 to $5,000",
+"what": "Need-based. One UNCF profile also shows other awards you match.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "",
+"src": "listed",
+"hbcu": 0,
+"url": "https://uncf.org/scholarships",
+"checked": "2026-12-29"
+},
+{
+"id": "cleo",
+"name": "CLEO Pre-Law Summer Institute",
+"type": "Program",
+"fields": [
+"law"
+],
+"years": [
+"sr"
+],
+"dates": [
+{
+"d": "2027-04-09",
+"k": "close",
+"t": "rolling, may fill sooner"
+}
+],
+"roll": "",
+"pay": "See listing",
+"what": "Six-week law school preview for students starting law school in fall 2027.",
+"cit": "check",
+"gpa": "",
+"need": [
+"LSAT or GRE score",
+"Bachelor's degree by summer"
+],
+"note": "",
+"src": "official",
+"hbcu": 0,
+"url": "https://cleoinc.org/plsi/",
+"checked": "2026-12-29"
+},
+{
+"id": "tmcf-mcd",
+"name": "TMCF McDonald's Black & Positively Golden",
+"type": "Scholarship",
+"fields": [
+"all"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-04-23",
+"k": "close",
+"t": "11:59 PM EST"
+}
+],
+"roll": "",
+"pay": "See listing",
+"what": "For full-time HBCU undergraduates in any major.",
+"cit": "us",
+"gpa": "2.7",
+"need": [],
+"note": "",
+"src": "official",
+"hbcu": 1,
+"url": "https://tmcf.org/open-scholarships/2027-2028-tmcf-mcdonalds-black-and-positively-golden-scholarship/",
+"checked": "2026-12-29"
+},
+{
+"id": "ebf",
+"name": "Emma Bowen Foundation Fellows",
+"type": "Program",
+"fields": [
+"media",
+"tech",
+"business"
+],
+"years": [
+"fr",
+"so",
+"jr"
+],
+"dates": [
+{
+"d": "2027-04-30",
+"k": "close",
+"t": "rolling, so apply early"
+}
+],
+"roll": "",
+"pay": "Paid internship",
+"what": "Matches students with media, entertainment and tech companies.",
+"cit": "check",
+"gpa": "3.0",
+"need": [
+"Resume",
+"Video interview"
+],
+"note": "",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.emmabowenfoundation.org/apply",
+"checked": "2026-12-29"
+},
+{
+"id": "deloitte",
+"name": "Deloitte Discovery Internship",
+"type": "Internship",
+"fields": [
+"business",
+"tech"
+],
+"years": [
+"fr",
+"so"
+],
+"dates": [
+{
+"d": "2027-05-01",
+"k": "close",
+"t": "about this date"
+}
+],
+"roll": "",
+"pay": "Paid",
+"what": "Early look at consulting and audit, for summer 2028.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "",
+"src": "est",
+"hbcu": 0,
+"url": "https://www.deloitte.com/us/en/careers/internships.html",
+"checked": "2026-12-29"
+},
+{
+"id": "nursecorps",
+"name": "Nurse Corps Scholarship (HRSA)",
+"type": "Scholarship",
+"fields": [
+"health"
+],
+"years": [
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-03-10",
+"k": "open",
+"t": "if it follows last year"
+}
+],
+"roll": "",
+"pay": "Tuition, fees and a monthly stipend",
+"what": "You agree to work where nurses are badly needed after you graduate.",
+"cit": "us",
+"gpa": "",
+"need": [],
+"note": "Last cycle ran March 10 to April 9, 2026. The 2027 dates are not posted.",
+"src": "est",
+"hbcu": 0,
+"url": "https://bhw.hrsa.gov/funding/apply-scholarship/nurse-corps",
+"checked": "2026-12-29"
+},
+{
+"id": "gs",
+"name": "Goldman Sachs Possibilities Series",
+"type": "Program",
+"fields": [
+"business"
+],
+"years": [
+"fr"
+],
+"dates": [
+{
+"d": "2027-02-15",
+"k": "open",
+"t": "our estimate"
+}
+],
+"roll": "",
+"pay": "Short program",
+"what": "First-year introduction to finance.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "The page still shows last cycle as closed. Check it weekly from late January.",
+"src": "est",
+"hbcu": 0,
+"url": "https://www.goldmansachs.com/careers/students/programs-and-internships/americas/possibilities-series",
+"checked": "2026-12-29"
+},
+{
+"id": "dcp",
+"name": "Disney College Program, fall 2027",
+"type": "Job",
+"fields": [
+"hospitality",
+"media",
+"business"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-01-20",
+"k": "open",
+"t": "if it follows last year"
+}
+],
+"roll": "",
+"pay": "Hourly pay",
+"what": "A semester working at Walt Disney World. Any major.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "It can close without notice, so apply the week it opens.",
+"src": "est",
+"hbcu": 0,
+"url": "https://www.disneycareers.com/en/united-states-programs",
+"checked": "2026-12-29"
+},
+{
+"id": "teamwork",
+"name": "TeamWork Online: teams and leagues",
+"type": "Internship",
+"fields": [
+"sport"
+],
+"years": [
+"so",
+"jr",
+"sr"
+],
+"dates": [],
+"roll": "New roles every week",
+"pay": "Varies",
+"what": "The job board where many pro teams post. Busy from January to April.",
+"cit": "auth",
+"gpa": "",
+"need": [],
+"note": "",
+"src": "listed",
+"hbcu": 0,
+"url": "https://www.teamworkonline.com/",
+"checked": "2026-12-29"
+},
+{
+"id": "teachgrant",
+"name": "Federal TEACH Grant",
+"type": "Scholarship",
+"fields": [
+"education"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [],
+"roll": "Ask financial aid",
+"pay": "Up to $3,772 a year",
+"what": "For future teachers in high-need subjects, through your financial aid office.",
+"cit": "us",
+"gpa": "3.25, or a qualifying test score",
+"need": [],
+"note": "Teach four years in a high-need job within eight years, or it becomes a loan with interest.",
+"src": "listed",
+"hbcu": 0,
+"url": "https://studentaid.gov/understand-aid/types/grants/teach",
+"checked": "2026-12-29"
+},
+{
+"id": "usajobs",
+"name": "USAJOBS: federal student internships",
+"type": "Internship",
+"fields": [
+"law",
+"science",
+"ag",
+"engineering",
+"tech",
+"business",
+"health"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [],
+"roll": "New roles every week",
+"pay": "Paid federal roles",
+"what": "Every open federal internship in one search.",
+"cit": "usc",
+"gpa": "",
+"need": [
+"Federal resume, 2 pages at most, with hours per week"
+],
+"note": "Most federal jobs need US citizenship. Each posting says who can apply.",
+"src": "official",
+"hbcu": 0,
+"url": "https://intern.usajobs.gov/search/results",
+"checked": "2026-12-30"
+},
+{
+"id": "ciaa",
+"name": "CIAA Tournament and career events",
+"type": "Event",
+"fields": [
+"sport",
+"business",
+"media"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-02-22",
+"k": "event",
+"t": "to Feb 27"
+}
+],
+"roll": "",
+"pay": "Baltimore",
+"what": "HBCU basketball week. Confirm the career expo date before you travel.",
+"cit": "open",
+"gpa": "",
+"need": [],
+"note": "",
+"src": "official",
+"hbcu": 1,
+"url": "https://www.ciaatournament.org/",
+"checked": "2026-12-30"
+},
+{
+"id": "legacy",
+"name": "HBCU Legacy Bowl Career Fair",
+"type": "Event",
+"fields": [
+"all"
+],
+"years": [
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-02-26",
+"k": "event",
+"t": ""
+}
+],
+"roll": "",
+"pay": "Atlanta",
+"what": "Career fair at the College Football Hall of Fame.",
+"cit": "open",
+"gpa": "",
+"need": [
+"Printed resumes"
+],
+"note": "",
+"src": "official",
+"hbcu": 1,
+"url": "https://www.hbculegacybowl.com/career-fair",
+"checked": "2026-12-29"
+},
+{
+"id": "nsbe",
+"name": "NSBE Convention and career fair",
+"type": "Event",
+"fields": [
+"engineering",
+"tech"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-03-31",
+"k": "event",
+"t": "to Apr 4"
+}
+],
+"roll": "",
+"pay": "Boston",
+"what": "The National Society of Black Engineers' annual convention.",
+"cit": "open",
+"gpa": "",
+"need": [
+"Resume uploaded before you go"
+],
+"note": "",
+"src": "listed",
+"hbcu": 0,
+"url": "https://convention.nsbe.org/",
+"checked": "2026-12-29"
+},
+{
+"id": "manrrs",
+"name": "MANRRS Conference and Career Expo",
+"type": "Event",
+"fields": [
+"ag",
+"science"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-04-01",
+"k": "event",
+"t": "to Apr 4"
+}
+],
+"roll": "",
+"pay": "San Diego",
+"what": "Agriculture and natural resources employers recruit here.",
+"cit": "open",
+"gpa": "",
+"need": [
+"Printed resumes"
+],
+"note": "",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.manrrs.org/events/national-conference",
+"checked": "2026-12-29"
+},
+{
+"id": "cbcf",
+"name": "Congressional Black Caucus Foundation internship",
+"type": "Internship",
+"fields": [
+"law",
+"business",
+"media"
+],
+"years": [
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2026-11-30",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "$3,000 plus housing",
+"what": "Nine weeks on Capitol Hill, or a corporate track.",
+"cit": "auth",
+"gpa": "2.5",
+"need": [
+"Video",
+"Essay",
+"2 recommendation letters"
+],
+"note": "Last cycle opened September 1. Ask for letters in August.",
+"src": "listed",
+"hbcu": 0,
+"url": "https://cbcfinc.academicworks.com/opportunities",
+"checked": "2026-12-29"
+},
+{
+"id": "nsbe-s",
+"name": "NSBE scholarships",
+"type": "Scholarship",
+"fields": [
+"engineering",
+"tech"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2026-12-11",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "$5,000 to $17,500 each",
+"what": "More than 120 sponsored awards through one organization.",
+"cit": "check",
+"gpa": "About 2.5 and up",
+"need": [
+"Paid NSBE membership",
+"Verified GPA"
+],
+"note": "The last cycle opened in early September.",
+"src": "official",
+"hbcu": 0,
+"url": "https://nsbe.org/scholarships/",
+"checked": "2026-12-29"
+},
+{
+"id": "explore",
+"name": "Explore Microsoft",
+"type": "Internship",
+"fields": [
+"tech"
+],
+"years": [
+"fr",
+"so"
+],
+"dates": [
+{
+"d": "2026-12-07",
+"k": "close",
+"t": "last window we saw"
+}
+],
+"roll": "",
+"pay": "Paid",
+"what": "Twelve-week program for first- and second-years.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "Reported windows were short, in October to early December. Have your resume ready by September.",
+"src": "listed",
+"hbcu": 0,
+"url": "https://careers.microsoft.com/v2/global/en/exploremicrosoft",
+"checked": "2026-12-29"
+},
+{
+"id": "nbahbcu",
+"name": "NBA HBCU Fellowship",
+"type": "Internship",
+"fields": [
+"sport",
+"business",
+"media"
+],
+"years": [
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2026-11-30",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "Paid",
+"what": "League and team business roles for HBCU students.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "Expect it to open again around November 2027.",
+"src": "listed",
+"hbcu": 1,
+"url": "https://nbafoundation.nba.com/hbcu-fellowship/",
+"checked": "2026-12-29"
+},
+{
+"id": "tmcf-enterprise",
+"name": "TMCF Enterprise Access HBCU Scholarship",
+"type": "Scholarship",
+"fields": [
+"all"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-01-08",
+"k": "close",
+"t": "11:59 PM EST"
+}
+],
+"roll": "",
+"pay": "Up to $15,000",
+"what": "Need-based scholarship for students at TMCF member HBCUs, any major. 81 will be picked.",
+"cit": "us",
+"gpa": "2.75",
+"need": [
+"2-minute video",
+"2027–28 FAFSA on file"
+],
+"note": "",
+"src": "official",
+"hbcu": 1,
+"url": "https://tmcf.org/open-scholarships/2027-2028-tmcf-enterprise-access-hbcu-scholarship/",
+"checked": "2026-12-30"
+},
+{
+"id": "artbridges",
+"name": "Art Bridges Foundation internships",
+"type": "Internship",
+"fields": [
+"arts",
+"education",
+"media",
+"business"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-01-08",
+"k": "close",
+"t": "Summer 2027"
+},
+{
+"d": "2027-02-26",
+"k": "close",
+"t": "Academic year 2027–28"
+}
+],
+"roll": "",
+"pay": "$18 an hour, plus summer travel and housing support",
+"what": "Museum and nonprofit work in Bentonville, Arkansas. You do not need an art major.",
+"cit": "auth",
+"gpa": "",
+"need": [],
+"note": "It can close early if enough people apply.",
+"src": "official",
+"hbcu": 0,
+"url": "https://artbridgesfoundation.org/art-bridges-internship-program",
+"checked": "2026-12-30"
+},
+{
+"id": "emory-healthprep",
+"name": "Emory HealthPREP",
+"type": "Program",
+"fields": [
+"health",
+"science"
+],
+"years": [
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-01-21",
+"k": "close",
+"t": "5 PM ET"
+}
+],
+"roll": "",
+"pay": "$1,000 stipend",
+"what": "Eight-week summer program with MCAT or GRE prep, classes and mentoring for health careers.",
+"cit": "us",
+"gpa": "2.7",
+"need": [],
+"note": "You need at least two years of college courses.",
+"src": "official",
+"hbcu": 0,
+"url": "https://med.emory.edu/education/outreach-recruitment/healthprep/index.html",
+"checked": "2026-12-30"
+},
+{
+"id": "pitt-phusp",
+"name": "Pitt Public Health Undergraduate Scholars",
+"type": "Program",
+"fields": [
+"health",
+"science"
+],
+"years": [
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-01-31",
+"k": "close",
+"t": "11:59 PM ET"
+}
+],
+"roll": "",
+"pay": "See program page",
+"what": "Summer public health program at the University of Pittsburgh.",
+"cit": "us",
+"gpa": "2.7",
+"need": [
+"Transcript",
+"2 recommendation letters",
+"Resume",
+"3 short essays"
+],
+"note": "You need at least two years of college done.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.publichealth.pitt.edu/academics/other-undergraduate-opportunities/pitt-public-health-undergraduate-scholars-program-3",
+"checked": "2026-12-30"
+},
+{
+"id": "hartford-premed",
+"name": "Hartford Hospital pre-med summer program",
+"type": "Research",
+"fields": [
+"health",
+"science"
+],
+"years": [
+"jr"
+],
+"dates": [
+{
+"d": "2027-01-31",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "$4,000 stipend",
+"what": "Ten weeks of research and shadowing for pre-health students finishing junior year.",
+"cit": "us",
+"gpa": "3.4",
+"need": [
+"Transcript",
+"2 recommendation letters"
+],
+"note": "Applications are read as they come in.",
+"src": "official",
+"hbcu": 0,
+"url": "https://hartfordhealthcare.org/health-professionals/research/medical-professionals/summer-student-pre-med-research-program",
+"checked": "2026-12-30"
+},
+{
+"id": "whitney",
+"name": "Whitney Museum Hearst summer internship",
+"type": "Internship",
+"fields": [
+"arts",
+"education",
+"media"
+],
+"years": [
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-02-01",
+"k": "close"
+}
+],
+"roll": "",
+"pay": "$6,500 stipend",
+"what": "Nine weeks in one museum department in New York, with a weekly speaker series.",
+"cit": "check",
+"gpa": "",
+"need": [
+"Resume",
+"Essay",
+"1 recommendation letter"
+],
+"note": "The page says two years of college in one place and three in another. If you are a sophomore, ask the museum first.",
+"src": "official",
+"hbcu": 0,
+"url": "https://whitney.org/about/careers/internships",
+"checked": "2026-12-30"
+},
+{
+"id": "swe",
+"name": "Society of Women Engineers scholarships",
+"type": "Scholarship",
+"fields": [
+"engineering",
+"tech"
+],
+"years": [
+"fr",
+"so",
+"jr"
+],
+"dates": [
+{
+"d": "2027-02-01",
+"k": "close",
+"t": "Sophomores to seniors next year"
+}
+],
+"roll": "",
+"pay": "Amounts vary by award",
+"what": "One application for many engineering and computing scholarships.",
+"cit": "check",
+"gpa": "3.0",
+"need": [],
+"note": "Your program must be ABET accredited. Incoming first-years apply February 8 to March 31.",
+"src": "official",
+"hbcu": 0,
+"url": "https://swe.org/apply-for-a-swe-scholarship/",
+"checked": "2026-12-30"
+},
+{
+"id": "cooper-hewitt",
+"name": "Cooper Hewitt, Smithsonian Design Museum",
+"type": "Internship",
+"fields": [
+"arts",
+"education",
+"media"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-02-08",
+"k": "close",
+"t": "11:59 PM ET"
+}
+],
+"roll": "",
+"pay": "$7,000 stipend",
+"what": "Ten-week Peter A. Krueger summer internship at the national design museum in New York.",
+"cit": "auth",
+"gpa": "",
+"need": [],
+"note": "International students can apply but must be able to work in the US.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.cooperhewitt.org/internship-department-descriptions/",
+"checked": "2026-12-30"
+},
+{
+"id": "las-investigator",
+"name": "Legal Aid Society intern investigator",
+"type": "Internship",
+"fields": [
+"law"
+],
+"years": [
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-01-11",
+"k": "open",
+"t": ""
+},
+{
+"d": "2027-02-11",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "Unpaid",
+"what": "Full-time summer work on real criminal defense investigations in New York City.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "First-year students are not eligible.",
+"src": "official",
+"hbcu": 0,
+"url": "https://legalaidnyc.org/internships/",
+"checked": "2026-12-30"
+},
+{
+"id": "ncrla",
+"name": "NCRLA Foundation hospitality scholarships",
+"type": "Scholarship",
+"fields": [
+"hospitality"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-02-26",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "Amounts vary by award",
+"what": "Scholarships from the North Carolina restaurant and lodging association.",
+"cit": "check",
+"gpa": "3.0",
+"need": [],
+"note": "Many awards ask for a North Carolina school or hospitality job. Read each one.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.ncrla.org/foundation/grants-scholarships/",
+"checked": "2026-12-30"
+},
+{
+"id": "acec",
+"name": "ACEC Research Institute engineering scholarships",
+"type": "Scholarship",
+"fields": [
+"engineering"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-03-12",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "Amounts vary by award",
+"what": "National scholarships for students headed into engineering.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "The page does not list class years. State chapters set their own dates.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.acec.org/research-institute/scholarships/",
+"checked": "2026-12-30"
+},
+{
+"id": "frist",
+"name": "Frist Art Museum internship",
+"type": "Internship",
+"fields": [
+"arts",
+"education",
+"media"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-03-22",
+"k": "close",
+"t": "11:59 PM"
+}
+],
+"roll": "",
+"pay": "$16 an hour",
+"what": "Part-time summer internship in Nashville in education, design or communications.",
+"cit": "check",
+"gpa": "",
+"need": [
+"Cover letter",
+"1 recommendation letter"
+],
+"note": "Juniors and seniors get preference.",
+"src": "official",
+"hbcu": 0,
+"url": "https://fristartmuseum.org/college-internships/",
+"checked": "2026-12-30"
+},
+{
+"id": "charles-butt",
+"name": "Charles Butt Scholarship for Aspiring Teachers",
+"type": "Scholarship",
+"fields": [
+"education"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-01-10",
+"k": "close",
+"t": "Earliest campus deadline"
+},
+{
+"d": "2027-02-26",
+"k": "close",
+"t": "Prairie View A&M"
+},
+{
+"d": "2027-03-15",
+"k": "close",
+"t": "Latest campus deadline"
+}
+],
+"roll": "",
+"pay": "$8,000 or $10,000 a year",
+"what": "For future Texas public school teachers at 26 university programs, including Prairie View A&M.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "Each campus has its own deadline and rules. Find yours in the table on the page.",
+"src": "official",
+"hbcu": 0,
+"url": "https://charlesbuttfdn.smapply.io/prog/charles_butt_scholarship_for_aspiring_teachers_2027-2028/",
+"checked": "2026-12-30"
+},
+{
+"id": "hoosier-educators",
+"name": "Next Generation Hoosier Educators Scholarship",
+"type": "Scholarship",
+"fields": [
+"education"
+],
+"years": [
+"fr",
+"so"
+],
+"dates": [
+{
+"d": "2027-02-28",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "Up to $10,000 a year",
+"what": "For Indiana residents studying in Indiana to become teachers.",
+"cit": "us",
+"gpa": "3.0",
+"need": [],
+"note": "You agree to teach in Indiana for five years, or pay it back.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.in.gov/che/state-financial-aid/state-financial-aid-by-program/next-generation-hoosier-educators-scholarship/",
+"checked": "2026-12-30"
+},
+{
+"id": "newh-design",
+"name": "NEWH hospitality design scholarship",
+"type": "Scholarship",
+"fields": [
+"hospitality",
+"arts"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-02-12",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "$7,500",
+"what": "For interior design students headed into hotels and restaurants.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "The list does not show class years or GPA. Open the scholarship to check. Other NEWH awards have their own dates.",
+"src": "official",
+"hbcu": 0,
+"url": "https://newh.org/chapter-scholarships/",
+"checked": "2026-12-30"
+},
+{
+"id": "pga-tour",
+"name": "PGA TOUR summer internship",
+"type": "Internship",
+"fields": [
+"sport",
+"business",
+"media",
+"tech"
+],
+"years": [
+"so",
+"jr"
+],
+"dates": [
+{
+"d": "2027-01-08",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "Paid hourly",
+"what": "Eight weeks at PGA TOUR headquarters in Ponte Vedra Beach, Florida, in teams from marketing to finance.",
+"cit": "auth",
+"gpa": "",
+"need": [
+"Resume",
+"250-word essay",
+"Creative project for a nonprofit"
+],
+"note": "You must finish sophomore year by June 2027 and still be enrolled then. The TOUR asks you not to use AI on the application.",
+"src": "official",
+"hbcu": 0,
+"url": "https://pgatour.wd5.myworkdayjobs.com/PGATOURExternal/job/PGA-TOUR-Global-Home---Ponte-Vedra-Beach-FL/XMLNAME-2027-PGA-Tour-Summer-Internship-Program_R015374",
+"checked": "2026-12-30"
+},
+{
+"id": "sports-ref",
+"name": "Sports Reference summer internship",
+"type": "Internship",
+"fields": [
+"sport",
+"tech",
+"media"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-01-10",
+"k": "close",
+"t": "11:59 PM ET"
+}
+],
+"roll": "",
+"pay": "$23.50 an hour",
+"what": "Remote data or marketing work for the people behind Baseball Reference. Four interns.",
+"cit": "auth",
+"gpa": "",
+"need": [
+"Resume",
+"Answers to 2 prompts"
+],
+"note": "Pick one position. If you apply to more than one, none of them count. You have to work from one of about 20 states, Maryland and Virginia included. Check the list first.",
+"src": "official",
+"hbcu": 0,
+"url": "https://sports-reference-llc.breezy.hr/p/f5824de89c71-sports-reference-2027-summer-internship",
+"checked": "2026-12-30"
+},
+{
+"id": "iowa-golf",
+"name": "Iowa Golf Association, USGA Boatwright internship",
+"type": "Internship",
+"fields": [
+"sport",
+"business",
+"media"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-01-11",
+"k": "close",
+"t": "or until filled"
+}
+],
+"roll": "",
+"pay": "$15 an hour",
+"what": "Four months in Des Moines running golf championships, membership or marketing.",
+"cit": "check",
+"gpa": "",
+"need": [
+"Resume",
+"Cover letter"
+],
+"note": "You need your own housing and a car. Other state golf associations run Boatwright internships too.",
+"src": "official",
+"hbcu": 0,
+"url": "https://iowagolf.org/2027-boatwright-internship-opportunities-with-the-iga/",
+"checked": "2026-12-30"
+},
+{
+"id": "ne-sports",
+"name": "New England Sports Summit",
+"type": "Event",
+"fields": [
+"sport",
+"business"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-02-12",
+"k": "event",
+"t": ""
+}
+],
+"roll": "",
+"pay": "Worcester, MA",
+"what": "One day of panels, networking and a job fair with teams from around New England.",
+"cit": "open",
+"gpa": "",
+"need": [],
+"note": "Tickets cost money. Groups of more than 10 students pay $35 each.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.newenglandsportssummit.com/",
+"checked": "2026-12-30"
+},
+{
+"id": "sinc",
+"name": "SINC sports industry conference",
+"type": "Event",
+"fields": [
+"sport",
+"business",
+"media"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-02-19",
+"k": "event",
+"t": "to Feb 20"
+}
+],
+"roll": "",
+"pay": "Washington, DC, or online",
+"what": "Two days of panels and networking with people from leagues, teams, media and agencies.",
+"cit": "open",
+"gpa": "",
+"need": [],
+"note": "One-on-one interviews are only for people who go in person.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.sincconference.com/",
+"checked": "2026-12-30"
+},
+{
+"id": "ncaa-forum",
+"name": "NCAA Career in Sports Forum",
+"type": "Program",
+"fields": [
+"sport",
+"business"
+],
+"years": [
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-01-18",
+"k": "open",
+"t": "9 AM ET"
+},
+{
+"d": "2027-02-26",
+"k": "close",
+"t": "5 PM ET"
+}
+],
+"roll": "",
+"pay": "Free, travel and hotel covered",
+"what": "Three days in Indianapolis for 200 NCAA athletes who want to work in sports.",
+"cit": "check",
+"gpa": "",
+"need": [
+"Nomination from your school"
+],
+"note": "For NCAA athletes in their third year or later. Each school can nominate five, so ask your academic counselor early.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.ncaa.org/student-athletes/programs/career-in-sports-forum/",
+"checked": "2026-12-30"
+},
+{
+"id": "fnsna",
+"name": "National Student Nurses’ Association Foundation scholarships",
+"type": "Scholarship",
+"fields": [
+"health"
+],
+"years": [
+"fr",
+"so",
+"jr"
+],
+"dates": [
+{
+"d": "2027-01-11",
+"k": "close",
+"t": "11:59 PM ET"
+}
+],
+"roll": "",
+"pay": "Up to $10,000",
+"what": "For nursing students, and students taking the classes you need to get into nursing.",
+"cit": "us",
+"gpa": "",
+"need": [
+"Transcript",
+"Faculty form",
+"Financial aid form"
+],
+"note": "You must graduate after July 1, 2027 and take at least 6 credits a semester.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.fnsna.org/2027-undergraduate-scholarship-application",
+"checked": "2026-12-30"
+},
+{
+"id": "usu",
+"name": "Uniformed Services University summer internship",
+"type": "Research",
+"fields": [
+"health",
+"science",
+"engineering"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-01-15",
+"k": "close",
+"t": "11:59 PM ET"
+}
+],
+"roll": "",
+"pay": "$7,500 for 10 weeks",
+"what": "Medical research at the military’s health sciences university, near Washington, DC.",
+"cit": "usc",
+"gpa": "2.5",
+"need": [
+"Transcript",
+"1 recommendation"
+],
+"note": "You find your own housing. U.S. citizens only.",
+"src": "official",
+"hbcu": 0,
+"url": "https://zintellect.com/Opportunity/Details/USU-2027-0001",
+"checked": "2026-12-30"
+},
+{
+"id": "ucla-ph",
+"name": "UCLA Public Health Scholars",
+"type": "Program",
+"fields": [
+"health"
+],
+"years": [
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-01-31",
+"k": "close",
+"t": "11:59 PM PT"
+}
+],
+"roll": "",
+"pay": "$4,000, housing and some meals",
+"what": "Eight weeks of public health training and a placement in Los Angeles.",
+"cit": "us",
+"gpa": "",
+"need": [
+"Transcript",
+"Resume",
+"2 recommendation letters"
+],
+"note": "You must finish two years of college by June 2027. DACA recipients can apply.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.uclaphscholars.org/application-details",
+"checked": "2026-12-30"
+},
+{
+"id": "imhotep",
+"name": "Project IMHOTEP at Morehouse College",
+"type": "Program",
+"fields": [
+"health",
+"science"
+],
+"years": [
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-01-31",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "Stipend, housing and travel",
+"what": "Eleven weeks of public health research in Atlanta. You write and present your own project.",
+"cit": "us",
+"gpa": "2.7",
+"need": [
+"Transcripts",
+"Resume",
+"2 recommendations"
+],
+"note": "You must already be a junior or senior when you apply.",
+"src": "official",
+"hbcu": 1,
+"url": "https://morehouse.edu/academics/programs/summer-academy/project-imhotep",
+"checked": "2026-12-30"
+},
+{
+"id": "jhu-dsip",
+"name": "Johns Hopkins public health summer internship (DSIP)",
+"type": "Research",
+"fields": [
+"health",
+"science"
+],
+"years": [
+"so",
+"jr",
+"sr"
+],
+"dates": [],
+"roll": "Open now, no closing date posted",
+"pay": "$3,000 and housing",
+"what": "Eight weeks of public health or biomedical research with a Johns Hopkins mentor in Baltimore.",
+"cit": "us",
+"gpa": "",
+"need": [],
+"note": "You must finish two years of college before it starts on May 30.",
+"src": "official",
+"hbcu": 0,
+"url": "https://publichealth.jhu.edu/about/inclusion-diversity-anti-racism-and-equity-idare/diversity-summer-internship-program-for-undergraduates",
+"checked": "2026-12-30"
+},
+{
+"id": "loc",
+"name": "Library of Congress summer internship",
+"type": "Internship",
+"fields": [
+"law",
+"arts",
+"education"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-01-04",
+"k": "close",
+"t": "11:59 PM ET"
+}
+],
+"roll": "",
+"pay": "$17.78 an hour",
+"what": "Ten weeks in Washington, DC. Projects include court records, history collections and teaching.",
+"cit": "usc",
+"gpa": "",
+"need": [
+"Resume",
+"Transcript"
+],
+"note": "U.S. citizens only. Permanent residents cannot apply. First-time Library interns only.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.usajobs.gov/job/897101700",
+"checked": "2026-12-30"
+},
+{
+"id": "burr",
+"name": "Burr & Forman Pre-Law Program",
+"type": "Internship",
+"fields": [
+"law"
+],
+"years": [
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-02-05",
+"k": "close",
+"t": "11 PM CT"
+}
+],
+"roll": "",
+"pay": "Paid",
+"what": "Four weeks in June at a large law firm, in one of ten offices across the South, Chicago and Washington, DC.",
+"cit": "check",
+"gpa": "",
+"need": [
+"Transcript",
+"Resume",
+"Cover letter",
+"1 recommendation",
+"Application questions"
+],
+"note": "For students who will be juniors or seniors next fall, and recent graduates.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.burr.com/opportunity/pre-law-program",
+"checked": "2026-12-30"
+},
+{
+"id": "fsu-law",
+"name": "Florida State Law summer program for undergraduates",
+"type": "Program",
+"fields": [
+"law"
+],
+"years": [
+"fr",
+"so",
+"jr"
+],
+"dates": [
+{
+"d": "2027-03-01",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "Free, housing and meal card",
+"what": "Four weeks in June learning what law school and legal careers are like. Any major.",
+"cit": "check",
+"gpa": "",
+"need": [
+"Transcript",
+"Resume",
+"Application questions"
+],
+"note": "You pay your own way to Tallahassee.",
+"src": "official",
+"hbcu": 0,
+"url": "https://law.fsu.edu/academics/summer-for-undergraduates",
+"checked": "2026-12-30"
+},
+{
+"id": "usc-ascend",
+"name": "USC ASCEND Pre-Law Summer Institute",
+"type": "Program",
+"fields": [
+"law"
+],
+"years": [
+"fr",
+"so",
+"jr"
+],
+"dates": [
+{
+"d": "2027-02-01",
+"k": "open",
+"t": ""
+},
+{
+"d": "2027-03-31",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "Free, plus $500 toward the LSAT",
+"what": "Three weeks living at USC in Los Angeles and taking law school style classes.",
+"cit": "check",
+"gpa": "3.3",
+"need": [
+"Transcript"
+],
+"note": "You must be 18. USC covers housing, meals and up to $450 of airfare.",
+"src": "official",
+"hbcu": 0,
+"url": "https://gould.usc.edu/academics/degrees/jd/ascend-pre-law-summer-institute/",
+"checked": "2026-12-30"
+},
+{
+"id": "nsmh",
+"name": "NSMH National Conference and Career Fair",
+"type": "Event",
+"fields": [
+"hospitality",
+"business"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-02-04",
+"k": "event",
+"t": "to Feb 6"
+}
+],
+"roll": "",
+"pay": "Nashville, TN",
+"what": "The National Society of Minorities in Hospitality brings students and hotel, food and travel employers together.",
+"cit": "open",
+"gpa": "",
+"need": [],
+"note": "Registration costs money. Ask your department if it helps with travel.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.nsmh.org/",
+"checked": "2026-12-30"
+},
+{
+"id": "houston-first",
+"name": "Houston First hospitality internship",
+"type": "Internship",
+"fields": [
+"hospitality",
+"business"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-02-01",
+"k": "open",
+"t": ""
+},
+{
+"d": "2027-05-01",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "Paid",
+"what": "Eight weeks in Houston learning hotels, conventions and events.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "You pay for your own travel, housing and food.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.houstonfirst.com/about/careers/internship-program",
+"checked": "2026-12-30"
+},
+{
+"id": "penn-museum",
+"name": "Penn Museum summer internship",
+"type": "Internship",
+"fields": [
+"arts",
+"education"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-01-31",
+"k": "close",
+"t": "11:59 PM ET"
+}
+],
+"roll": "",
+"pay": "$17 an hour",
+"what": "Nine weeks in Philadelphia with collections, archives, teaching and cultural heritage.",
+"cit": "auth",
+"gpa": "",
+"need": [
+"Transcript",
+"1 recommendation letter"
+],
+"note": "Students from any college can apply. International students need CPT or OPT.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.penn.museum/learn/penn-students/summer-internship-program",
+"checked": "2026-12-30"
+},
+{
+"id": "ideal",
+"name": "IDEAL arts leadership internship, North Carolina",
+"type": "Internship",
+"fields": [
+"arts",
+"business"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-02-01",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "$4,500",
+"what": "Eight weeks with an arts group in Wake County, plus a mentor. Five interns.",
+"cit": "us",
+"gpa": "",
+"need": [],
+"note": "You must go to school in North Carolina or be from there. The pay and rules come from the job post on Duke’s career site.",
+"src": "official",
+"hbcu": 0,
+"url": "https://unitedarts.org/community/ideal-summer-internship/",
+"checked": "2026-12-30"
+},
+{
+"id": "phila-art",
+"name": "Philadelphia Museum of Art internship",
+"type": "Internship",
+"fields": [
+"arts",
+"education",
+"media"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-02-01",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "$4,000",
+"what": "Eight weeks in one museum department, with a look at how all the others work.",
+"cit": "auth",
+"gpa": "",
+"need": [
+"Resume",
+"Statement of interest",
+"Autobiographical statement",
+"Transcript",
+"1 recommendation letter"
+],
+"note": "Freshmen can apply if they finish the year by the end of spring.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.philamuseum.org/internships",
+"checked": "2026-12-30"
+},
+{
+"id": "moa-build",
+"name": "MOA design and build internship, Denver",
+"type": "Internship",
+"fields": [
+"arts",
+"engineering"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-01-05",
+"k": "open",
+"t": ""
+},
+{
+"d": "2027-02-15",
+"k": "close",
+"t": "11:59 PM MT"
+}
+],
+"roll": "",
+"pay": "$5,400 plus $300 for transit",
+"what": "Help design and build public art outdoors with the Museum of Outdoor Arts. Up to 10 interns.",
+"cit": "check",
+"gpa": "",
+"need": [
+"Resume with 2 references",
+"Portfolio of 5 to 10 pieces"
+],
+"note": "Housing is not included. Everything goes in as one PDF.",
+"src": "official",
+"hbcu": 0,
+"url": "https://moaonline.org/db-internship-2027/",
+"checked": "2026-12-30"
+},
+{
+"id": "mfa-boston",
+"name": "Museum of Fine Arts, Boston internship",
+"type": "Internship",
+"fields": [
+"arts",
+"education",
+"media"
+],
+"years": [
+"fr",
+"so",
+"jr"
+],
+"dates": [
+{
+"d": "2027-02-05",
+"k": "open",
+"t": ""
+},
+{
+"d": "2027-03-12",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "$16.80 an hour, housing help",
+"what": "Ten weeks in one of the museum’s departments. Each opening has its own rules.",
+"cit": "auth",
+"gpa": "",
+"need": [
+"Cover letter and resume in one file"
+],
+"note": "You must have finished your first year. International students need CPT or OPT.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.mfa.org/working-at-the-mfa/internships",
+"checked": "2026-12-30"
+},
+{
+"id": "umes-reu",
+"name": "UMES marine science summer research",
+"type": "Research",
+"fields": [
+"science",
+"ag"
+],
+"years": [
+"fr",
+"so",
+"jr"
+],
+"dates": [
+{
+"d": "2027-02-03",
+"k": "close"
+}
+],
+"roll": "",
+"pay": "Paid, plus housing, meals and travel",
+"what": "Ten weeks of marine and estuary research at UMES in Princess Anne, MD, May 31 to August 6.",
+"cit": "check",
+"gpa": "",
+"need": [
+"Application",
+"2 recommendation letters"
+],
+"note": "Built for rising sophomores and juniors. Students from any college can apply. Due 11:59 PM Eastern.",
+"src": "official",
+"hbcu": 1,
+"url": "https://www.umes.edu/reu/application/",
+"checked": "2026-12-30"
+},
+{
+"id": "hampton-reu",
+"name": "Hampton atmospheric science summer research",
+"type": "Research",
+"fields": [
+"science",
+"engineering"
+],
+"years": [
+"fr",
+"so",
+"jr"
+],
+"dates": [
+{
+"d": "2027-02-23",
+"k": "close"
+}
+],
+"roll": "",
+"pay": "$6,300 stipend, plus housing, meals and travel",
+"what": "Eight weeks of weather and climate research at Hampton University in Hampton, VA, May 24 to July 23.",
+"cit": "usc",
+"gpa": "",
+"need": [
+"Application"
+],
+"note": "Students from any college can apply. Confirm the documents on the program page.",
+"src": "official",
+"hbcu": 1,
+"url": "https://cas.hamptonu.edu/education/internships-fellowships/research-experience-for-undergraduates/",
+"checked": "2026-12-30"
+},
+{
+"id": "md-golf",
+"name": "Maryland State Golf Association internship (tournaments)",
+"type": "Internship",
+"fields": [
+"sport",
+"hospitality"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2026-12-31",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "$15 an hour",
+"what": "Run golf tournaments across Maryland, mid-May to mid-November, flexible dates. In Lutherville-Timonium, MD.",
+"cit": "check",
+"gpa": "",
+"need": [
+"Resume",
+"Cover letter",
+"References"
+],
+"note": "A degree in progress is preferred, not required. A communications role is open too. You arrange your own housing and transportation.",
+"src": "official",
+"hbcu": 0,
+"url": "https://jobs.dayforcehcm.com/en-US/usga/Boatwright/jobs/2580",
+"checked": "2026-12-30"
+},
+{
+"id": "nj-golf",
+"name": "NJ Golf internships (tournaments, or photo and video)",
+"type": "Internship",
+"fields": [
+"sport",
+"hospitality"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-01-01",
+"k": "close",
+"t": "or until filled"
+}
+],
+"roll": "",
+"pay": "$2,500 a month",
+"what": "Help run events, or shoot photo and video for NJ Golf. In Kenilworth, NJ.",
+"cit": "check",
+"gpa": "",
+"need": [
+"Driver's license"
+],
+"note": "A degree in progress is enough, so any year can apply. The photo and video role is a separate post on the same job board.",
+"src": "official",
+"hbcu": 0,
+"url": "https://jobs.dayforcehcm.com/en-US/usga/Boatwright/jobs/2478",
+"checked": "2026-12-30"
+},
+{
+"id": "ga-golf",
+"name": "Georgia State Golf Association internships",
+"type": "Internship",
+"fields": [
+"sport",
+"hospitality"
+],
+"years": [],
+"dates": [
+{
+"d": "2027-01-10",
+"k": "close",
+"t": "11:59 PM, when the posting expires"
+}
+],
+"roll": "",
+"pay": "$13 an hour plus overtime",
+"what": "Junior golf, golf development, marketing or foundation work, May to August. In Atlanta, GA.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "Class year not listed. You need a license and a car. This date is for the three-month junior golf role. Other roles are on the same job board with their own dates.",
+"src": "official",
+"hbcu": 0,
+"url": "https://jobs.dayforcehcm.com/en-US/usga/Boatwright/jobs/2572",
+"checked": "2026-12-30"
+},
+{
+"id": "mt-golf",
+"name": "Montana State Golf Association internships",
+"type": "Internship",
+"fields": [
+"sport",
+"hospitality"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-01-15",
+"k": "close",
+"t": "tournaments"
+},
+{
+"d": "2027-02-01",
+"k": "close",
+"t": "communications"
+},
+{
+"d": "2027-03-01",
+"k": "close",
+"t": "junior golf"
+}
+],
+"roll": "",
+"pay": "$16 to $20 an hour",
+"what": "Tournaments, communications or junior golf. In Montana.",
+"cit": "check",
+"gpa": "",
+"need": [
+"Resume",
+"Cover letter"
+],
+"note": "A degree in progress is enough, so any year can apply. You need a driver's license, your own car and your own housing. The communications and junior golf roles are separate posts. Each can close early once filled.",
+"src": "official",
+"hbcu": 0,
+"url": "https://jobs.dayforcehcm.com/en-US/usga/Boatwright/jobs/2592",
+"checked": "2026-12-30"
+},
+{
+"id": "oh-golf",
+"name": "Northern Ohio Golf Association internships",
+"type": "Internship",
+"fields": [
+"sport",
+"hospitality"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-02-01",
+"k": "close",
+"t": "or until filled"
+}
+],
+"roll": "",
+"pay": "$2,500 a month",
+"what": "Marketing, member services or tournaments. In Cleveland, OH.",
+"cit": "check",
+"gpa": "",
+"need": [
+"Resume",
+"Cover letter"
+],
+"note": "A degree in progress is enough, so any year can apply. You need a driver's license, your own car and your own housing. The job board page may come down December 31, but the posting takes applications until February 1. If the page is gone, contact the Northern Ohio Golf Association.",
+"src": "official",
+"hbcu": 0,
+"url": "https://jobs.dayforcehcm.com/en-US/usga/Boatwright/jobs/2501",
+"checked": "2026-12-30"
+},
+{
+"id": "ut-golf",
+"name": "Utah Golf Association internships",
+"type": "Internship",
+"fields": [
+"sport",
+"hospitality"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-02-12",
+"k": "close",
+"t": "or until filled"
+}
+],
+"roll": "",
+"pay": "$15 an hour",
+"what": "Championship operations, or social media and marketing. In Salt Lake City, UT.",
+"cit": "check",
+"gpa": "",
+"need": [
+"Resume",
+"Cover letter"
+],
+"note": "A degree in progress is enough, so any year can apply. You need a driver's license, your own car and your own housing. The social media role is a separate post on the same job board.",
+"src": "official",
+"hbcu": 0,
+"url": "https://jobs.dayforcehcm.com/en-US/usga/Boatwright/jobs/2518",
+"checked": "2026-12-30"
+},
+{
+"id": "ky-golf",
+"name": "Golf House Kentucky internships",
+"type": "Internship",
+"fields": [
+"sport",
+"hospitality"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-03-01",
+"k": "close",
+"t": "or sooner if filled"
+}
+],
+"roll": "",
+"pay": "$15 an hour plus overtime",
+"what": "Amateur events, junior tour or media, May 17 to August 20. In Louisville, KY.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "A degree in progress is preferred, not required. The junior tour and media roles are separate posts on the same job board.",
+"src": "official",
+"hbcu": 0,
+"url": "https://jobs.dayforcehcm.com/en-US/usga/Boatwright/jobs/2574",
+"checked": "2026-12-30"
+},
+{
+"id": "hi-golf",
+"name": "Hawaii State Golf Association internship",
+"type": "Internship",
+"fields": [
+"sport",
+"hospitality"
+],
+"years": [],
+"dates": [
+{
+"d": "2027-05-01",
+"k": "close",
+"t": "or sooner if filled"
+}
+],
+"roll": "",
+"pay": "About $22 an hour, part-time",
+"what": "Championships, seminars, media and junior golf, about May to August. In Aiea, HI.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "Class year not listed. Two spots.",
+"src": "official",
+"hbcu": 0,
+"url": "https://jobs.dayforcehcm.com/en-US/usga/Boatwright/jobs/2690",
+"checked": "2026-12-30"
+},
+{
+"id": "hi-jr-golf",
+"name": "Hawaii State Junior Golf Association internship",
+"type": "Internship",
+"fields": [
+"sport",
+"hospitality"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [],
+"roll": "Open until filled",
+"pay": "$22 an hour, or about $2,500 a month",
+"what": "Run junior golf events, up to ten months, starting February. In Honolulu, HI.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "You must be in college or have a degree, and have a license and insurance. It starts in February near Honolulu, so it may not suit students at school elsewhere.",
+"src": "official",
+"hbcu": 0,
+"url": "https://jobs.dayforcehcm.com/en-US/usga/Boatwright/jobs/2686",
+"checked": "2026-12-30"
+},
+{
+"id": "va-turf",
+"name": "Virginia State Golf Association turfgrass internship",
+"type": "Internship",
+"fields": [
+"sport",
+"ag",
+"hospitality"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [],
+"roll": "No deadline listed",
+"pay": "$2,000 a month",
+"what": "Learn golf course management outdoors, May to August. In Virginia.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "A degree in progress is enough, so any year can apply. Early mornings and lifting 40 pounds. You need a driver's license, your own car and your own housing.",
+"src": "official",
+"hbcu": 0,
+"url": "https://jobs.dayforcehcm.com/en-US/usga/Boatwright/jobs/2630",
+"checked": "2026-12-30"
+},
+{
+"id": "woosox",
+"name": "Worcester Red Sox summer internship",
+"type": "Internship",
+"fields": [
+"sport",
+"media"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-02-01",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "Paid, amount not listed",
+"what": "Ten students join one department: marketing, tickets, events, partnerships and more. Up to 28 hours a week. In Worcester, MA.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "Only for students enrolled in college. They decide as applications come in, so go early. Some departments ask for more; read them first.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.milb.com/news/2027-summer-internship-program",
+"checked": "2026-12-30"
+},
+{
+"id": "steele",
+"name": "Baseball Hall of Fame Steele Internship",
+"type": "Internship",
+"fields": [
+"sport",
+"arts",
+"media"
+],
+"years": [
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-01-31",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "$5,750 for undergraduates",
+"what": "Ten weeks in marketing, events, social media, data, museum work and more. In Cooperstown, NY.",
+"cit": "check",
+"gpa": "",
+"need": [
+"One-page resume",
+"Cover letter"
+],
+"note": "You must finish sophomore year before it starts, so current freshmen cannot apply yet. Student housing in Oneonta costs $1,600 for the summer. Archives roles are for graduate students.",
+"src": "official",
+"hbcu": 0,
+"url": "https://baseballhall.org/intern",
+"checked": "2026-12-30"
+},
+{
+"id": "little-league",
+"name": "Little League International summer internships",
+"type": "Internship",
+"fields": [
+"sport",
+"media"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [],
+"roll": "No deadline listed",
+"pay": "$18 an hour, up to 35 hours",
+"what": "Open Dec 30: graphic design, IT, merchandise, museum, sponsorship and marketing, strategy. In Williamsport, PA.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "Class year depends on the role. Merchandise is for juniors and seniors, and sponsorship prefers rising juniors and seniors. Expect a background check. Some roles have already closed.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.littleleague.org/internship-program/",
+"checked": "2026-12-30"
+},
+{
+"id": "reading",
+"name": "Reading Fightin Phils internships",
+"type": "Internship",
+"fields": [
+"sport",
+"media"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [],
+"roll": "Open now, rolling",
+"pay": "Not listed. Ask them",
+"what": "Game day roles in the press box, video, photo and stadium operations, plus full-time roles. In Reading, PA.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "Class year depends on the role. The team suggests game day roles for underclassmen. Full-time roles are for upperclassmen and recent graduates, and some are filled.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.milb.com/reading/ballpark/internships",
+"checked": "2026-12-30"
+},
+{
+"id": "winadu",
+"name": "Camp Winadu sports management internship",
+"type": "Internship",
+"fields": [
+"sport",
+"education"
+],
+"years": [],
+"dates": [],
+"roll": "No deadline listed",
+"pay": "Salary, meals, housing and travel",
+"what": "Coach a sport and work as a camp counselor, mid-June to mid-August. In Berkshire Mountains, MA.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "Class year not listed. You should have played your sport at a competitive level.",
+"src": "official",
+"hbcu": 0,
+"url": "https://winadujobs.com/",
+"checked": "2026-12-30"
+},
+{
+"id": "campwalt",
+"name": "Camp Walt Whitman counselor",
+"type": "Job",
+"fields": [
+"sport",
+"education"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [],
+"roll": "No deadline listed",
+"pay": "Salary, travel stipend, room and board",
+"what": "Lead campers aged 8 to 15, June 20 to August 12. Any major. In White Mountains, NH.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "The camp says its staff runs from freshmen to seniors and beyond. It is a counselor job; ask if it can count as an internship.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.campwalt.com/work-at-walt/",
+"checked": "2026-12-30"
+},
+{
+"id": "stl-sports",
+"name": "St. Louis Sports Commission internship",
+"type": "Internship",
+"fields": [
+"sport"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-03-19",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "Unpaid. Parking covered",
+"what": "Event operations and marketing, May to August. In St. Louis, MO.",
+"cit": "check",
+"gpa": "",
+"need": [
+"Letter of interest",
+"Resume",
+"2 recommendation letters"
+],
+"note": "For students in a sports marketing or management type program. It is 35 to 40 hours a week without pay.",
+"src": "official",
+"hbcu": 0,
+"url": "https://stlsports.org/get-involved/internships/",
+"checked": "2026-12-30"
+},
+{
+"id": "hsf",
+"name": "Hispanic Scholarship Fund Scholar Program",
+"type": "Scholarship",
+"fields": [
+"all"
+],
+"years": [
+"fr",
+"so",
+"jr"
+],
+"dates": [
+{
+"d": "2027-01-05",
+"k": "open",
+"t": ""
+},
+{
+"d": "2027-02-15",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "$500 to $5,000, based on need",
+"what": "Money plus mentors and career help. Open to every background if you support the Hispanic community.",
+"cit": "us",
+"gpa": "2.5",
+"need": [
+"2027–28 FAFSA"
+],
+"note": "DACA recipients can apply too. You must be full-time in 2027–28.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.hsf.net/scholarship/",
+"checked": "2026-12-30"
+},
+{
+"id": "apia",
+"name": "APIA Scholarship",
+"type": "Scholarship",
+"fields": [
+"all"
+],
+"years": [
+"fr",
+"so",
+"jr"
+],
+"dates": [
+{
+"d": "2027-01-15",
+"k": "close",
+"t": "11:59 PM ET"
+}
+],
+"roll": "",
+"pay": "$2,500 to $20,000",
+"what": "One application for students with high financial need who are working on a first degree.",
+"cit": "us",
+"gpa": "",
+"need": [],
+"note": "Citizens of the Marshall Islands, Micronesia and Palau can apply too.",
+"src": "official",
+"hbcu": 0,
+"url": "https://apiascholars.org/scholarships/",
+"checked": "2026-12-30"
+},
+{
+"id": "hollings",
+"name": "NOAA Hollings Scholarship",
+"type": "Scholarship",
+"fields": [
+"science",
+"ag",
+"engineering",
+"education"
+],
+"years": [
+"so"
+],
+"dates": [
+{
+"d": "2027-01-31",
+"k": "close",
+"t": "11:59 PM ET"
+}
+],
+"roll": "",
+"pay": "Up to $9,500 a year for two years, plus a paid summer internship",
+"what": "Money for junior and senior year and a 10-week NOAA internship at $700 a week. For majors tied to oceans, weather, climate or their policy and teaching.",
+"cit": "usc",
+"gpa": "3.0",
+"need": [],
+"note": "Students in the third year of a five-year degree can apply too.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.noaa.gov/office-education/hollings-scholarship",
+"checked": "2026-12-30"
+},
+{
+"id": "goldwater",
+"name": "Goldwater Scholarship",
+"type": "Scholarship",
+"fields": [
+"science",
+"engineering"
+],
+"years": [
+"so",
+"jr"
+],
+"dates": [
+{
+"d": "2027-01-29",
+"k": "close",
+"t": "5 PM CT, campus deadline is earlier"
+}
+],
+"roll": "",
+"pay": "Up to $7,500 a year",
+"what": "For students who plan a research career in science, math or engineering. Your school has to nominate you.",
+"cit": "us",
+"gpa": "3.0",
+"need": [
+"Research essay",
+"Nomination from your school"
+],
+"note": "Find your campus representative now. Campus deadlines come weeks earlier.",
+"src": "official",
+"hbcu": 0,
+"url": "https://goldwaterscholarship.gov/students/overview/",
+"checked": "2026-12-30"
+},
+{
+"id": "smeef",
+"name": "SME Education Foundation scholarships",
+"type": "Scholarship",
+"fields": [
+"engineering",
+"tech"
+],
+"years": [
+"fr",
+"so",
+"jr"
+],
+"dates": [
+{
+"d": "2027-02-01",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "$2,500 to $20,000",
+"what": "One application for more than 60 awards in manufacturing and engineering.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.smeef.org/scholarships/",
+"checked": "2026-12-30"
+},
+{
+"id": "assp",
+"name": "ASSP Foundation safety scholarships",
+"type": "Scholarship",
+"fields": [
+"science",
+"health",
+"engineering"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-02-15",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "Amounts vary by award",
+"what": "For degrees that lead to workplace health and safety. You do not need to be a member.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "You must study and live in the United States and take at least three credits.",
+"src": "official",
+"hbcu": 0,
+"url": "https://foundation.assp.org/academic-scholarships/",
+"checked": "2026-12-30"
+},
+{
+"id": "afe",
+"name": "American Floral Endowment scholarships",
+"type": "Scholarship",
+"fields": [
+"ag",
+"science",
+"arts",
+"business"
+],
+"years": [
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-05-01",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "$500 to $5,000 for most awards",
+"what": "More than 30 awards for work with plants, flowers and greenhouses. Pick up to six on one application.",
+"cit": "open",
+"gpa": "",
+"need": [],
+"note": "You qualify if you are enrolled at an accredited school in the US or Canada. Some awards add their own rules.",
+"src": "official",
+"hbcu": 0,
+"url": "https://endowment.org/apply/scholarships",
+"checked": "2026-12-30"
+},
+{
+"id": "ams-senior",
+"name": "American Meteorological Society senior scholarships",
+"type": "Scholarship",
+"fields": [
+"science"
+],
+"years": [
+"jr"
+],
+"dates": [
+{
+"d": "2027-01-31",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "$2,000 to $10,000",
+"what": "About 14 awards for students entering their last year of weather, ocean or climate study.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.ametsoc.org/ams/information-for/students/ams-scholarships-and-fellowships/",
+"checked": "2026-12-30"
+},
+{
+"id": "eatright",
+"name": "Academy of Nutrition and Dietetics Foundation scholarships",
+"type": "Scholarship",
+"fields": [
+"health"
+],
+"years": [
+"fr",
+"so",
+"jr"
+],
+"dates": [
+{
+"d": "2027-02-01",
+"k": "open",
+"t": ""
+},
+{
+"d": "2027-04-01",
+"k": "close",
+"t": "10 AM CT"
+}
+],
+"roll": "",
+"pay": "$500 to $25,000, most are $1,000 to $2,500",
+"what": "One application for every award you fit. For students in an ACEND-accredited nutrition program.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "Most awards need Academy membership or prefer it.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.eatrightfoundation.org/funding-opportunities/apply/scholarships",
+"checked": "2026-12-30"
+},
+{
+"id": "arch-next",
+"name": "Architects Foundation Next Generation Scholarship",
+"type": "Scholarship",
+"fields": [
+"arts",
+"engineering"
+],
+"years": [
+"fr"
+],
+"dates": [
+{
+"d": "2027-01-15",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "Up to $20,000, renewable",
+"what": "For first-year architecture students going into their second year.",
+"cit": "us",
+"gpa": "",
+"need": [
+"Resume",
+"Two recommendation letters",
+"Three to five creative works",
+"Three short answers"
+],
+"note": "Your degree must be NAAB-accredited.",
+"src": "official",
+"hbcu": 0,
+"url": "https://architectsfoundation.org/scholarships/next-generation-undergraduate-scholarship/",
+"checked": "2026-12-30"
+},
+{
+"id": "aaja-young",
+"name": "AAJA Al Young Sports Journalism Scholarship",
+"type": "Scholarship",
+"fields": [
+"sport",
+"media"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-01-20",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "$2,500",
+"what": "For undergraduates of Asian or Pacific Islander descent going into sports journalism.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.aaja.org/news-and-resources/scholarships-internships/",
+"checked": "2026-12-30"
+},
+{
+"id": "aaja-chin",
+"name": "AAJA Vincent Chin Memorial Scholarship and Internship",
+"type": "Scholarship",
+"fields": [
+"media"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-01-20",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "$1,500",
+"what": "For student journalists who cover their own communities.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.aaja.org/news-and-resources/scholarships-internships/",
+"checked": "2026-12-30"
+},
+{
+"id": "nenpa",
+"name": "New England Journalism Scholarships",
+"type": "Scholarship",
+"fields": [
+"media"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-03-26",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "Up to $2,000",
+"what": "For journalism students whose home is in New England. Your college can be anywhere.",
+"cit": "check",
+"gpa": "3.0",
+"need": [],
+"note": "Home state must be CT, ME, MA, NH, RI or VT, and you must be in school in fall 2027.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.nenpa.com/scholarships/",
+"checked": "2026-12-30"
+},
+{
+"id": "mbjf",
+"name": "Midwest Broadcast Journalists Foundation Diversity Scholarship",
+"type": "Scholarship",
+"fields": [
+"media"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-02-15",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "$1,500",
+"what": "For students heading into radio, TV or digital news.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "Home or school must be in ND, SD, NE, IA, WI or MN. You need one more term after spring.",
+"src": "official",
+"hbcu": 0,
+"url": "https://midwestjournalists.org/scholarships/",
+"checked": "2026-12-30"
+},
+{
+"id": "mabf",
+"name": "Michigan Association of Broadcasters Foundation Scholarship",
+"type": "Scholarship",
+"fields": [
+"media",
+"business",
+"arts"
+],
+"years": [
+"fr",
+"so",
+"jr"
+],
+"dates": [
+{
+"d": "2027-01-22",
+"k": "close",
+"t": "5 PM EST"
+}
+],
+"roll": "",
+"pay": "$4,000, $2,000 and $1,000",
+"what": "For broadcast and media students at Michigan schools, including the sales, design and marketing side.",
+"cit": "check",
+"gpa": "",
+"need": [
+"Resume",
+"Two recommendations",
+"Two work samples",
+"500-word essay"
+],
+"note": "",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.michiganmedia.com/mabf-scholarships/mab-foundation-scholarships-2/",
+"checked": "2026-12-30"
+},
+{
+"id": "nbaf",
+"name": "Nebraska Broadcasters Foundation Scholarship",
+"type": "Scholarship",
+"fields": [
+"media"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-03-01",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "Three awards of $2,000",
+"what": "For broadcasting students who went to high school or college in Nebraska.",
+"cit": "check",
+"gpa": "",
+"need": [
+"Official transcript",
+"Two recommendation letters"
+],
+"note": "You need 30 or more credits by May 31, 2027.",
+"src": "official",
+"hbcu": 0,
+"url": "https://ne-ba.org/eeo-college-scholarship-program/",
+"checked": "2026-12-30"
+},
+{
+"id": "nata",
+"name": "NATA Foundation athletic training scholarships",
+"type": "Scholarship",
+"fields": [
+"health",
+"sport"
+],
+"years": [
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-01-15",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "$2,300 to $20,000",
+"what": "For students starting or already in an accredited athletic training program.",
+"cit": "check",
+"gpa": "3.2",
+"need": [
+"Current NATA membership"
+],
+"note": "The program must be CAATE-accredited.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.natafoundation.org/education/scholarships/",
+"checked": "2026-12-30"
+},
+{
+"id": "pdk",
+"name": "PDK Educators scholarships",
+"type": "Scholarship",
+"fields": [
+"education"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-03-01",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "$500 to $4,000",
+"what": "More than 100 awards for future public school teachers, on one application.",
+"cit": "check",
+"gpa": "",
+"need": [
+"Personal statement"
+],
+"note": "You must join Educators Rising, Pi Lambda Theta or PDK first.",
+"src": "official",
+"hbcu": 0,
+"url": "https://pdkintl.org/pdk-scholarship/",
+"checked": "2026-12-30"
+},
+{
+"id": "iaba",
+"name": "International Association of Black Actuaries scholarships",
+"type": "Scholarship",
+"fields": [
+"business",
+"science"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-03-31",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "Amounts vary by award",
+"what": "For Black students who want to become actuaries.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "The Actuarial Foundation lists this date. Read the full rules on IABA’s own site.",
+"src": "listed",
+"hbcu": 0,
+"url": "https://actuarialfoundation.org/scholarships/",
+"checked": "2026-12-30"
+},
+{
+"id": "sma-venue",
+"name": "Stadium Managers Association Foundation Scholarship",
+"type": "Scholarship",
+"fields": [
+"sport",
+"hospitality"
+],
+"years": [
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-04-30",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "Three awards, amounts vary",
+"what": "For students who want to run stadiums and arenas. Two years of college finished, community service and some stadium work needed.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "We could not open the Association’s own page. Confirm the date with them first.",
+"src": "listed",
+"hbcu": 0,
+"url": "https://www.scholarships.com/scholarships/sma-foundation-student-scholarship",
+"checked": "2026-12-30"
+},
+{
+"id": "boren",
+"name": "Boren Scholarship",
+"type": "Scholarship",
+"fields": [
+"law",
+"all"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-01-27",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "Up to $25,000",
+"what": "Study abroad and learn a language the US government needs. Good for government, policy and security careers.",
+"cit": "usc",
+"gpa": "",
+"need": [],
+"note": "You agree to work for the federal government for a time afterward. Ask about your campus deadline.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.borenawards.org/",
+"checked": "2026-12-30"
+},
+{
+"id": "livemas",
+"name": "Taco Bell Live Más Scholarship",
+"type": "Scholarship",
+"fields": [
+"all"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-01-05",
+"k": "close",
+"t": "5 PM Pacific"
+}
+],
+"roll": "",
+"pay": "Amounts vary. Past winners got $25,000",
+"what": "No GPA and no test scores. Tell them what you care about and what you want to do with it.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "Read the age and school rules on the page before you start.",
+"src": "official",
+"hbcu": 0,
+"url": "https://tacobellfoundation.org/live-mas-scholarship/",
+"checked": "2026-12-31"
+},
+{
+"id": "ffa",
+"name": "National FFA scholarships",
+"type": "Scholarship",
+"fields": [
+"ag"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-01-14",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "Nearly $2.5 million across all awards",
+"what": "For FFA members in college and high school. One application covers many awards.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "You must be an FFA member.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.ffa.org/participate/grants-and-scholarships/scholarships/",
+"checked": "2026-12-31"
+},
+{
+"id": "spencer",
+"name": "Spencer risk and insurance scholarships",
+"type": "Scholarship",
+"fields": [
+"business",
+"tech"
+],
+"years": [
+"fr",
+"so",
+"jr"
+],
+"dates": [
+{
+"d": "2027-01-15",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "$5,000 to $10,000",
+"what": "For students who want to work in insurance, risk or actuarial science. Any major can apply.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "You must be in school full-time in the US or Canada next fall. If the form asks for a key, type Spencer.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.spencered.org/scholarships",
+"checked": "2026-12-31"
+},
+{
+"id": "dow-cyber",
+"name": "Department of War Cyber Service Academy scholarship",
+"type": "Scholarship",
+"fields": [
+"tech",
+"engineering"
+],
+"years": [
+"so",
+"jr"
+],
+"dates": [
+{
+"d": "2027-01-31",
+"k": "close",
+"t": "noon ET"
+}
+],
+"roll": "",
+"pay": "Full tuition and fees, plus $29,000 a year",
+"what": "Pays for your last years of a cyber degree. You work for the department after you graduate.",
+"cit": "usc",
+"gpa": "3.2",
+"need": [],
+"note": "Your school has to be a cyber center of excellence and picks who it puts forward. This link is Virginia Tech’s page. Ask your own cyber department.",
+"src": "listed",
+"hbcu": 0,
+"url": "https://hume.vt.edu/undergraduate-education/workforce-development-programs/dod-cyber-scholarship-program.html",
+"checked": "2026-12-31"
+},
+{
+"id": "cchs-co",
+"name": "Colorado community service scholarship",
+"type": "Scholarship",
+"fields": [
+"all"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-02-01",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "$2,000, twelve awards",
+"what": "For Colorado residents who volunteer. College students already enrolled can apply.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "Colorado residents only.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.coloradocouncil.org/volunteerism-community-service-scholarship",
+"checked": "2026-12-31"
+},
+{
+"id": "ngc",
+"name": "National Garden Clubs college scholarships",
+"type": "Scholarship",
+"fields": [
+"ag",
+"science"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-02-01",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "Amounts vary",
+"what": "For majors in plants, horticulture and the environment.",
+"cit": "check",
+"gpa": "",
+"need": [
+"Transcript",
+"One-page letter",
+"2 recommendation letters",
+"Financial aid form"
+],
+"note": "Read which class years can apply. You send it through your state garden club.",
+"src": "official",
+"hbcu": 0,
+"url": "https://gardenclub.org/college-scholarships",
+"checked": "2026-12-31"
+},
+{
+"id": "fsisac",
+"name": "FS-ISAC Future Leaders in Cyber Scholarship",
+"type": "Scholarship",
+"fields": [
+"tech",
+"business"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-03-08",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "$10,000",
+"what": "For cybersecurity students who like finance. You also get a mentor and a paid trip to a summit.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "Based on grades and goals, not need.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.fsisac.com/scholarship",
+"checked": "2026-12-31"
+},
+{
+"id": "asa-student",
+"name": "American Society of Agronomy student awards",
+"type": "Scholarship",
+"fields": [
+"ag",
+"science"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-01-19",
+"k": "open",
+"t": ""
+},
+{
+"d": "2027-03-11",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "Amounts vary by award",
+"what": "Awards for students in crops, soil and the environment.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "Each award has its own rules.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.agronomy.org/awards",
+"checked": "2026-12-31"
+},
+{
+"id": "ola",
+"name": "Organization of Latino Actuaries scholarships",
+"type": "Scholarship",
+"fields": [
+"business",
+"science"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-01-01",
+"k": "open",
+"t": ""
+},
+{
+"d": "2027-03-31",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "Amounts vary",
+"what": "For students who want to become actuaries and will be at a US college next year.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "",
+"src": "official",
+"hbcu": 0,
+"url": "https://latinoactuaries.org/scholarships/",
+"checked": "2026-12-31"
+},
+{
+"id": "anca",
+"name": "Army Nurse Corps Association scholarship",
+"type": "Scholarship",
+"fields": [
+"health"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-03-31",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "$3,000",
+"what": "For nursing students who served in the Army, or whose parent, spouse or child did.",
+"cit": "usc",
+"gpa": "",
+"need": [],
+"note": "The rules are from the Association’s page. The date comes from a scholarship list, so confirm it with them.",
+"src": "listed",
+"hbcu": 0,
+"url": "https://e-anca.org/Scholarships",
+"checked": "2026-12-31"
+},
+{
+"id": "acfef",
+"name": "American Culinary Federation scholarships",
+"type": "Scholarship",
+"fields": [
+"hospitality"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-04-30",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "Up to $2,500",
+"what": "For culinary students in college, certificate or apprentice programs.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "There is a second round every year on October 31.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.acfchefs.org/ACF/Education/Scholarships/",
+"checked": "2026-12-31"
+},
+{
+"id": "sagaa",
+"name": "SAGAA actuary scholarships",
+"type": "Scholarship",
+"fields": [
+"business",
+"science"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-04-06",
+"k": "open",
+"t": ""
+},
+{
+"d": "2027-05-28",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "Amounts vary",
+"what": "From the Sexuality and Gender Alliance of Actuaries, for future actuaries.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "The Actuarial Foundation lists these dates. Read the full rules with SAGAA.",
+"src": "listed",
+"hbcu": 0,
+"url": "https://actuarialfoundation.org/scholarships/",
+"checked": "2026-12-31"
+},
+{
+"id": "asme-sch",
+"name": "ASME mechanical engineering scholarships",
+"type": "Scholarship",
+"fields": [
+"engineering"
+],
+"years": [
+"fr",
+"so",
+"jr"
+],
+"dates": [],
+"roll": "Open now",
+"pay": "Amounts vary",
+"what": "One application for next school year’s awards. For mechanical engineering and close majors.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "You need an ASME student membership to log in, and your program must be ABET accredited. Check the closing date first.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.asme.org/asme-programs/engineering-scholarships",
+"checked": "2026-12-31"
+},
+{
+"id": "asce-sch",
+"name": "ASCE civil engineering scholarships",
+"type": "Scholarship",
+"fields": [
+"engineering"
+],
+"years": [
+"fr",
+"so",
+"jr"
+],
+"dates": [
+{
+"d": "2027-01-15",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "$2,500 to $5,000",
+"what": "Several awards for civil engineering students.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "You must be an ASCE student member. Joining is free.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.asce.org/career-growth/awards-and-honors/scholarships",
+"checked": "2027-01-01"
+},
+{
+"id": "naba",
+"name": "NABA accounting and business scholarships",
+"type": "Scholarship",
+"fields": [
+"business"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [],
+"roll": "Check the date",
+"pay": "$2,500 to $10,000",
+"what": "More than 150 awards a year for accounting, finance and business students.",
+"cit": "us",
+"gpa": "",
+"need": [],
+"note": "You must be an active NABA student member.",
+"src": "official",
+"hbcu": 0,
+"url": "https://nabainc.org/scholarships/",
+"checked": "2026-12-31"
+},
+{
+"id": "nbna",
+"name": "National Black Nurses Association scholarships",
+"type": "Scholarship",
+"fields": [
+"health"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [],
+"roll": "Check the date",
+"pay": "$1,000 and up",
+"what": "For nursing students at every level.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "Awards change each year. Read which ones are open.",
+"src": "official",
+"hbcu": 0,
+"url": "https://nbna.org/programs-committees/programs/scholarships/",
+"checked": "2026-12-31"
+},
+{
+"id": "ift",
+"name": "Institute of Food Technologists scholarships",
+"type": "Scholarship",
+"fields": [
+"ag",
+"science"
+],
+"years": [
+"fr",
+"so",
+"jr"
+],
+"dates": [],
+"roll": "Next round posts in January",
+"pay": "Amounts vary",
+"what": "For food science majors going back to school in the fall.",
+"cit": "check",
+"gpa": "3.0",
+"need": [],
+"note": "",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.ift.org/advance-your-career/students/scholarships",
+"checked": "2026-12-31"
+},
+{
+"id": "kdp",
+"name": "Kappa Delta Pi education scholarships",
+"type": "Scholarship",
+"fields": [
+"education"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [],
+"roll": "Next round posts in early 2027",
+"pay": "Amounts vary",
+"what": "For future teachers who belong to the education honor society.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "Most awards are for members.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.kdp.org/teacher-resources/scholarships",
+"checked": "2026-12-31"
+},
+{
+"id": "nspe",
+"name": "NSPE engineering scholarships",
+"type": "Scholarship",
+"fields": [
+"engineering"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [],
+"roll": "Opens in early 2027",
+"pay": "Amounts vary",
+"what": "From the National Society of Professional Engineers.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.nspe.org/career-growth/scholarships",
+"checked": "2026-12-31"
+},
+{
+"id": "prsa",
+"name": "PRSA Foundation scholarships",
+"type": "Scholarship",
+"fields": [
+"media",
+"business"
+],
+"years": [
+"so",
+"jr"
+],
+"dates": [],
+"roll": "Dates vary by award",
+"pay": "$1,000 to $2,500 for most",
+"what": "For public relations, communications and journalism students.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "Several need you to be a PRSSA member.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.prsafoundation.org/scholarships-awards/",
+"checked": "2026-12-31"
+},
+{
+"id": "gca",
+"name": "Garden Club of America scholarships",
+"type": "Scholarship",
+"fields": [
+"ag",
+"science",
+"arts"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [],
+"roll": "Dates vary by award",
+"pay": "Amounts vary",
+"what": "More than a dozen areas: plants, conservation, pollinators, landscape design.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "You can apply for one a year.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.gcamerica.org/scholarships",
+"checked": "2026-12-31"
+},
+{
+"id": "fsf",
+"name": "Fashion Scholarship Fund",
+"type": "Scholarship",
+"fields": [
+"arts",
+"business"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [],
+"roll": "Check the date",
+"pay": "Amounts vary",
+"what": "A yearly contest for fashion students: design, business, marketing and more.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "Ask your department how your school enters.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.fashionscholarshipfund.org/",
+"checked": "2026-12-31"
+},
+{
+"id": "voyager",
+"name": "Voyager Scholarship, Obama Foundation and Airbnb",
+"type": "Scholarship",
+"fields": [
+"law",
+"all"
+],
+"years": [
+"so"
+],
+"dates": [],
+"roll": "Next round not posted yet",
+"pay": "Up to $25,000 a year, plus $10,000 for a summer trip",
+"what": "For sophomores who want a career in public service. Covers junior and senior year.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "Look at it now so you are ready when it opens.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.obama.org/programs/voyager-scholarship/",
+"checked": "2026-12-31"
+},
+{
+"id": "hei-fellow",
+"name": "Health Effects Institute summer fellowship",
+"type": "Research",
+"fields": [
+"science",
+"health"
+],
+"years": [
+"so",
+"jr"
+],
+"dates": [
+{
+"d": "2027-01-05",
+"k": "close",
+"t": "11:59 PM ET"
+}
+],
+"roll": "",
+"pay": "$8,000",
+"what": "Research air quality and health with a mentor. Made for people new to research.",
+"cit": "auth",
+"gpa": "",
+"need": [],
+"note": "You pick three mentors, so read that list first.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.healtheffects.org/research/funding/fellowship",
+"checked": "2026-12-31"
+},
+{
+"id": "genteach-md",
+"name": "Generation Teach fellowship, Howard County, Maryland",
+"type": "Program",
+"fields": [
+"education"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-01-15",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "$4,000, plus $1,565 for school",
+"what": "Three weeks of training, then five weeks teaching elementary students. Any major.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "No teaching experience needed. An AmeriCorps program, so ask them about citizenship rules.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.ncas-m.org/applications-open-2027-generation-teach-americorps-summer-teaching-fellowship/",
+"checked": "2026-12-31"
+},
+{
+"id": "imet",
+"name": "Marine science internship in Baltimore (IMET)",
+"type": "Research",
+"fields": [
+"science",
+"ag"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-02-01",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "$16 an hour",
+"what": "Nine weeks of marine and environmental research in Baltimore, MD.",
+"cit": "check",
+"gpa": "",
+"need": [
+"Resume",
+"Transcript",
+"Personal statement"
+],
+"note": "They like rising juniors and seniors. They plan to offer free housing if you live outside Baltimore.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.umces.edu/imet-undergraduate-summer-internship/",
+"checked": "2026-12-31"
+},
+{
+"id": "risc-umd",
+"name": "University of Maryland RISC summer program",
+"type": "Internship",
+"fields": [
+"tech",
+"engineering",
+"science",
+"law"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-02-01",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "$9,000 to $12,000",
+"what": "Ten weeks on real security problems. Mostly online, some in College Park, MD.",
+"cit": "usc",
+"gpa": "",
+"need": [],
+"note": "For computer, data, engineering, math, science, language and politics majors.",
+"src": "official",
+"hbcu": 0,
+"url": "https://blog.umd.edu/bsos/2026/11/23/apply-for-the-2027-risc-summer-program/",
+"checked": "2026-12-31"
+},
+{
+"id": "sumr",
+"name": "Penn health research internship (SUMR)",
+"type": "Research",
+"fields": [
+"health",
+"business",
+"science"
+],
+"years": [
+"fr",
+"so",
+"jr"
+],
+"dates": [
+{
+"d": "2027-02-01",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "Paid",
+"what": "Work with University of Pennsylvania professors on health care research in Philadelphia, PA.",
+"cit": "check",
+"gpa": "",
+"need": [
+"Recommendation letters"
+],
+"note": "Ask for your letters a month early.",
+"src": "official",
+"hbcu": 0,
+"url": "https://ldi.upenn.edu/education/penn-ldi-training-programs/sumr/",
+"checked": "2027-01-01"
+},
+{
+"id": "cnh-ed",
+"name": "Children’s National emergency research internship",
+"type": "Internship",
+"fields": [
+"health",
+"science"
+],
+"years": [
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-02-15",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "Unpaid. A stipend may be available",
+"what": "Twelve weeks in the emergency department at Children’s National in Washington, DC.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "Ten interns. You work 32 hours a week, nights and weekends included.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.childrensnational.org/for-healthcare-professionals/healthcare-education/research-education/emergency-department-clinical-research-internship",
+"checked": "2026-12-31"
+},
+{
+"id": "mo-health",
+"name": "Missouri public health internships",
+"type": "Internship",
+"fields": [
+"health",
+"science"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-03-14",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "$20 an hour, up to $6,400",
+"what": "Work at a local health department in Missouri. Nursing, public health and other majors.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "The state pays you, but you still have to be picked by a health department.",
+"src": "official",
+"hbcu": 0,
+"url": "https://health.mo.gov/prevention/local-public-health-agencies/public-health-internships",
+"checked": "2026-12-31"
+},
+{
+"id": "balt-mima",
+"name": "Baltimore Mayor’s Office of Immigrant Affairs internship",
+"type": "Internship",
+"fields": [
+"law",
+"media",
+"education"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-04-10",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "Unpaid",
+"what": "Twelve weeks in city government, helping immigrant communities in Baltimore, MD.",
+"cit": "check",
+"gpa": "",
+"need": [
+"Resume",
+"Transcript",
+"Cover letter",
+"Recommendation letter"
+],
+"note": "Ask your school about credit, work-study or a stipend.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.baltimorecity.gov/mima/work-with-us/internships",
+"checked": "2026-12-31"
+},
+{
+"id": "redwings",
+"name": "Rochester Red Wings internships",
+"type": "Internship",
+"fields": [
+"sport",
+"media",
+"business",
+"arts",
+"tech"
+],
+"years": [
+"so",
+"jr",
+"sr"
+],
+"dates": [],
+"roll": "Open now",
+"pay": "College credit. Ask about pay",
+"what": "Triple-A baseball in Rochester, New York. Media, graphics, photos, fan experience, ballpark operations.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "You have to earn college credit for it.",
+"src": "official",
+"hbcu": 0,
+"url": "https://www.milb.com/rochester/ballpark/internships",
+"checked": "2026-12-31"
+},
+{
+"id": "tobs",
+"name": "Smithfield Tobs baseball internship, summer 2027",
+"type": "Internship",
+"fields": [
+"sport",
+"media",
+"business",
+"hospitality",
+"health"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [],
+"roll": "Open now",
+"pay": "See listing",
+"what": "Collegiate summer baseball in Smithfield, North Carolina. Sales, promotions, events and athletic training.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "Small staff, so you get real responsibility.",
+"src": "official",
+"hbcu": 0,
+"url": "https://smithfieldtobs.com/about/front-office-employment/",
+"checked": "2026-12-31"
+},
+{
+"id": "argonne",
+"name": "Argonne National Laboratory summer internship",
+"type": "Internship",
+"fields": [
+"science",
+"engineering",
+"tech"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [
+{
+"d": "2027-02-05",
+"k": "close",
+"t": ""
+}
+],
+"roll": "",
+"pay": "See listing",
+"what": "One application for summer roles at a national lab near Chicago, Illinois.",
+"cit": "check",
+"gpa": "",
+"need": [],
+"note": "We read this date in a search result, not on the page itself. Confirm it when you open it.",
+"src": "listed",
+"hbcu": 0,
+"url": "https://argonne.wd1.myworkdayjobs.com/en-US/EDU_PUB/job/Undergraduate-Seasonal-Intern-General-Application---Summer-2027_423618",
+"checked": "2026-12-31"
+}
+]

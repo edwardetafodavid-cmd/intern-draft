@@ -1,0 +1,561 @@
+{
+ "checked": "2026-12-30",
+ "schools": {
+  "163338": [
+   {
+    "k": "job",
+    "t": "Student Job Board",
+    "s": "Public list of campus jobs. Recent posts include a sport management and exercise science tutor, a storytelling intern and a math teaching assistant. Look at the post date before you apply.",
+    "url": "https://www.umes.edu/hr/student-job-board/",
+    "y": [
+     "fr",
+     "so",
+     "jr",
+     "sr"
+    ]
+   },
+   {
+    "k": "job",
+    "t": "Writing Center tutor",
+    "s": "Help other students with their writing. Posted in February 2026, so ask if they are hiring again.",
+    "url": "https://www.umes.edu/hr/student-job-board/",
+    "pay": "$15 an hour",
+    "y": [
+     "fr",
+     "so",
+     "jr",
+     "sr"
+    ]
+   },
+   {
+    "k": "research",
+    "t": "Marine science summer research",
+    "s": "Ten paid weeks, May 31 to August 6, with housing, meals and travel covered. Built for rising sophomores and juniors, and any college student can apply. You need 2 references.",
+    "url": "https://www.umes.edu/reu/application/",
+    "d": "2027-02-03",
+    "dt": "close",
+    "pay": "Stipend, housing and meals",
+    "y": [
+     "fr",
+     "so",
+     "jr"
+    ],
+    "open": 1
+   },
+   {
+    "k": "research",
+    "t": "Student research symposium",
+    "s": "Students present their own research posters. The last one was December 3, so start looking for a project and a professor this spring.",
+    "url": "https://www.umes.edu/sans/center-for-student-excellence/",
+    "y": [
+     "fr",
+     "so",
+     "jr",
+     "sr"
+    ]
+   }
+  ],
+  "163453": [
+   {
+    "k": "career",
+    "t": "Center for Career Development",
+    "s": "Resume help, mock interviews, career fairs, a Career Closet with clothes for interviews, and free job simulations. Jobs are on Handshake.",
+    "url": "https://www.morgan.edu/office-of-undergraduate-research/find-opportunities/find-internships-and-experiential-learning-opportunities",
+    "y": [
+     "fr",
+     "so",
+     "jr",
+     "sr"
+    ]
+   },
+   {
+    "k": "research",
+    "t": "Office of Undergraduate Research",
+    "s": "Find a professor to work with and search summer research programs. For any major, not only science.",
+    "url": "https://www.morgan.edu/office-of-undergraduate-research/find-opportunities/find-internships-and-experiential-learning-opportunities",
+    "y": [
+     "fr",
+     "so",
+     "jr",
+     "sr"
+    ]
+   },
+   {
+    "k": "event",
+    "t": "Morgan events calendar",
+    "s": "Everything happening on campus, with a way to register.",
+    "url": "https://events.morgan.edu/",
+    "y": [
+     "fr",
+     "so",
+     "jr",
+     "sr"
+    ]
+   }
+  ],
+  "162007": [
+   {
+    "k": "career",
+    "t": "The Engage Center",
+    "s": "The career office is now part of the Engage Center. It handles jobs, internships and career fairs each fall and spring. Listings are on Handshake.",
+    "url": "https://www.bowiestate.edu/about/administration-and-governance/division-of-academic-affairs/engage-center/students_and_alumni/job_and_internship_opportunities.php",
+    "y": [
+     "fr",
+     "so",
+     "jr",
+     "sr"
+    ]
+   },
+   {
+    "k": "job",
+    "t": "Work on campus",
+    "s": "Starting points the school lists: Federal Work-Study, Saxbys and Aladdin Hospitality.",
+    "url": "https://www.bowiestate.edu/about/administration-and-governance/division-of-academic-affairs/engage-center/students_and_alumni/job_and_internship_opportunities.php",
+    "y": [
+     "fr",
+     "so",
+     "jr",
+     "sr"
+    ]
+   },
+   {
+    "k": "research",
+    "t": "Center for Data Analytics summer research",
+    "s": "Eight weeks on real data projects with professors. Twenty students did it in summer 2026. Ask about 2027.",
+    "url": "https://bowiestate.edu/about/news/2026/20-bulldogs-gain-hands-on-experience-through-center-for-data-analytics-inaugural-summer-research-internship.php",
+    "y": [
+     "fr",
+     "so",
+     "jr",
+     "sr"
+    ]
+   }
+  ],
+  "131520": [
+   {
+    "k": "career",
+    "t": "Center for Career and Professional Success",
+    "s": "Career coaching, fairs, campus employment and Federal Work-Study in one office. Jobs are on Handshake.",
+    "url": "https://careerservices.howard.edu/",
+    "y": [
+     "fr",
+     "so",
+     "jr",
+     "sr"
+    ]
+   },
+   {
+    "k": "research",
+    "t": "Undergraduate research and Ukweli",
+    "s": "Research in every major, plus Ukweli, a student-run journal that publishes undergraduate writing.",
+    "url": "https://ous.howard.edu/careers-beyond/experiential-learning/undergraduate-research",
+    "y": [
+     "fr",
+     "so",
+     "jr",
+     "sr"
+    ]
+   },
+   {
+    "k": "job",
+    "t": "Micro-internships and externships",
+    "s": "Micro-internships are short paid projects. Externships let you shadow a job for a few days.",
+    "url": "https://ous.howard.edu/career-resources/internship-resources",
+    "y": [
+     "fr",
+     "so",
+     "jr",
+     "sr"
+    ]
+   }
+  ],
+  "131399": [
+   {
+    "k": "research",
+    "t": "CAM-STAR research assistants",
+    "s": "Paid research in advanced manufacturing and space technology. The center also helps students apply for NASA summer internships.",
+    "url": "https://www.udc.edu/seas/research-centers/cam-star/career-opportunities",
+    "pay": "Stipend",
+    "y": [
+     "fr",
+     "so",
+     "jr",
+     "sr"
+    ]
+   },
+   {
+    "k": "research",
+    "t": "Biomedical engineering assistantships",
+    "s": "Paid spots each year, 20 hours a week for 10 weeks in summer and 5 hours a week in the school year. Some need US citizenship or permanent residency.",
+    "url": "https://www.udc.edu/seas/research-centers/cbre/assistantship",
+    "pay": "Paid",
+    "y": [
+     "fr",
+     "so",
+     "jr",
+     "sr"
+    ]
+   }
+  ],
+  "234155": [
+   {
+    "k": "event",
+    "t": "Pathways to the Dream Career Expo",
+    "s": "Virginia State’s spring career fair. Students register online.",
+    "url": "https://www.vsu.edu/career-services/",
+    "d": "2027-02-16",
+    "dt": "event",
+    "y": [
+     "fr",
+     "so",
+     "jr",
+     "sr"
+    ]
+   },
+   {
+    "k": "career",
+    "t": "Career Services",
+    "s": "Coaching, resume review, micro-internships and listings on Handshake and internXL.",
+    "url": "https://www.vsu.edu/career-services/",
+    "y": [
+     "fr",
+     "so",
+     "jr",
+     "sr"
+    ]
+   },
+   {
+    "k": "research",
+    "t": "Summer research in agriculture and STEM",
+    "s": "Ten weeks with a professor, on or off campus. The professor puts your name on the project, so ask one early.",
+    "url": "https://www.vsu.edu/research/undergraduate-research/hbcu-up/undergrad-research.php",
+    "y": [
+     "fr",
+     "so",
+     "jr",
+     "sr"
+    ],
+    "cit": "us"
+   }
+  ],
+  "232937": [
+   {
+    "k": "event",
+    "t": "Spring Career Expo, in person",
+    "s": "11 AM to 2 PM, for every major and class year. Bring a resume.",
+    "url": "https://careerservices.nsu.edu/",
+    "d": "2027-02-24",
+    "dt": "event",
+    "y": [
+     "fr",
+     "so",
+     "jr",
+     "sr"
+    ]
+   },
+   {
+    "k": "event",
+    "t": "Spring Career Expo, online",
+    "s": "11 AM to 4 PM. Good practice if crowds make you nervous.",
+    "url": "https://careerservices.nsu.edu/",
+    "d": "2027-03-03",
+    "dt": "event",
+    "y": [
+     "fr",
+     "so",
+     "jr",
+     "sr"
+    ]
+   },
+   {
+    "k": "event",
+    "t": "Graduated: Now What?",
+    "s": "A free online fair from 12 to 2 PM.",
+    "url": "https://careerservices.nsu.edu/",
+    "d": "2027-01-13",
+    "dt": "event",
+    "y": [
+     "jr",
+     "sr"
+    ]
+   },
+   {
+    "k": "lead",
+    "t": "Presidential Internship Program",
+    "s": "Work under a campus leader and get feedback the whole way. Only 10 to 15 students are picked. You need a resume, an application and an interview.",
+    "url": "https://www.nsu.edu/Campus-Life/Services-Resources/Career-Services/About",
+    "pay": "3.0 GPA or higher",
+    "y": [
+     "fr",
+     "so",
+     "jr",
+     "sr"
+    ]
+   }
+  ],
+  "232265": [
+   {
+    "k": "research",
+    "t": "Atmospheric science summer research",
+    "s": "Eight weeks, May 24 to July 23, with housing and a meal plan. Any US student can apply, not only Hampton.",
+    "url": "https://cas.hamptonu.edu/education/internships-fellowships/research-experience-for-undergraduates/",
+    "d": "2027-02-23",
+    "dt": "close",
+    "pay": "$6,300 stipend, plus travel money",
+    "y": [
+     "fr",
+     "so",
+     "jr",
+     "sr"
+    ],
+    "open": 1,
+    "cit": "us"
+   },
+   {
+    "k": "lead",
+    "t": "William R. Harvey Leadership Institute",
+    "s": "Earn a minor in leadership studies, with a 400-hour service-learning internship.",
+    "url": "https://home.hamptonu.edu/leadership/",
+    "y": [
+     "fr",
+     "so",
+     "jr",
+     "sr"
+    ]
+   },
+   {
+    "k": "career",
+    "t": "Career Center and co-op credit",
+    "s": "Internships can count for class credit. You need a 2.5 GPA and approval before you start.",
+    "url": "https://home.hamptonu.edu/career/students/",
+    "y": [
+     "fr",
+     "so",
+     "jr",
+     "sr"
+    ]
+   }
+  ],
+  "234164": [
+   {
+    "k": "money",
+    "t": "Internship program with a tuition discount",
+    "s": "Get placed on or off campus. Students who qualify pay less tuition. Ask Financial Aid if you qualify.",
+    "url": "https://www.vuu.edu/academics-at-union/student-success/workforce-development-and-training/internships",
+    "pay": "Tuition reduction",
+    "y": [
+     "fr",
+     "so",
+     "jr",
+     "sr"
+    ]
+   },
+   {
+    "k": "money",
+    "t": "Workforce Scholarship",
+    "s": "Money for students who do an internship and go to career workshops and fairs.",
+    "url": "https://www.vuu.edu/academics-at-union/student-success/workforce-development-and-training",
+    "y": [
+     "fr",
+     "so",
+     "jr",
+     "sr"
+    ]
+   }
+  ]
+ },
+ "near": {
+  "ciaa": [
+   "Baltimore",
+   [
+    "MD",
+    "DC",
+    "VA",
+    "DE",
+    "PA"
+   ]
+  ],
+  "legacy": [
+   "Atlanta",
+   [
+    "GA",
+    "AL",
+    "SC",
+    "TN",
+    "NC"
+   ]
+  ],
+  "nsbe": [
+   "Boston",
+   [
+    "MA",
+    "RI",
+    "CT",
+    "NH",
+    "ME",
+    "VT"
+   ]
+  ],
+  "ne-sports": [
+   "New England",
+   [
+    "MA",
+    "RI",
+    "CT",
+    "NH",
+    "ME",
+    "VT"
+   ]
+  ]
+ },
+ "todo": [
+  [
+   1,
+   "Go to your school’s spring career fair, even with no experience",
+   [
+    "fr",
+    "so",
+    "jr",
+    "sr"
+   ]
+  ],
+  [
+   1,
+   "Ask for recommendation letters before you need them",
+   [
+    "fr",
+    "so",
+    "jr",
+    "sr"
+   ]
+  ],
+  [
+   2,
+   "Finish summer applications. Many close this month",
+   [
+    "fr",
+    "so",
+    "jr",
+    "sr"
+   ]
+  ],
+  [
+   2,
+   "Ask one professor about research",
+   [
+    "fr",
+    "so"
+   ]
+  ],
+  [
+   3,
+   "Follow up on every application you sent",
+   [
+    "fr",
+    "so",
+    "jr",
+    "sr"
+   ]
+  ],
+  [
+   4,
+   "Lock in a summer plan",
+   [
+    "fr",
+    "so"
+   ]
+  ],
+  [
+   4,
+   "Compare offers and ask questions before you say yes",
+   [
+    "jr",
+    "sr"
+   ]
+  ],
+  [
+   5,
+   "Put this year’s work on your resume while you remember it",
+   [
+    "fr",
+    "so",
+    "jr",
+    "sr"
+   ]
+  ],
+  [
+   6,
+   "Meet one new person a week at your summer job",
+   [
+    "fr",
+    "so",
+    "jr",
+    "sr"
+   ]
+  ],
+  [
+   7,
+   "Big companies open summer jobs for juniors. Get your resume ready",
+   [
+    "so",
+    "jr"
+   ]
+  ],
+  [
+   8,
+   "Apply early for next summer and for full-time jobs",
+   [
+    "jr",
+    "sr"
+   ]
+  ],
+  [
+   9,
+   "Go to the fall career fair with a clean resume",
+   [
+    "fr",
+    "so",
+    "jr",
+    "sr"
+   ]
+  ],
+  [
+   9,
+   "Join one club and offer to help run something",
+   [
+    "fr",
+    "so"
+   ]
+  ],
+  [
+   10,
+   "Meet alumni at homecoming",
+   [
+    "fr",
+    "so",
+    "jr",
+    "sr"
+   ]
+  ],
+  [
+   11,
+   "Search winter break programs and short projects",
+   [
+    "fr",
+    "so",
+    "jr",
+    "sr"
+   ]
+  ],
+  [
+   12,
+   "Use winter break to send applications",
+   [
+    "fr",
+    "so",
+    "jr",
+    "sr"
+   ]
+  ]
+ ]
+}

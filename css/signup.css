@@ -1,0 +1,15 @@
+#join{background:var(--deep);color:#fff;padding-block:clamp(44px,6vw,80px)}#join[hidden]{display:none}
+#join .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:32px clamp(32px,6vw,88px);align-items:center}
+#join h2+p{margin-top:14px;color:var(--blush);max-width:44ch}#join h2:focus{outline:none}
+#join form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}#join .em,#join .btn,#join-m{grid-column:1/-1}#join label{font-weight:600}
+#join-m{color:var(--blush)}#join-m.bad{color:#fff;font-weight:600}
+#join-e[aria-invalid=true]{outline:3px solid var(--pop);outline-offset:0}
+#join+.foot{border-top:1px solid var(--mid)}
+.growth{padding-block:36px 0}.growth dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:20px 0 32px}.growth dl div{display:flex;flex-direction:column-reverse}.growth dd{font:400 44px/1.1 var(--big)}.growth dt{color:var(--soft)}
+.bars{list-style:none;padding:0;display:flex;align-items:flex-end;gap:6px;margin:16px 0 32px}.bars li{flex:1;margin:0;text-align:center;display:flex;flex-direction:column;align-items:center}.bars b{font-size:15px}.bars i{width:100%;min-height:2px;background:var(--deep);border-radius:4px 4px 0 0}.bars span{font-size:13px;margin-top:6px;white-space:nowrap}.bars .odd{visibility:hidden}
+.growth table{width:100%;max-width:620px;border-collapse:collapse;margin-top:12px}.growth th,.growth td{text-align:left;padding:10px 0;border-bottom:1px solid var(--line)}.growth th+th,.growth td+td{text-align:right}
+@media(max-width:860px){#join .wrap{grid-template-columns:minmax(0,1fr)}.growth dl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+#join summary{cursor:pointer;min-height:44px;padding:10px 0;font-weight:600}#join details>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding-top:8px}
+.mail{background:var(--pop);color:var(--ink);padding-block:clamp(36px,4.5vw,60px)}.mail .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px clamp(28px,5vw,72px);align-items:center}.mail h2{font-size:clamp(34px,4.4vw,60px)}.mail h2:focus{outline:none}.mail h2+p{margin-top:10px;max-width:44ch}
+.mail form{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px}.mail input{margin:0;min-height:54px}.mail .btn{min-height:54px}.mail form p{grid-column:1/-1;margin:0}.mail form p:empty{display:none}.mail .bad{font-weight:600}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:860px){.mail .wrap,.mail form{grid-template-columns:minmax(0,1fr)}}

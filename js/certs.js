@@ -1,0 +1,29 @@
+/* Certificates: what helps in each field, on each listing, and one a week. data/certs.json was read on each issuer's own page.
+   A certificate is only called required when the listing itself says so. */
+{
+const {$,esc,F,S,V,store,toast,keep,show,ext,fld,after,save}=App;let D=null,bad=false,all=false;
+const ready=fetch('data/certs.json').then(r=>r.json()).then(d=>{D=d}).catch(()=>{bad=true});
+const st=id=>store.get('done','cert.got.'+id)?.on?2:store.get('done','cert.goal.'+id)?.on?1:0,on=(k,id,v)=>store.set('done',`cert.${k}.${id}`,{on:v});
+const seniorOk=c=>c.lv!=='senior'||S.y==='sr'||S.y==='jr',mine=()=>D.certs.filter(c=>c.f.includes(S.f)).sort((a,b)=>(a.f.indexOf(S.f)-b.f.indexOf(S.f))||(seniorOk(b)-seniorOk(a)));
+const free=c=>/^(free|google says)/i.test(c.cost);
+const card=(c,h='h3')=>{const s=st(c.id);return `<article class="ci ct"><${h}>${esc(c.n)}</${h}><p class="cd">${esc(c.by)}</p><p>${esc(c.s)}</p><p><b>Cost:</b> ${esc(c.cost)}.${c.keep?` <b>Lasts:</b> ${esc(c.keep.replace(/^Free/,'free'))}.`:''}</p>${c.lv==='senior'?'<p class="small">Best near graduation.</p>':''}<p class="why">${esc(c.w)}.</p><div class="row">${s===2?`<span class="got">You have this</span><button class="link" data-cert="${c.id}|0">Undo</button>`:`<button class="btn sm" data-cert="${c.id}|${s?2:1}">${s?'I finished it':'Work toward it'}</button>`}${ext(c.url,'Official page','btn alt sm')}</div></article>`};
+V.certs=()=>{if(!D)return `<section class="head"><div class="wrap"><h1 tabindex="-1">Certificates</h1><p class="lead">${bad?'The list did not load. Refresh the page to try again.':'Loading…'}</p></div></section>`;
+  const every=all||!S.kf,L=every?D.certs:mine(),g=D.certs.filter(c=>st(c.id)===1);
+  return `<section class="head cs-h"><div class="wrap plan-top"><div><h1 tabindex="-1">Certificates worth your time</h1><p class="lead">A certificate will not get you the job by itself. It gives you something to show when you do not have much experience yet.</p></div><div class="cal-f"><label>Field<select data-fieldsel id="ct-f">${App.x.fieldOpts()}</select></label><label class="ck"><input type="checkbox" id="ct-all" ${all?'checked':''}> Show every field</label></div></div></section>
+  <section class="band"><div class="wrap">${g.length?`<p class="tip" style="margin-bottom:28px"><b>You are working toward:</b> ${g.map(c=>esc(c.n)).join(', ')}.</p>`:''}<h2>${every?'Every field':esc(fld(S.f).name)}</h2><div class="cg">${L.map(c=>card(c)).join('')}</div>
+  <div class="tip" style="margin-top:36px"><h3>Before you pay</h3><ul style="margin-top:10px"><li>Ask your department if the school already pays for it.</li><li>Look at five job posts you want. If none of them mention it, spend the time on a project.</li><li>Buy only from the group that issues it.</li></ul></div><p class="small mute" style="margin-top:20px">Read on each issuer’s own page on December 30 and 31, 2026. Prices change, so check before you pay.</p></div></section>`};
+/* on a listing: only when the job title or the listing's own list fits */
+const forJob=o=>{if(!D||!o||['Scholarship','Event','Course'].includes(o.type))return[];const t=[o.feed?o.name.split(': ').slice(1).join(': ')||o.name:o.name,...(o.need||[])].join(' ');if(o.type==='Research')return D.certs.filter(c=>c.id==='citi');return D.certs.filter(c=>(c.f.some(f=>o.fields.includes(f)))&&new RegExp(c.k,'i').test(t)).sort((a,b)=>(free(b)-free(a))||(c=>c.lv==='senior'?1:0)(a)-(c=>c.lv==='senior'?1:0)(b)).slice(0,3)};
+const was=after.org;after.org=(...a)=>{was?.(...a);const o=App.OPPS.find(x=>x.id===location.hash.slice(5)),L=forJob(o);$('#oc')?.remove();if(!L.length)return;const at=$('.o-ready')||$('#main .wrap:last-of-type');at?.insertAdjacentHTML('afterend',`<section id="oc" class="oc"><h2>Certificates that could help</h2><p>Our suggestions, not the employer’s rules.</p><ul>${L.map(c=>`<li><b>${esc(c.n)}</b><span>${esc(c.cost)}</span>${st(c.id)===2?'<span class="got">You have this</span>':st(c.id)?'<span>On your list</span>':`<button class="btn alt sm" data-cert="${c.id}|1">Work toward it</button>`}</li>`).join('')}</ul><a href="#certs">See all certificates</a></section>`)};
+/* one a week, the same for everyone in a field, skipping the ones a student has */
+const weekNo=()=>Math.floor((Date.now()/864e5+3)/7),ofWeek=()=>{if(!D)return null;const L=mine().filter(c=>seniorOk(c)&&st(c.id)!==2);return L.length?L[weekNo()%L.length]:null};
+const week=()=>{const c=ofWeek();return c?`<section class="wk-c"><h2>Certificate of the week</h2>${card(c)}<p><a href="#certs">All certificates for ${esc(fld(S.f).name.toLowerCase())}</a></p></section>`:''};
+for(const v of ['calendar','drop']){const w=after[v];after[v]=(...a)=>{w?.(...a);$('.wk-c')?.remove();const h=week();if(!h)return;const at=v==='calendar'?$('.band.tint .two>div:last-child'):$('.d-list');at?.insertAdjacentHTML('beforeend',h)}}
+document.addEventListener('change',e=>{if(e.target.id==='ct-all'){all=e.target.checked;keep('ct-all')}});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-cert]');if(!b)return;const [id,v]=b.dataset.cert.split('|'),c=D.certs.find(x=>x.id===id);on('goal',id,v==='1'?1:0);on('got',id,v==='2'?1:0);keep();
+  if(v==='1')toast('Added to your list',['See list',()=>location.hash='certs']);
+  if(v==='2')toast('Nice work',['Add to resume',()=>{const line=`${c.n}, ${c.by}, ${new Date().toLocaleDateString('en-US',{month:'long',year:'numeric'})}`;if(!(S.r.certs||'').includes(c.n)){S.r.certs=[S.r.certs,line].filter(Boolean).join('\n');save()}location.hash='resume'}])});
+/* one to show: free first, then the one of the week. freeOnly = a free one or nothing */
+const pick=freeOnly=>{if(!D)return null;const L=(S.kf?mine():D.certs).filter(c=>seniorOk(c)&&st(c.id)!==2),c=L.find(free)||(freeOnly?null:ofWeek());return c?{...c,on:st(c.id)===1}:null};
+App.certs={ready,forJob,ofWeek,pick};ready.then(()=>{if(['certs','org','calendar','drop'].includes(App.cur))keep()});
+}
