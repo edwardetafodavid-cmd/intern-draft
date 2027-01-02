@@ -1,5 +1,35 @@
 [
 {
+"id": "job-careers-thehersheycompany-com-1442443800",
+"name": "Hershey: Future Opportunity Intern Environmental Health & Safety 2027 (Lancaster, PA)",
+"type": "Internship",
+"fields": [
+"health",
+"ag"
+],
+"years": [
+"fr",
+"so",
+"jr",
+"sr"
+],
+"dates": [],
+"roll": "Open now",
+"pay": "See listing",
+"what": "Student role at Hershey in Lancaster, PA.",
+"cit": "auth",
+"gpa": "",
+"need": [],
+"note": "No closing date is posted, so it can close any day.",
+"anyYear": true,
+"src": "official",
+"hbcu": 0,
+"url": "https://careers.thehersheycompany.com/job/Lancaster-Future-Opportunity-Intern-Environmental-Health-&-Safety-2027-%28Lancaster%2C-PA%29-PA-17573/1442443800/",
+"checked": "2027-01-02",
+"feed": "sf:careers.thehersheycompany.com",
+"added": "2027-01-02"
+},
+{
 "id": "job-wpromote-8b47a29d-6419-4346-a4c1-beea19e570d0",
 "name": "Wpromote: Experiential Production Intern",
 "type": "Internship",
@@ -24,7 +54,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/wpromote/8b47a29d-6419-4346-a4c1-beea19e570d0",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:wpromote",
 "added": "2027-01-01"
 },
@@ -53,7 +83,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/wpromote/2d73718e-cd82-46f7-b2c0-a295880542b7",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:wpromote",
 "added": "2027-01-01"
 },
@@ -79,7 +109,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017651726",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sr:TheNielsenCompany",
 "added": "2027-01-01"
 },
@@ -108,7 +138,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8246878003",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:rocketlab",
 "added": "2027-01-01"
 },
@@ -137,7 +167,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8007202003",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:rocketlab",
 "added": "2027-01-01"
 },
@@ -166,7 +196,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7996623003",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:rocketlab",
 "added": "2027-01-01"
 },
@@ -195,7 +225,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://boards.greenhouse.io/robinhood/jobs/8197614?t=gh_src=&gh_jid=8197614",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:robinhood",
 "added": "2027-01-01"
 },
@@ -224,7 +254,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458747",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:planetlabs",
 "added": "2027-01-01"
 },
@@ -258,7 +288,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.ogilvy.com/careers/4757364005?gh_jid=4757364005",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:ogilvy",
 "added": "2027-01-01"
 },
@@ -289,7 +319,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.ogilvy.com/careers/4757341005?gh_jid=4757341005",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:ogilvy",
 "added": "2027-01-01"
 },
@@ -318,7 +348,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://lucidmotors.com/careers/search/5321776007?gh_jid=5321776007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:lucidmotors",
 "added": "2027-01-01"
 },
@@ -347,7 +377,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/hasbro/jobs/4470038009",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:hasbro",
 "added": "2027-01-01"
 },
@@ -376,7 +406,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/hasbro/jobs/4439483009",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:hasbro",
 "added": "2027-01-01"
 },
@@ -406,7 +436,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/hasbro/jobs/4424981009",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:hasbro",
 "added": "2027-01-01"
 },
@@ -433,7 +463,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:handshake",
 "added": "2027-01-01"
 },
@@ -462,7 +492,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.smartrecruiters.com/CityofNewYork/3743990017683076",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sr:CityofNewYork",
 "added": "2027-01-01"
 },
@@ -491,7 +521,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.smartrecruiters.com/CityofNewYork/3743990017683046",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sr:CityofNewYork",
 "added": "2027-01-01"
 },
@@ -520,7 +550,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.smartrecruiters.com/CityofNewYork/3743990017682836",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sr:CityofNewYork",
 "added": "2027-01-01"
 },
@@ -549,7 +579,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.smartrecruiters.com/CityofNewYork/3743990017682811",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sr:CityofNewYork",
 "added": "2027-01-01"
 },
@@ -579,38 +609,8 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/celonis/jobs/8225282003?gh_jid=8225282003",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:celonis",
-"added": "2027-01-01"
-},
-{
-"id": "job-careers-thehersheycompany-com-1442443400",
-"name": "Future Opportunity Intern Environmental Health & Safety 2027 (Hershey, PA)",
-"type": "Internship",
-"fields": [
-"health",
-"ag"
-],
-"years": [
-"fr",
-"so",
-"jr",
-"sr"
-],
-"dates": [],
-"roll": "Open now",
-"pay": "See listing",
-"what": "Student role at Hershey in Hershey, PA.",
-"cit": "auth",
-"gpa": "",
-"need": [],
-"note": "No closing date is posted, so it can close any day.",
-"anyYear": true,
-"src": "official",
-"hbcu": 0,
-"url": "https://careers.thehersheycompany.com/job/Hershey-Future-Opportunity-Intern-Environmental-Health-&-Safety-2027-%28Hershey%2C-PA%29-PA-17033/1442443400/",
-"checked": "2027-01-01",
-"feed": "sf:careers.thehersheycompany.com",
 "added": "2027-01-01"
 },
 {
@@ -638,7 +638,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990683003",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:rocketlab",
 "added": "2026-12-31"
 },
@@ -667,7 +667,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990272003",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:rocketlab",
 "added": "2026-12-31"
 },
@@ -696,7 +696,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984568003",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:rocketlab",
 "added": "2026-12-31"
 },
@@ -726,7 +726,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548324",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-31"
 },
@@ -754,7 +754,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.pseg.com/job/Newark-Summer-2027-Technical-Intern-Customer-Technology-Team-NJ-07101/1462028700/",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sf:jobs.pseg.com",
 "added": "2026-12-31"
 },
@@ -782,7 +782,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.pseg.com/job/Newark-Summer-2027-Staff-Intern-Workforce-Management-NJ-07101/1462026600/",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sf:jobs.pseg.com",
 "added": "2026-12-31"
 },
@@ -810,7 +810,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.pseg.com/job/Newark-Summer-2027-Staff-Intern-Clean-Energy-Solutions-NJ-07101/1462022400/",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sf:jobs.pseg.com",
 "added": "2026-12-31"
 },
@@ -838,7 +838,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.pseg.com/job/Newark-Summer-2027-IT-Intern-EAPS-Integration-NJ-07101/1461230300/",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sf:jobs.pseg.com",
 "added": "2026-12-31"
 },
@@ -866,7 +866,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.pseg.com/job/Newark-Summer-2027-IT-Intern-Meter-to-Cash-Team-NJ-07101/1461229500/",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sf:jobs.pseg.com",
 "added": "2026-12-31"
 },
@@ -894,7 +894,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.pseg.com/job/Newark-Summer-2027-Staff-Intern-Customer-Solutions-Outreach-Team-NJ-07101/1461228800/",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sf:jobs.pseg.com",
 "added": "2026-12-31"
 },
@@ -924,7 +924,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.smartrecruiters.com/Intuitive/744000169536417",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sr:Intuitive",
 "added": "2026-12-31"
 },
@@ -953,7 +953,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/hypebeast/cfd1f953-f6cd-4b07-934e-729dc14cb46a",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:hypebeast",
 "added": "2026-12-31"
 },
@@ -980,7 +980,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://boards.greenhouse.io/geniussports/jobs/7988854003?gh_jid=7988854003",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:geniussports",
 "added": "2026-12-31"
 },
@@ -1009,7 +1009,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/commoncause/c9d9526c-0443-43b7-b0b2-2b15e96e3cc9",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:commoncause",
 "added": "2026-12-31"
 },
@@ -1038,7 +1038,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/commoncause/a8d04273-5691-405e-b3e5-ff0ee149e32d",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:commoncause",
 "added": "2026-12-31"
 },
@@ -1067,7 +1067,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/commoncause/877d32f6-3b7e-4d9e-bcdf-89ce7177a717",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:commoncause",
 "added": "2026-12-31"
 },
@@ -1096,7 +1096,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/commoncause/5f5c9d39-af93-4203-a764-ef9492873bbc",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:commoncause",
 "added": "2026-12-31"
 },
@@ -1125,7 +1125,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/commoncause/3cceb950-97f8-461e-a84b-cc74496a94ea",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:commoncause",
 "added": "2026-12-31"
 },
@@ -1154,7 +1154,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/commoncause/22bb1330-3bbb-47df-bd4d-b6b4bb7edcf2",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:commoncause",
 "added": "2026-12-31"
 },
@@ -1183,7 +1183,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/commoncause/1908a4fd-a575-41fa-bffc-fd1486406b82",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:commoncause",
 "added": "2026-12-31"
 },
@@ -1212,7 +1212,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/cfsenergy/deff5f97-d48c-45fe-800b-55cc0f359568",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:cfsenergy",
 "added": "2026-12-31"
 },
@@ -1241,7 +1241,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/cfsenergy/8a8ad837-3770-444f-8c5b-ae2cf883da77",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:cfsenergy",
 "added": "2026-12-31"
 },
@@ -1270,7 +1270,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/cfsenergy/51746042-0fec-4a04-844e-0eb575a42e9a",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:cfsenergy",
 "added": "2026-12-31"
 },
@@ -1299,7 +1299,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/cfsenergy/493f191c-7e8b-4b07-b8f7-400baa7a793c",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:cfsenergy",
 "added": "2026-12-31"
 },
@@ -1328,7 +1328,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/cfsenergy/32987ab7-59ed-4364-a012-91cbece8877a",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:cfsenergy",
 "added": "2026-12-31"
 },
@@ -1356,7 +1356,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Design-%28Apparel-and-Footwear%29-MD-21230/1434389000/",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sf:careers.underarmour.com",
 "added": "2026-12-31"
 },
@@ -1383,7 +1383,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Product-Line-Management-MD-21230/1434387800/",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sf:careers.underarmour.com",
 "added": "2026-12-31"
 },
@@ -1412,7 +1412,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Marketing-and-Communications-MD-21230/1434386400/",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sf:careers.underarmour.com",
 "added": "2026-12-31"
 },
@@ -1439,7 +1439,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Community-Impact-MD-21230/1434384000/",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sf:careers.underarmour.com",
 "added": "2026-12-31"
 },
@@ -1467,7 +1467,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Product-Innovation-%28Material-Development-and-Material-Lab%29-MD-21230/1434382800/",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sf:careers.underarmour.com",
 "added": "2026-12-31"
 },
@@ -1494,7 +1494,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Biomechanics-MD-21230/1434382000/",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sf:careers.underarmour.com",
 "added": "2026-12-31"
 },
@@ -1522,7 +1522,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Merchandising-MD-21230/1434378900/",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sf:careers.underarmour.com",
 "added": "2026-12-31"
 },
@@ -1550,7 +1550,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Team-SportsSales-MD-21230/1434355500/",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sf:careers.underarmour.com",
 "added": "2026-12-31"
 },
@@ -1578,7 +1578,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-AI-Automation-MD-21230/1434354900/",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sf:careers.underarmour.com",
 "added": "2026-12-31"
 },
@@ -1606,7 +1606,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Store-DesignDevelopment-MD-21230/1434347200/",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sf:careers.underarmour.com",
 "added": "2026-12-31"
 },
@@ -1634,7 +1634,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Retail-and-Store-Operations-MD-21230/1434343300/",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sf:careers.underarmour.com",
 "added": "2026-12-31"
 },
@@ -1662,7 +1662,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Apparel-Development-MD-21230/1434333400/",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sf:careers.underarmour.com",
 "added": "2026-12-31"
 },
@@ -1691,7 +1691,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Business-Analytics-MD-21230/1434332500/",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sf:careers.underarmour.com",
 "added": "2026-12-31"
 },
@@ -1719,7 +1719,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Finance-and-Accounting-MD-21230/1434330100/",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sf:careers.underarmour.com",
 "added": "2026-12-31"
 },
@@ -1747,7 +1747,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Supply-Chain%2C-Planning-and-Allocation-MD-21230/1434326400/",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sf:careers.underarmour.com",
 "added": "2026-12-31"
 },
@@ -1775,7 +1775,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Human-Resources-MD-21230/1434321700/",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sf:careers.underarmour.com",
 "added": "2026-12-31"
 },
@@ -1805,7 +1805,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.thehersheycompany.com/job/Hershey-Intern-Sales-Strategy-&-Planning-%28Summer-2027%29-PA-17033/1454494400/",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sf:careers.thehersheycompany.com",
 "added": "2026-12-31"
 },
@@ -1835,7 +1835,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.thehersheycompany.com/job/Hershey-Future-Opportunity-Intern-Environmental-Health-&-Safety-Reese-Plant-%28Summer-2027%29-PA-17033/1442458800/",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sf:careers.thehersheycompany.com",
 "added": "2026-12-31"
 },
@@ -1865,7 +1865,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.thehersheycompany.com/job/Hershey-Future-Opportunities-Electrical-Controls-Co-Op-%28Summer-2027%29-PA-17033/1436178400/",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sf:careers.thehersheycompany.com",
 "added": "2026-12-31"
 },
@@ -1894,7 +1894,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.thehersheycompany.com/job/Hazle-Township-Intern-Maintenance-Mechanic-PA/1418717600/",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sf:careers.thehersheycompany.com",
 "added": "2026-12-31"
 },
@@ -1924,7 +1924,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.thehersheycompany.com/job/Robinson-Future-Opportunities-Environmental-Health-&-Safety-Intern-2027-%28Robinson%2C-IL%29-IL/1323364200/",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sf:careers.thehersheycompany.com",
 "added": "2026-12-31"
 },
@@ -1952,7 +1952,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.mccormick.com/job/Geneva-Business-Development-Intern-IL-60134/1451958000/",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sf:careers.mccormick.com",
 "added": "2026-12-31"
 },
@@ -1979,7 +1979,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.mccormick.com/job/Geneva-Product-Development-Food-BU-Intern-IL-60134/1432718500/",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sf:careers.mccormick.com",
 "added": "2026-12-31"
 },
@@ -2006,7 +2006,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.mccormick.com/job/HUNT-VALLEY-Finance-Intern-MD-21031/1429683600/",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sf:careers.mccormick.com",
 "added": "2026-12-31"
 },
@@ -2036,7 +2036,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.mccormick.com/job/Geneva-Quality-and-Regulatory-Intern-IL-60134/1429581200/",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sf:careers.mccormick.com",
 "added": "2026-12-31"
 },
@@ -2064,7 +2064,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.dominionenergy.com/job/RICHMOND-Intern-Data-Platform-Engineering-VA-23219/1459688000/",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sf:careers.dominionenergy.com",
 "added": "2026-12-31"
 },
@@ -2091,7 +2091,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.dominionenergy.com/job/SURRY-Nuclear-Intern-Engineering-Coordination-Mechanical-Engineer-Surry-VA-23883/1455158400/",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sf:careers.dominionenergy.com",
 "added": "2026-12-31"
 },
@@ -2119,7 +2119,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.dominionenergy.com/job/HERNDON-Intern-Associate-Project-Design-%28Northern-Virginia-Multiple-Locations%29-VA-20171/1428753800/",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sf:careers.dominionenergy.com",
 "added": "2026-12-31"
 },
@@ -2148,7 +2148,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.coty.com/job/Hunt-Valley-SummerFall-2027-Electro-Mechanical-Engineer-Co-Op-MD-21030-2005/1423127733/",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sf:careers.coty.com",
 "added": "2026-12-31"
 },
@@ -2177,7 +2177,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.amtrak.com/job/New-York-Station-Design-Intern-90419539-New-York-NY-10001/1457124400/",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sf:careers.amtrak.com",
 "added": "2026-12-31"
 },
@@ -2203,7 +2203,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/zoox/fbc2a7a6-b916-4f3f-b825-a4b3d5d60852",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:zoox",
 "added": "2026-12-30"
 },
@@ -2229,7 +2229,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/zoox/f35b2447-360f-4945-8ae8-16870e8d7558",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:zoox",
 "added": "2026-12-30"
 },
@@ -2255,7 +2255,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/zoox/9fdd6600-099c-45e3-beab-f0ec7dbc296a",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:zoox",
 "added": "2026-12-30"
 },
@@ -2281,7 +2281,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:zoox",
 "added": "2026-12-30"
 },
@@ -2307,7 +2307,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:zoox",
 "added": "2026-12-30"
 },
@@ -2333,7 +2333,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/zoox/85c6aec7-8da2-445d-9c4d-812365dbce97",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:zoox",
 "added": "2026-12-30"
 },
@@ -2360,7 +2360,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/zoox/6a2a0d85-f466-4177-8236-eac6e2df2e93",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:zoox",
 "added": "2026-12-30"
 },
@@ -2386,7 +2386,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/zoox/614f35d6-a415-4f44-be38-cb38877df1db",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:zoox",
 "added": "2026-12-30"
 },
@@ -2413,7 +2413,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/zoox/53f5297a-fe30-4e1e-ab1c-96db5b23eded",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:zoox",
 "added": "2026-12-30"
 },
@@ -2439,7 +2439,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/zoox/442845d1-33b0-4801-a553-7fd9b806e46f",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:zoox",
 "added": "2026-12-30"
 },
@@ -2469,7 +2469,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/zoox/23867c45-d2df-4f87-86ff-244c864614cd",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:zoox",
 "added": "2026-12-30"
 },
@@ -2499,7 +2499,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/zoox/1a41e141-7e0b-4474-b4eb-bf89032bd7a8",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:zoox",
 "added": "2026-12-30"
 },
@@ -2525,7 +2525,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/zoox/0c32245b-f51d-40d2-8e57-a0be1b744c5b",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:zoox",
 "added": "2026-12-30"
 },
@@ -2551,7 +2551,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/zoox/0bb7b3e0-d003-4c08-a00e-c21f6a697c6d",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:zoox",
 "added": "2026-12-30"
 },
@@ -2577,7 +2577,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/zoox/0accbf9e-9b09-4733-b495-fb6dce13ba62",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:zoox",
 "added": "2026-12-30"
 },
@@ -2604,7 +2604,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:zoox",
 "added": "2026-12-30"
 },
@@ -2630,7 +2630,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.smartrecruiters.com/WesternDigital/744000168625309",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sr:WesternDigital",
 "added": "2026-12-30"
 },
@@ -2659,7 +2659,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.smartrecruiters.com/WesternDigital/744000167945329",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sr:WesternDigital",
 "added": "2026-12-30"
 },
@@ -2685,7 +2685,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.smartrecruiters.com/WesternDigital/744000165141479",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sr:WesternDigital",
 "added": "2026-12-30"
 },
@@ -2714,7 +2714,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.smartrecruiters.com/WesternDigital/744000165094193",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sr:WesternDigital",
 "added": "2026-12-30"
 },
@@ -2743,7 +2743,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.smartrecruiters.com/WesternDigital/744000160975864",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sr:WesternDigital",
 "added": "2026-12-30"
 },
@@ -2772,7 +2772,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.smartrecruiters.com/WesternDigital/744000160975819",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sr:WesternDigital",
 "added": "2026-12-30"
 },
@@ -2801,7 +2801,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.smartrecruiters.com/WesternDigital/744000149106240",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sr:WesternDigital",
 "added": "2026-12-30"
 },
@@ -2828,7 +2828,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.smartrecruiters.com/WesternDigital/744000148618930",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sr:WesternDigital",
 "added": "2026-12-30"
 },
@@ -2855,7 +2855,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/verkada/jobs/5331186007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:verkada",
 "added": "2026-12-30"
 },
@@ -2882,7 +2882,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/verkada/jobs/5326620007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:verkada",
 "added": "2026-12-30"
 },
@@ -2908,7 +2908,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/verkada/jobs/5219131007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:verkada",
 "added": "2026-12-30"
 },
@@ -2934,7 +2934,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/verkada/jobs/5213881007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:verkada",
 "added": "2026-12-30"
 },
@@ -2961,7 +2961,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/verkada/jobs/5211595007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:verkada",
 "added": "2026-12-30"
 },
@@ -2987,7 +2987,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/verkada/jobs/5210942007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:verkada",
 "added": "2026-12-30"
 },
@@ -3013,7 +3013,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/verkada/jobs/5210813007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:verkada",
 "added": "2026-12-30"
 },
@@ -3039,7 +3039,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/veeva/4738ae75-9f7b-4082-b129-69fb82f6d7b2",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:veeva",
 "added": "2026-12-30"
 },
@@ -3068,7 +3068,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8222826003?gh_jid=8222826003",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:vardaspace",
 "added": "2026-12-30"
 },
@@ -3097,7 +3097,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8198267003?gh_jid=8198267003",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:vardaspace",
 "added": "2026-12-30"
 },
@@ -3126,7 +3126,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010632003?gh_jid=8010632003",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:vardaspace",
 "added": "2026-12-30"
 },
@@ -3155,7 +3155,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010170003?gh_jid=8010170003",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:vardaspace",
 "added": "2026-12-30"
 },
@@ -3184,7 +3184,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010166003?gh_jid=8010166003",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:vardaspace",
 "added": "2026-12-30"
 },
@@ -3213,7 +3213,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010159003?gh_jid=8010159003",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:vardaspace",
 "added": "2026-12-30"
 },
@@ -3240,7 +3240,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010158003?gh_jid=8010158003",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:vardaspace",
 "added": "2026-12-30"
 },
@@ -3269,7 +3269,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8005821003?gh_jid=8005821003",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:vardaspace",
 "added": "2026-12-30"
 },
@@ -3299,7 +3299,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7527870003?gh_jid=7527870003",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:vardaspace",
 "added": "2026-12-30"
 },
@@ -3351,7 +3351,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.upstart.com/jobs?gh_jid=8213476",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:upstart",
 "added": "2026-12-30"
 },
@@ -3554,7 +3554,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.smartrecruiters.com/TheWonderfulCompany/744000168919069",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sr:TheWonderfulCompany",
 "added": "2026-12-30"
 },
@@ -3584,7 +3584,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.smartrecruiters.com/TheWonderfulCompany/744000168299433",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sr:TheWonderfulCompany",
 "added": "2026-12-30"
 },
@@ -3614,7 +3614,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.smartrecruiters.com/TheWonderfulCompany/744000167950881",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sr:TheWonderfulCompany",
 "added": "2026-12-30"
 },
@@ -3645,7 +3645,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.smartrecruiters.com/TheWonderfulCompany/744000167936329",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sr:TheWonderfulCompany",
 "added": "2026-12-30"
 },
@@ -3675,7 +3675,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.smartrecruiters.com/TheWonderfulCompany/744000167764598",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sr:TheWonderfulCompany",
 "added": "2026-12-30"
 },
@@ -3705,7 +3705,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.smartrecruiters.com/TheWonderfulCompany/744000167505483",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sr:TheWonderfulCompany",
 "added": "2026-12-30"
 },
@@ -3735,7 +3735,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.smartrecruiters.com/TheWonderfulCompany/744000113776712",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sr:TheWonderfulCompany",
 "added": "2026-12-30"
 },
@@ -3876,7 +3876,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4766224005",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:thenewyorktimes",
 "added": "2026-12-30"
 },
@@ -3905,7 +3905,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4765079005",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:thenewyorktimes",
 "added": "2026-12-30"
 },
@@ -4132,7 +4132,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://stripe.com/jobs/search?gh_jid=8496305",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:stripe",
 "added": "2026-12-30"
 },
@@ -4161,7 +4161,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://stripe.com/jobs/search?gh_jid=8332681",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:stripe",
 "added": "2026-12-30"
 },
@@ -4190,7 +4190,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://stripe.com/jobs/search?gh_jid=8128745",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:stripe",
 "added": "2026-12-30"
 },
@@ -4224,7 +4224,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8994266002",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:southernpovertylawcenter",
 "added": "2026-12-30"
 },
@@ -4252,7 +4252,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8993380002",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:southernpovertylawcenter",
 "added": "2026-12-30"
 },
@@ -4279,7 +4279,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8993331002",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:southernpovertylawcenter",
 "added": "2026-12-30"
 },
@@ -4307,7 +4307,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8993279002",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:southernpovertylawcenter",
 "added": "2026-12-30"
 },
@@ -4336,7 +4336,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8993166002",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:southernpovertylawcenter",
 "added": "2026-12-30"
 },
@@ -4364,7 +4364,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8985982002",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:southernpovertylawcenter",
 "added": "2026-12-30"
 },
@@ -4391,7 +4391,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/snowflake/5aabf6e6-22e2-43c3-89f7-b3202e2d655b",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:snowflake",
 "added": "2026-12-30"
 },
@@ -4420,7 +4420,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/snowflake/322b82f6-4b18-4f86-ae34-007f55c4bdbf",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:snowflake",
 "added": "2026-12-30"
 },
@@ -4449,7 +4449,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/skydio/ec82eb16-a5b4-46e7-827a-326b33d7d2cb",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:skydio",
 "added": "2026-12-30"
 },
@@ -4478,7 +4478,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/skydio/e541e878-567c-4c03-add8-baf19c63418f",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:skydio",
 "added": "2026-12-30"
 },
@@ -4507,7 +4507,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/skydio/d39c46ce-a4e9-45d2-99bf-17e3b7dac34b",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:skydio",
 "added": "2026-12-30"
 },
@@ -4536,7 +4536,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:skydio",
 "added": "2026-12-30"
 },
@@ -4565,7 +4565,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/skydio/c85af510-9fe4-4167-a914-c3ab344bef03",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:skydio",
 "added": "2026-12-30"
 },
@@ -4594,7 +4594,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/skydio/ae4a6f7d-a240-4fa2-8c8e-04cc906e4ef9",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:skydio",
 "added": "2026-12-30"
 },
@@ -4623,7 +4623,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/skydio/8f4f62b0-a2ea-498d-b78f-6f661b724a3c",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:skydio",
 "added": "2026-12-30"
 },
@@ -4652,7 +4652,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/skydio/8a237302-3fe8-4403-b32b-7690f333ba52",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:skydio",
 "added": "2026-12-30"
 },
@@ -4681,7 +4681,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/skydio/89bb6fee-3cd2-4e0b-a1c2-c73de8c1f9bd",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:skydio",
 "added": "2026-12-30"
 },
@@ -4711,7 +4711,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:skydio",
 "added": "2026-12-30"
 },
@@ -4740,7 +4740,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/skydio/79fdda46-4ff5-42c7-b208-55f2084cdb8c",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:skydio",
 "added": "2026-12-30"
 },
@@ -4769,7 +4769,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/skydio/6e76d5fa-981e-4986-955b-602aa6ddcb1b",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:skydio",
 "added": "2026-12-30"
 },
@@ -4798,7 +4798,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/skydio/57336f0f-a8ed-4ede-b6da-d399e5335fe4",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:skydio",
 "added": "2026-12-30"
 },
@@ -4827,7 +4827,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:skydio",
 "added": "2026-12-30"
 },
@@ -4857,7 +4857,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/skydio/1f3826bd-12da-41c5-a8ad-7b4efc9483b1",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:skydio",
 "added": "2026-12-30"
 },
@@ -4886,7 +4886,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/skydio/1aea0bdd-0aa0-4aa7-b472-dd849cb07408",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:skydio",
 "added": "2026-12-30"
 },
@@ -4915,7 +4915,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/skydio/1ac972b1-8094-4765-8869-63e1c4d50dea",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:skydio",
 "added": "2026-12-30"
 },
@@ -4944,7 +4944,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/silananotechnologies/jobs/8454183",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:silananotechnologies",
 "added": "2026-12-30"
 },
@@ -4970,7 +4970,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/Sierra/34b31b67-268c-4270-b48f-72e59064c96e",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:sierra",
 "added": "2026-12-30"
 },
@@ -4999,7 +4999,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8498389",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:schonfeld",
 "added": "2026-12-30"
 },
@@ -5028,7 +5028,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8498386",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:schonfeld",
 "added": "2026-12-30"
 },
@@ -5057,7 +5057,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8498226",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:schonfeld",
 "added": "2026-12-30"
 },
@@ -5086,7 +5086,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8172070",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:schonfeld",
 "added": "2026-12-30"
 },
@@ -5115,7 +5115,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8171705",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:schonfeld",
 "added": "2026-12-30"
 },
@@ -5145,7 +5145,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8171703",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:schonfeld",
 "added": "2026-12-30"
 },
@@ -5175,7 +5175,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8171696",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:schonfeld",
 "added": "2026-12-30"
 },
@@ -5202,7 +5202,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/scaleai/jobs/4735665005",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:scaleai",
 "added": "2026-12-30"
 },
@@ -5456,7 +5456,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8237280003",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:rocketlab",
 "added": "2026-12-30"
 },
@@ -5485,7 +5485,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8232634003",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:rocketlab",
 "added": "2026-12-30"
 },
@@ -5515,7 +5515,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7992754003",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:rocketlab",
 "added": "2026-12-30"
 },
@@ -5544,7 +5544,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990365003",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:rocketlab",
 "added": "2026-12-30"
 },
@@ -5573,7 +5573,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990245003",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:rocketlab",
 "added": "2026-12-30"
 },
@@ -5602,7 +5602,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7989904003",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:rocketlab",
 "added": "2026-12-30"
 },
@@ -5631,7 +5631,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7989063003",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:rocketlab",
 "added": "2026-12-30"
 },
@@ -5660,7 +5660,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7986820003",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:rocketlab",
 "added": "2026-12-30"
 },
@@ -5689,7 +5689,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984600003",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:rocketlab",
 "added": "2026-12-30"
 },
@@ -5718,7 +5718,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.roblox.com/jobs/8347779?gh_jid=8347779",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:roblox",
 "added": "2026-12-30"
 },
@@ -5745,7 +5745,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://boards.greenhouse.io/robinhood/jobs/8430292?t=gh_src=&gh_jid=8430292",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:robinhood",
 "added": "2026-12-30"
 },
@@ -5772,7 +5772,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://boards.greenhouse.io/robinhood/jobs/8421891?t=gh_src=&gh_jid=8421891",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:robinhood",
 "added": "2026-12-30"
 },
@@ -5799,7 +5799,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://boards.greenhouse.io/robinhood/jobs/8421861?t=gh_src=&gh_jid=8421861",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:robinhood",
 "added": "2026-12-30"
 },
@@ -5828,7 +5828,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://boards.greenhouse.io/robinhood/jobs/8357464?t=gh_src=&gh_jid=8357464",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:robinhood",
 "added": "2026-12-30"
 },
@@ -5855,7 +5855,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://boards.greenhouse.io/robinhood/jobs/8193710?t=gh_src=&gh_jid=8193710",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:robinhood",
 "added": "2026-12-30"
 },
@@ -5886,7 +5886,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.riotgames.com/en/work-with-us/job/8356873?gh_jid=8356873",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:riotgames",
 "added": "2026-12-30"
 },
@@ -5917,7 +5917,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.riotgames.com/en/work-with-us/job/8356866?gh_jid=8356866",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:riotgames",
 "added": "2026-12-30"
 },
@@ -5951,7 +5951,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.riotgames.com/en/work-with-us/job/8356855?gh_jid=8356855",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:riotgames",
 "added": "2026-12-30"
 },
@@ -5982,7 +5982,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.riotgames.com/en/work-with-us/job/8356830?gh_jid=8356830",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:riotgames",
 "added": "2026-12-30"
 },
@@ -6013,7 +6013,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.riotgames.com/en/work-with-us/job/8356815?gh_jid=8356815",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:riotgames",
 "added": "2026-12-30"
 },
@@ -6047,7 +6047,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.riotgames.com/en/work-with-us/job/8356525?gh_jid=8356525",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:riotgames",
 "added": "2026-12-30"
 },
@@ -6079,7 +6079,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.riotgames.com/en/work-with-us/job/8356358?gh_jid=8356358",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:riotgames",
 "added": "2026-12-30"
 },
@@ -6111,7 +6111,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.riotgames.com/en/work-with-us/job/8354416?gh_jid=8354416",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:riotgames",
 "added": "2026-12-30"
 },
@@ -6311,7 +6311,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.smartrecruiters.com/RedBull/744000167524309",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sr:RedBull",
 "added": "2026-12-30"
 },
@@ -6339,7 +6339,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/ramp/fcf118cc-521a-4a62-9d13-945e5b6e3cb8",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:ramp",
 "added": "2026-12-30"
 },
@@ -6367,7 +6367,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/ramp/b87e898f-8d8b-447d-b3d5-9073ccf7d109",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:ramp",
 "added": "2026-12-30"
 },
@@ -6394,7 +6394,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/ramp/b39ceb08-a0a7-4f8b-a760-2fb88e209956",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:ramp",
 "added": "2026-12-30"
 },
@@ -6422,7 +6422,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/ramp/acf6b28d-767f-483f-8ff2-114620cd7e04",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:ramp",
 "added": "2026-12-30"
 },
@@ -6450,7 +6450,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/ramp/a13ae586-f4cb-4385-8822-c42b9b54ed74",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:ramp",
 "added": "2026-12-30"
 },
@@ -6479,7 +6479,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://boards.greenhouse.io/point72/jobs/8885733002?gh_jid=8885733002",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:point72",
 "added": "2026-12-30"
 },
@@ -6508,7 +6508,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://boards.greenhouse.io/point72/jobs/8885715002?gh_jid=8885715002",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:point72",
 "added": "2026-12-30"
 },
@@ -6537,7 +6537,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://boards.greenhouse.io/point72/jobs/8885693002?gh_jid=8885693002",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:point72",
 "added": "2026-12-30"
 },
@@ -6563,7 +6563,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://boards.greenhouse.io/point72/jobs/8876354002?gh_jid=8876354002",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:point72",
 "added": "2026-12-30"
 },
@@ -6592,7 +6592,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://boards.greenhouse.io/point72/jobs/8811167002?gh_jid=8811167002",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:point72",
 "added": "2026-12-30"
 },
@@ -6621,7 +6621,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://boards.greenhouse.io/point72/jobs/7586061002?gh_jid=7586061002",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:point72",
 "added": "2026-12-30"
 },
@@ -6650,7 +6650,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://boards.greenhouse.io/point72/jobs/7297642002?gh_jid=7297642002",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:point72",
 "added": "2026-12-30"
 },
@@ -6679,7 +6679,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8496900",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:planetlabs",
 "added": "2026-12-30"
 },
@@ -6708,7 +6708,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8460944",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:planetlabs",
 "added": "2026-12-30"
 },
@@ -6737,7 +6737,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8460869",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:planetlabs",
 "added": "2026-12-30"
 },
@@ -6766,7 +6766,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8460762",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:planetlabs",
 "added": "2026-12-30"
 },
@@ -6795,7 +6795,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8460730",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:planetlabs",
 "added": "2026-12-30"
 },
@@ -6825,7 +6825,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8460727",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:planetlabs",
 "added": "2026-12-30"
 },
@@ -6854,7 +6854,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458821",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:planetlabs",
 "added": "2026-12-30"
 },
@@ -6883,7 +6883,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458771",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:planetlabs",
 "added": "2026-12-30"
 },
@@ -6912,7 +6912,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458605",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:planetlabs",
 "added": "2026-12-30"
 },
@@ -6941,7 +6941,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458485",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:planetlabs",
 "added": "2026-12-30"
 },
@@ -6970,7 +6970,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458370",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:planetlabs",
 "added": "2026-12-30"
 },
@@ -6999,7 +6999,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458233",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:planetlabs",
 "added": "2026-12-30"
 },
@@ -7028,7 +7028,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458225",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:planetlabs",
 "added": "2026-12-30"
 },
@@ -7057,7 +7057,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458221",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:planetlabs",
 "added": "2026-12-30"
 },
@@ -7086,7 +7086,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458174",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:planetlabs",
 "added": "2026-12-30"
 },
@@ -7115,7 +7115,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8448489",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:planetlabs",
 "added": "2026-12-30"
 },
@@ -7144,7 +7144,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8448331",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:planetlabs",
 "added": "2026-12-30"
 },
@@ -7173,7 +7173,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443069",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:pinterest",
 "added": "2026-12-30"
 },
@@ -7199,7 +7199,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:pinterest",
 "added": "2026-12-30"
 },
@@ -7229,7 +7229,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8214783",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:pinterest",
 "added": "2026-12-30"
 },
@@ -7424,7 +7424,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/palantir/ef725594-42dd-4f0d-ba8e-df8179dbc6cb",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:palantir",
 "added": "2026-12-30"
 },
@@ -7453,7 +7453,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/palantir/bd7766c4-6aea-4b37-8d47-a8864bb9bd69",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:palantir",
 "added": "2026-12-30"
 },
@@ -7479,7 +7479,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/palantir/b3d81928-6c26-432f-8a0a-36602c2eefcb",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:palantir",
 "added": "2026-12-30"
 },
@@ -7505,7 +7505,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/palantir/b229baac-494b-4a0d-9a13-2e38806e06f3",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:palantir",
 "added": "2026-12-30"
 },
@@ -7532,7 +7532,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/palantir/8f7bbffa-92aa-4d25-9586-943b3322a27d",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:palantir",
 "added": "2026-12-30"
 },
@@ -7558,7 +7558,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/palantir/8bcf4f33-0a79-4248-bbfd-49ac4be9dd8e",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:palantir",
 "added": "2026-12-30"
 },
@@ -7588,7 +7588,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/palantir/75cc1c09-8ebd-44c8-b3bc-d122cd1fecb3",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:palantir",
 "added": "2026-12-30"
 },
@@ -7614,7 +7614,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/palantir/45e4617d-d658-4b30-8dc9-378ca84a027a",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:palantir",
 "added": "2026-12-30"
 },
@@ -7640,7 +7640,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/palantir/373eb939-6f57-4836-8479-be79a5e07249",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:palantir",
 "added": "2026-12-30"
 },
@@ -7666,7 +7666,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/palantir/373367a9-3160-49d8-b7af-2efec062fad1",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:palantir",
 "added": "2026-12-30"
 },
@@ -7696,7 +7696,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/palantir/315f695d-04d1-4a9a-848e-cb2bec7a997e",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:palantir",
 "added": "2026-12-30"
 },
@@ -7722,7 +7722,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/palantir/1a935143-e857-480c-bc5a-ad625d754eb6",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:palantir",
 "added": "2026-12-30"
 },
@@ -7748,7 +7748,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/palantir/130ee501-bd22-4d44-b651-39581ef97743",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:palantir",
 "added": "2026-12-30"
 },
@@ -7777,7 +7777,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/palantir/09846827-b931-4a9f-bd64-c3bb8860187b",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:palantir",
 "added": "2026-12-30"
 },
@@ -7803,7 +7803,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://oscarhealth.com/careers/jobs?gh_jid=8484122",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:oscar",
 "added": "2026-12-30"
 },
@@ -7829,7 +7829,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://oscarhealth.com/careers/jobs?gh_jid=8484120",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:oscar",
 "added": "2026-12-30"
 },
@@ -7858,7 +7858,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://oscarhealth.com/careers/jobs?gh_jid=8414269",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:oscar",
 "added": "2026-12-30"
 },
@@ -7885,7 +7885,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://oscarhealth.com/careers/jobs?gh_jid=8407472",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:oscar",
 "added": "2026-12-30"
 },
@@ -8084,7 +8084,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2609947",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -8112,7 +8112,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548510",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -8140,7 +8140,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548498",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -8168,7 +8168,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548483",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -8197,7 +8197,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548462",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -8226,7 +8226,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548451",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -8254,7 +8254,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548438",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -8284,7 +8284,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548434",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -8312,7 +8312,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548409",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -8341,7 +8341,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548405",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -8370,7 +8370,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548401",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -8399,7 +8399,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548398",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -8429,7 +8429,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548397",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -8458,7 +8458,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548388",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -8486,7 +8486,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548380",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -8515,7 +8515,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548377",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -8545,7 +8545,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548369",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -8574,7 +8574,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548358",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -8602,7 +8602,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548357",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -8630,7 +8630,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548356",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -8659,7 +8659,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548346",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -8689,7 +8689,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548331",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -8717,7 +8717,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548326",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -8746,7 +8746,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548278",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -8775,7 +8775,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548274",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -8803,7 +8803,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548272",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -8831,7 +8831,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548268",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -8859,7 +8859,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548244",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -8887,7 +8887,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548233",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -8915,7 +8915,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548211",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -8943,7 +8943,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548201",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -8971,7 +8971,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548192",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -9000,7 +9000,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548191",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -9029,7 +9029,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548190",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -9058,7 +9058,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548181",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -9087,7 +9087,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548175",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -9115,7 +9115,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548170",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -9144,7 +9144,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548169",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -9173,7 +9173,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548167",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -9202,7 +9202,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548160",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -9232,7 +9232,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548158",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -9261,7 +9261,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548137",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -9290,7 +9290,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548125",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -9320,7 +9320,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548122",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -9349,7 +9349,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548115",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -9377,7 +9377,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548111",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -9407,7 +9407,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548110",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -9436,7 +9436,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548105",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -9465,7 +9465,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548103",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -9494,7 +9494,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548101",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -9524,7 +9524,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548093",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -9552,7 +9552,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548087",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -9581,7 +9581,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548086",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -9610,7 +9610,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548084",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -9639,7 +9639,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548041",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -9667,7 +9667,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548040",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -9695,7 +9695,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548038",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -9723,7 +9723,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548033",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -9752,7 +9752,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548016",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -9781,7 +9781,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548006",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -9810,7 +9810,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2548005",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -9839,7 +9839,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2547958",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -9868,7 +9868,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2547945",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -9896,7 +9896,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2547942",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -9925,7 +9925,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2547922",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -9955,7 +9955,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2547899",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -9984,7 +9984,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2547893",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -10012,7 +10012,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2547887",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -10042,7 +10042,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2547873",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -10071,7 +10071,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2547851",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -10100,7 +10100,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2547842",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -10128,7 +10128,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2547823",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -10157,7 +10157,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2547822",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -10185,7 +10185,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2547817",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -10213,7 +10213,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2547774",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -10241,7 +10241,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2547627",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -10270,7 +10270,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2547564",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -10298,7 +10298,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2547512",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -10326,7 +10326,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2547457",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -10354,7 +10354,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2547402",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -10382,7 +10382,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2547394",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -10412,7 +10412,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2547319",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -10441,7 +10441,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2547299",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -10469,7 +10469,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2547056",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -10498,7 +10498,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2546940",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -10529,7 +10529,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2545697",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -10558,7 +10558,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447907",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -10586,7 +10586,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447897",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -10614,7 +10614,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447894",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -10644,7 +10644,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447887",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -10672,7 +10672,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447880",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -10700,7 +10700,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447877",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -10730,7 +10730,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447871",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -10758,7 +10758,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447869",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -10786,7 +10786,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447861",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -10816,7 +10816,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447859",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -10846,7 +10846,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447856",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -10874,7 +10874,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447854",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -10902,7 +10902,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447848",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -10931,7 +10931,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447843",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -10959,7 +10959,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447841",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -10988,7 +10988,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447834",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -11017,7 +11017,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447829",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -11046,7 +11046,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447817",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -11074,7 +11074,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447813",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -11105,7 +11105,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447802",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -11134,7 +11134,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447798",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -11162,7 +11162,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447783",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -11191,7 +11191,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447779",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -11219,7 +11219,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447752",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -11247,7 +11247,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447734",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -11278,7 +11278,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447730",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -11307,7 +11307,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447711",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -11335,7 +11335,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447707",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -11364,7 +11364,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447695",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -11394,7 +11394,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447694",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -11422,7 +11422,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447691",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -11451,7 +11451,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447683",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -11479,7 +11479,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447675",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -11508,7 +11508,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447674",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -11537,7 +11537,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447669",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -11566,7 +11566,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447667",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -11595,7 +11595,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447660",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -11624,7 +11624,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447656",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -11653,7 +11653,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447647",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -11683,7 +11683,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447639",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -11713,7 +11713,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447633",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -11742,7 +11742,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447631",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -11770,7 +11770,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447627",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -11798,7 +11798,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447602",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -11827,7 +11827,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447596",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -11856,7 +11856,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447593",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -11884,7 +11884,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447584",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -11913,7 +11913,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447582",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -11941,7 +11941,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447571",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -11969,7 +11969,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447563",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -11997,7 +11997,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447549",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -12026,7 +12026,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447548",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -12055,7 +12055,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447543",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -12085,7 +12085,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447530",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -12114,7 +12114,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447519",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -12143,7 +12143,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447503",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -12172,7 +12172,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447498",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -12200,7 +12200,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447482",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -12230,7 +12230,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447479",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -12259,7 +12259,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447455",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -12289,7 +12289,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447444",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -12319,7 +12319,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447443",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -12348,7 +12348,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447440",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -12376,7 +12376,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447437",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -12404,7 +12404,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447431",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -12433,7 +12433,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447421",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -12461,7 +12461,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447415",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -12490,7 +12490,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447410",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -12519,7 +12519,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447397",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -12547,7 +12547,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447390",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -12576,7 +12576,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447384",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -12604,7 +12604,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447324",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -12632,7 +12632,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447323",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -12661,7 +12661,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447320",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -12690,7 +12690,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447314",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -12719,7 +12719,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447297",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -12748,7 +12748,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447266",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -12777,7 +12777,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447234",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -12805,7 +12805,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447229",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -12833,7 +12833,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447200",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -12862,7 +12862,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447188",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -12891,7 +12891,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447155",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -12919,7 +12919,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447137",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -12947,7 +12947,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447103",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -12976,7 +12976,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447096",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -13006,7 +13006,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2447041",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -13035,7 +13035,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2446952",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -13064,7 +13064,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2446949",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -13092,7 +13092,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2446939",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -13120,7 +13120,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2446884",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -13149,7 +13149,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2446866",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -13177,7 +13177,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2446835",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -13205,7 +13205,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2446824",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -13233,7 +13233,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2446787",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -13261,7 +13261,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2446742",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -13290,7 +13290,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2446741",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -13319,7 +13319,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2446018",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -13348,7 +13348,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2445879",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -13377,7 +13377,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2445866",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -13406,7 +13406,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2445849",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -13434,7 +13434,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2445518",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -13463,7 +13463,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2445014",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -13491,7 +13491,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2444765",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -13519,7 +13519,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2439984",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -13549,7 +13549,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349858",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -13577,7 +13577,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349768",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -13606,7 +13606,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349767",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -13634,7 +13634,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349748",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -13663,7 +13663,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349747",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -13692,7 +13692,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349705",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -13722,7 +13722,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349682",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -13751,7 +13751,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349663",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -13780,7 +13780,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349657",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -13808,7 +13808,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349652",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -13836,7 +13836,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349629",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -13865,7 +13865,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349627",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -13893,7 +13893,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349593",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -13921,7 +13921,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349577",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -13950,7 +13950,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349567",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -13979,7 +13979,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349522",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -14007,7 +14007,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349492",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -14036,7 +14036,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349486",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -14064,7 +14064,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349468",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -14093,7 +14093,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349462",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -14122,7 +14122,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349460",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -14152,7 +14152,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349454",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -14180,7 +14180,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349452",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -14209,7 +14209,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349426",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -14238,7 +14238,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349425",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -14267,7 +14267,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349397",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -14296,7 +14296,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349379",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -14325,7 +14325,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349370",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -14354,7 +14354,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349368",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -14382,7 +14382,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349344",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -14411,7 +14411,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349342",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -14440,7 +14440,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349313",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -14469,7 +14469,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349311",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -14497,7 +14497,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349310",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -14525,7 +14525,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349293",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -14554,7 +14554,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349263",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -14582,7 +14582,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349255",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -14610,7 +14610,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349237",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -14639,7 +14639,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349236",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -14667,7 +14667,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349230",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -14695,7 +14695,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349212",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -14723,7 +14723,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349177",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -14752,7 +14752,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349173",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -14780,7 +14780,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349159",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -14809,7 +14809,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349151",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -14838,7 +14838,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349136",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -14868,7 +14868,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349129",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -14897,7 +14897,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349085",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -14927,7 +14927,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349068",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -14956,7 +14956,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2349002",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -14986,7 +14986,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2348995",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -15015,7 +15015,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2348993",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -15044,7 +15044,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2348984",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -15072,7 +15072,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2348977",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -15100,7 +15100,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2348950",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -15128,7 +15128,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2348889",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -15157,7 +15157,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2348884",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -15187,7 +15187,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2348755",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -15215,7 +15215,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2348507",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -15244,7 +15244,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2345025",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -15272,7 +15272,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2244555",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -15302,7 +15302,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2244546",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -15330,7 +15330,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2244490",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -15358,7 +15358,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2244461",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -15386,7 +15386,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2244445",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -15414,7 +15414,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2244344",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -15443,7 +15443,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2244285",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -15473,7 +15473,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2244215",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -15502,7 +15502,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2244213",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -15531,7 +15531,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2244201",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -15559,7 +15559,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2244195",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -15587,7 +15587,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2243955",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -15615,7 +15615,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2243909",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -15644,7 +15644,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2243657",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -15673,7 +15673,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2150000",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -15702,7 +15702,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2051145",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "nsf:reu",
 "added": "2026-12-30"
 },
@@ -15728,7 +15728,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/notion/ea6f01b1-dda2-4b0f-b351-d3e7c5e9c9e9",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:notion",
 "added": "2026-12-30"
 },
@@ -15754,7 +15754,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:notion",
 "added": "2026-12-30"
 },
@@ -15780,7 +15780,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/notion/3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:notion",
 "added": "2026-12-30"
 },
@@ -15806,7 +15806,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:notion",
 "added": "2026-12-30"
 },
@@ -15921,7 +15921,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000167083010",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sr:NBCUniversal3",
 "added": "2026-12-30"
 },
@@ -15948,7 +15948,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000167014879",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sr:NBCUniversal3",
 "added": "2026-12-30"
 },
@@ -15976,7 +15976,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000165801504",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sr:NBCUniversal3",
 "added": "2026-12-30"
 },
@@ -16006,7 +16006,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/monumentalsports/jobs/5287399007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:monumentalsports",
 "added": "2026-12-30"
 },
@@ -16032,7 +16032,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8462947",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:mongodb",
 "added": "2026-12-30"
 },
@@ -16058,7 +16058,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8462946",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:mongodb",
 "added": "2026-12-30"
 },
@@ -16085,7 +16085,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8446166",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:mongodb",
 "added": "2026-12-30"
 },
@@ -16197,7 +16197,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/matchgroup/f0e29495-4dd2-4bc5-9ceb-31d36f0b5a9d",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:matchgroup",
 "added": "2026-12-30"
 },
@@ -16226,7 +16226,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/matchgroup/e2747122-5e35-4230-9d54-8d274dd0a713",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:matchgroup",
 "added": "2026-12-30"
 },
@@ -16255,7 +16255,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/matchgroup/dff2b57b-17a7-4ac7-b193-1ca6f143cfc2",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:matchgroup",
 "added": "2026-12-30"
 },
@@ -16285,7 +16285,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/matchgroup/d4f57475-3ea3-4560-924b-5a5507d4f002",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:matchgroup",
 "added": "2026-12-30"
 },
@@ -16314,7 +16314,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/matchgroup/cda906dd-c02a-4bbc-b533-1636d58958ef",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:matchgroup",
 "added": "2026-12-30"
 },
@@ -16344,7 +16344,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/matchgroup/c44982cb-4339-48ba-a097-e42fd793e724",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:matchgroup",
 "added": "2026-12-30"
 },
@@ -16373,7 +16373,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/matchgroup/860a839a-5be3-44dc-916f-eb2e71d67d72",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:matchgroup",
 "added": "2026-12-30"
 },
@@ -16403,7 +16403,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/matchgroup/573621f6-9931-4e39-840a-1d04171be2ff",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:matchgroup",
 "added": "2026-12-30"
 },
@@ -16432,7 +16432,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/matchgroup/54a814d1-9a73-43d7-a266-c933ffd99ce3",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:matchgroup",
 "added": "2026-12-30"
 },
@@ -16461,7 +16461,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/matchgroup/107da1ee-5b8a-4a1b-9d75-5ba3d597116c",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:matchgroup",
 "added": "2026-12-30"
 },
@@ -16657,7 +16657,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://lucidmotors.com/careers/search/5321001007?gh_jid=5321001007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:lucidmotors",
 "added": "2026-12-30"
 },
@@ -16686,7 +16686,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://lucidmotors.com/careers/search/5290937007?gh_jid=5290937007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:lucidmotors",
 "added": "2026-12-30"
 },
@@ -16715,7 +16715,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://lucidmotors.com/careers/search/5290923007?gh_jid=5290923007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:lucidmotors",
 "added": "2026-12-30"
 },
@@ -16744,7 +16744,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://lucidmotors.com/careers/search/5290917007?gh_jid=5290917007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:lucidmotors",
 "added": "2026-12-30"
 },
@@ -16773,7 +16773,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://lucidmotors.com/careers/search/5290915007?gh_jid=5290915007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:lucidmotors",
 "added": "2026-12-30"
 },
@@ -16803,7 +16803,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://lucidmotors.com/careers/search/5290904007?gh_jid=5290904007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:lucidmotors",
 "added": "2026-12-30"
 },
@@ -16832,7 +16832,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://lucidmotors.com/careers/search/5290899007?gh_jid=5290899007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:lucidmotors",
 "added": "2026-12-30"
 },
@@ -16861,7 +16861,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://lucidmotors.com/careers/search/5290848007?gh_jid=5290848007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:lucidmotors",
 "added": "2026-12-30"
 },
@@ -16890,7 +16890,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://lucidmotors.com/careers/search/5290844007?gh_jid=5290844007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:lucidmotors",
 "added": "2026-12-30"
 },
@@ -16919,7 +16919,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://lucidmotors.com/careers/search/5290822007?gh_jid=5290822007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:lucidmotors",
 "added": "2026-12-30"
 },
@@ -16948,7 +16948,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://lucidmotors.com/careers/search/5290820007?gh_jid=5290820007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:lucidmotors",
 "added": "2026-12-30"
 },
@@ -16977,7 +16977,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://lucidmotors.com/careers/search/5290815007?gh_jid=5290815007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:lucidmotors",
 "added": "2026-12-30"
 },
@@ -17006,7 +17006,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://lucidmotors.com/careers/search/5290811007?gh_jid=5290811007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:lucidmotors",
 "added": "2026-12-30"
 },
@@ -17035,7 +17035,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://lucidmotors.com/careers/search/5290796007?gh_jid=5290796007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:lucidmotors",
 "added": "2026-12-30"
 },
@@ -17064,7 +17064,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://lucidmotors.com/careers/search/5290790007?gh_jid=5290790007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:lucidmotors",
 "added": "2026-12-30"
 },
@@ -17093,7 +17093,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:lucidmotors",
 "added": "2026-12-30"
 },
@@ -17122,7 +17122,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://lucidmotors.com/careers/search/5290780007?gh_jid=5290780007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:lucidmotors",
 "added": "2026-12-30"
 },
@@ -17151,7 +17151,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:lucidmotors",
 "added": "2026-12-30"
 },
@@ -17180,7 +17180,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://lucidmotors.com/careers/search/5290774007?gh_jid=5290774007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:lucidmotors",
 "added": "2026-12-30"
 },
@@ -17209,7 +17209,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://lucidmotors.com/careers/search/5290762007?gh_jid=5290762007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:lucidmotors",
 "added": "2026-12-30"
 },
@@ -17238,7 +17238,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://lucidmotors.com/careers/search/5290760007?gh_jid=5290760007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:lucidmotors",
 "added": "2026-12-30"
 },
@@ -17268,7 +17268,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://lucidmotors.com/careers/search/5290758007?gh_jid=5290758007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:lucidmotors",
 "added": "2026-12-30"
 },
@@ -17298,7 +17298,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://lucidmotors.com/careers/search/5290756007?gh_jid=5290756007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:lucidmotors",
 "added": "2026-12-30"
 },
@@ -17328,7 +17328,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.lever.co/logrocket/95cf5509-bb8d-4c6e-88e1-181f0c248dde",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "lv:logrocket",
 "added": "2026-12-30"
 },
@@ -17496,7 +17496,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/kairospower/jobs/6123830004",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:kairospower",
 "added": "2026-12-30"
 },
@@ -17525,7 +17525,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/kairospower/jobs/6123676004",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:kairospower",
 "added": "2026-12-30"
 },
@@ -17554,7 +17554,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/kairospower/jobs/6123657004",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:kairospower",
 "added": "2026-12-30"
 },
@@ -17583,7 +17583,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/kairospower/jobs/6123620004",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:kairospower",
 "added": "2026-12-30"
 },
@@ -17613,7 +17613,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/kairospower/jobs/6122803004",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:kairospower",
 "added": "2026-12-30"
 },
@@ -17642,7 +17642,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.jumptrading.com/hr/job?gh_jid=8007788",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:jumptrading",
 "added": "2026-12-30"
 },
@@ -17671,7 +17671,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.jumptrading.com/hr/job?gh_jid=8002998",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:jumptrading",
 "added": "2026-12-30"
 },
@@ -17701,7 +17701,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/jomboymedia/jobs/4478128009",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:jomboymedia",
 "added": "2026-12-30"
 },
@@ -17731,7 +17731,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/jomboymedia/jobs/4478121009",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:jomboymedia",
 "added": "2026-12-30"
 },
@@ -17761,7 +17761,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/jomboymedia/jobs/4478071009",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:jomboymedia",
 "added": "2026-12-30"
 },
@@ -17791,7 +17791,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/jomboymedia/jobs/4478036009",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:jomboymedia",
 "added": "2026-12-30"
 },
@@ -17820,7 +17820,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.ixl.com/company/jobs?gh_jid=8963039002",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:ixllearning",
 "added": "2026-12-30"
 },
@@ -17849,7 +17849,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.smartrecruiters.com/Intuitive/744000169163197",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sr:Intuitive",
 "added": "2026-12-30"
 },
@@ -17878,7 +17878,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.smartrecruiters.com/Intuitive/744000168572679",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sr:Intuitive",
 "added": "2026-12-30"
 },
@@ -17908,7 +17908,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.smartrecruiters.com/Intuitive/744000168325879",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sr:Intuitive",
 "added": "2026-12-30"
 },
@@ -17938,7 +17938,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.smartrecruiters.com/Intuitive/744000168004689",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sr:Intuitive",
 "added": "2026-12-30"
 },
@@ -17968,7 +17968,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.smartrecruiters.com/Intuitive/744000167741019",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sr:Intuitive",
 "added": "2026-12-30"
 },
@@ -17997,7 +17997,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.smartrecruiters.com/Intuitive/744000167342199",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sr:Intuitive",
 "added": "2026-12-30"
 },
@@ -18023,7 +18023,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4962456101",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:imc",
 "added": "2026-12-30"
 },
@@ -18049,7 +18049,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4907430101",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:imc",
 "added": "2026-12-30"
 },
@@ -18075,7 +18075,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4823946101",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:imc",
 "added": "2026-12-30"
 },
@@ -18187,7 +18187,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/hudl/jobs/8487381",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:hudl",
 "added": "2026-12-30"
 },
@@ -18216,7 +18216,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/hearst/jobs/4559880009",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:hearst",
 "added": "2026-12-30"
 },
@@ -18245,7 +18245,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/hearst/jobs/4466478009",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:hearst",
 "added": "2026-12-30"
 },
@@ -18274,7 +18274,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/hearst/jobs/4466388009",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:hearst",
 "added": "2026-12-30"
 },
@@ -18303,7 +18303,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/hearst/jobs/4466385009",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:hearst",
 "added": "2026-12-30"
 },
@@ -18332,7 +18332,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/hearst/jobs/4466367009",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:hearst",
 "added": "2026-12-30"
 },
@@ -18361,7 +18361,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/hearst/jobs/4466334009",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:hearst",
 "added": "2026-12-30"
 },
@@ -18390,7 +18390,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/hearst/jobs/4466175009",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:hearst",
 "added": "2026-12-30"
 },
@@ -18419,7 +18419,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/hearst/jobs/4466174009",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:hearst",
 "added": "2026-12-30"
 },
@@ -18449,7 +18449,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/ginkgobioworks/jobs/5033167007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:ginkgobioworks",
 "added": "2026-12-30"
 },
@@ -18479,7 +18479,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/ginkgobioworks/jobs/5022683007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:ginkgobioworks",
 "added": "2026-12-30"
 },
@@ -18667,7 +18667,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.formlabs.com/job/8517789/apply/?gh_jid=8517789",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:formlabs",
 "added": "2026-12-30"
 },
@@ -18696,7 +18696,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.formlabs.com/job/8488495/apply/?gh_jid=8488495",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:formlabs",
 "added": "2026-12-30"
 },
@@ -18726,7 +18726,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.formlabs.com/job/8474744/apply/?gh_jid=8474744",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:formlabs",
 "added": "2026-12-30"
 },
@@ -18756,7 +18756,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:formlabs",
 "added": "2026-12-30"
 },
@@ -18785,7 +18785,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.formlabs.com/job/8434614/apply/?gh_jid=8434614",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:formlabs",
 "added": "2026-12-30"
 },
@@ -18816,7 +18816,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.formlabs.com/job/8400561/apply/?gh_jid=8400561",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:formlabs",
 "added": "2026-12-30"
 },
@@ -18845,7 +18845,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.formlabs.com/job/8400491/apply/?gh_jid=8400491",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:formlabs",
 "added": "2026-12-30"
 },
@@ -18874,7 +18874,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.formlabs.com/job/8399923/apply/?gh_jid=8399923",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:formlabs",
 "added": "2026-12-30"
 },
@@ -18903,7 +18903,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.formlabs.com/job/8395549/apply/?gh_jid=8395549",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:formlabs",
 "added": "2026-12-30"
 },
@@ -18932,7 +18932,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.formlabs.com/job/8212692/apply/?gh_jid=8212692",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:formlabs",
 "added": "2026-12-30"
 },
@@ -18961,7 +18961,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.formlabs.com/job/8212683/apply/?gh_jid=8212683",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:formlabs",
 "added": "2026-12-30"
 },
@@ -18990,7 +18990,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.formlabs.com/job/8201476/apply/?gh_jid=8201476",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:formlabs",
 "added": "2026-12-30"
 },
@@ -19019,7 +19019,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.formlabs.com/job/8201420/apply/?gh_jid=8201420",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:formlabs",
 "added": "2026-12-30"
 },
@@ -19048,7 +19048,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.formlabs.com/job/8199928/apply/?gh_jid=8199928",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:formlabs",
 "added": "2026-12-30"
 },
@@ -19077,7 +19077,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.formlabs.com/job/8186619/apply/?gh_jid=8186619",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:formlabs",
 "added": "2026-12-30"
 },
@@ -19107,7 +19107,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.formlabs.com/job/8172394/apply/?gh_jid=8172394",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:formlabs",
 "added": "2026-12-30"
 },
@@ -19136,7 +19136,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.formlabs.com/job/8161800/apply/?gh_jid=8161800",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:formlabs",
 "added": "2026-12-30"
 },
@@ -19165,7 +19165,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.formlabs.com/job/8148251/apply/?gh_jid=8148251",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:formlabs",
 "added": "2026-12-30"
 },
@@ -19194,7 +19194,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://boards.greenhouse.io/figma/jobs/6180005004?gh_jid=6180005004",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:figma",
 "added": "2026-12-30"
 },
@@ -19223,7 +19223,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://boards.greenhouse.io/figma/jobs/6143238004?gh_jid=6143238004",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:figma",
 "added": "2026-12-30"
 },
@@ -19253,7 +19253,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4519886009",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:fanaticscollectibles",
 "added": "2026-12-30"
 },
@@ -19281,7 +19281,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4515611009",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:fanaticscollectibles",
 "added": "2026-12-30"
 },
@@ -19310,7 +19310,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4515586009",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:fanaticscollectibles",
 "added": "2026-12-30"
 },
@@ -19339,7 +19339,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507821009",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:fanaticscollectibles",
 "added": "2026-12-30"
 },
@@ -19369,7 +19369,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507819009",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:fanaticscollectibles",
 "added": "2026-12-30"
 },
@@ -19399,7 +19399,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507816009",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:fanaticscollectibles",
 "added": "2026-12-30"
 },
@@ -19429,7 +19429,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507814009",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:fanaticscollectibles",
 "added": "2026-12-30"
 },
@@ -19456,7 +19456,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507802009",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:fanaticscollectibles",
 "added": "2026-12-30"
 },
@@ -19486,7 +19486,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507797009",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:fanaticscollectibles",
 "added": "2026-12-30"
 },
@@ -19516,7 +19516,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507793009",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:fanaticscollectibles",
 "added": "2026-12-30"
 },
@@ -19546,7 +19546,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507789009",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:fanaticscollectibles",
 "added": "2026-12-30"
 },
@@ -19576,7 +19576,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507781009",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:fanaticscollectibles",
 "added": "2026-12-30"
 },
@@ -19605,7 +19605,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507757009",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:fanaticscollectibles",
 "added": "2026-12-30"
 },
@@ -19635,7 +19635,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507753009",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:fanaticscollectibles",
 "added": "2026-12-30"
 },
@@ -19666,7 +19666,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507664009",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:fanaticscollectibles",
 "added": "2026-12-30"
 },
@@ -19696,7 +19696,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507650009",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:fanaticscollectibles",
 "added": "2026-12-30"
 },
@@ -19726,7 +19726,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4505998009",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:fanaticscollectibles",
 "added": "2026-12-30"
 },
@@ -19756,7 +19756,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.smartrecruiters.com/Equinox/744000152423125",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sr:Equinox",
 "added": "2026-12-30"
 },
@@ -19785,7 +19785,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://epicgames.com/careers/jobs/6251540004?gh_jid=6251540004",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:epicgames",
 "added": "2026-12-30"
 },
@@ -19814,7 +19814,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://epicgames.com/careers/jobs/6148799004?gh_jid=6148799004",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:epicgames",
 "added": "2026-12-30"
 },
@@ -19843,7 +19843,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/eightsleep/7a4e9c54-8d46-4577-922a-8f7398b711aa",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:eightsleep",
 "added": "2026-12-30"
 },
@@ -19873,7 +19873,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/eightsleep/27512baf-ad6f-4ad4-87e8-53e32e877d6a",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:eightsleep",
 "added": "2026-12-30"
 },
@@ -19905,7 +19905,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.duolingo.com/jobs/8974266002?gh_jid=8974266002",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:duolingo",
 "added": "2026-12-30"
 },
@@ -19937,7 +19937,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.duolingo.com/jobs/8974248002?gh_jid=8974248002",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:duolingo",
 "added": "2026-12-30"
 },
@@ -19969,7 +19969,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://careers.duolingo.com/jobs/8974212002?gh_jid=8974212002",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:duolingo",
 "added": "2026-12-30"
 },
@@ -19995,7 +19995,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/drweng/jobs/7818540",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:drweng",
 "added": "2026-12-30"
 },
@@ -20023,7 +20023,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.dropbox.com/listing/8509807?gh_jid=8509807",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:dropbox",
 "added": "2026-12-30"
 },
@@ -20052,7 +20052,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8313401",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:doordashusa",
 "added": "2026-12-30"
 },
@@ -20080,7 +20080,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8312381",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:doordashusa",
 "added": "2026-12-30"
 },
@@ -20106,7 +20106,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8274095",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:doordashusa",
 "added": "2026-12-30"
 },
@@ -20132,7 +20132,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8263774",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:doordashusa",
 "added": "2026-12-30"
 },
@@ -20158,7 +20158,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8176863",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:doordashusa",
 "added": "2026-12-30"
 },
@@ -20184,7 +20184,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8171041",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:doordashusa",
 "added": "2026-12-30"
 },
@@ -20297,7 +20297,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8787352002",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:databricks",
 "added": "2026-12-30"
 },
@@ -20325,7 +20325,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.smartrecruiters.com/Continental/744000161815369",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sr:Continental",
 "added": "2026-12-30"
 },
@@ -20353,7 +20353,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.smartrecruiters.com/Continental/744000160211959",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sr:Continental",
 "added": "2026-12-30"
 },
@@ -20382,7 +20382,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.smartrecruiters.com/Continental/744000151602049",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sr:Continental",
 "added": "2026-12-30"
 },
@@ -20411,7 +20411,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.smartrecruiters.com/Continental/744000151462939",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sr:Continental",
 "added": "2026-12-30"
 },
@@ -20440,7 +20440,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:coinbase",
 "added": "2026-12-30"
 },
@@ -20469,7 +20469,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.coinbase.com/careers/positions/8376084?gh_jid=8376084",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:coinbase",
 "added": "2026-12-30"
 },
@@ -20498,7 +20498,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.coinbase.com/careers/positions/8221241?gh_jid=8221241",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:coinbase",
 "added": "2026-12-30"
 },
@@ -20527,7 +20527,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.coinbase.com/careers/positions/8175556?gh_jid=8175556",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:coinbase",
 "added": "2026-12-30"
 },
@@ -20556,7 +20556,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:coinbase",
 "added": "2026-12-30"
 },
@@ -20585,7 +20585,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.coinbase.com/careers/positions/8175447?gh_jid=8175447",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:coinbase",
 "added": "2026-12-30"
 },
@@ -20614,7 +20614,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.coinbase.com/careers/positions/8175432?gh_jid=8175432",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:coinbase",
 "added": "2026-12-30"
 },
@@ -20643,7 +20643,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:coinbase",
 "added": "2026-12-30"
 },
@@ -20672,7 +20672,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.smartrecruiters.com/CityofPhiladelphia/744000169261919",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sr:CityofPhiladelphia",
 "added": "2026-12-30"
 },
@@ -20701,7 +20701,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.smartrecruiters.com/CityofNewYork/3743990017644166",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sr:CityofNewYork",
 "added": "2026-12-30"
 },
@@ -20730,7 +20730,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.smartrecruiters.com/CityofNewYork/3743990017624276",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sr:CityofNewYork",
 "added": "2026-12-30"
 },
@@ -20818,7 +20818,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.calicolabs.com/careers/?gh_jid=8967950002",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:calicolabs",
 "added": "2026-12-30"
 },
@@ -20851,7 +20851,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.calicolabs.com/careers/?gh_jid=8967947002",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:calicolabs",
 "added": "2026-12-30"
 },
@@ -20884,7 +20884,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.calicolabs.com/careers/?gh_jid=8967933002",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:calicolabs",
 "added": "2026-12-30"
 },
@@ -20910,7 +20910,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/benchling/96370d1b-d35e-446b-8e26-dce088860099",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:benchling",
 "added": "2026-12-30"
 },
@@ -20939,7 +20939,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/base-power/fe71e011-a23a-4651-8f8a-9c0fcb5f1f22",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:base-power",
 "added": "2026-12-30"
 },
@@ -20966,7 +20966,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/base-power/fbb553e1-5fb8-49a1-b5a5-9c7dde6b4406",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:base-power",
 "added": "2026-12-30"
 },
@@ -20993,7 +20993,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/base-power/f22cee0e-55d9-42cd-806e-1c1fc7217770",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:base-power",
 "added": "2026-12-30"
 },
@@ -21022,7 +21022,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/base-power/c6228333-5f84-4363-9a3a-fd1dfb8ad1a2",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:base-power",
 "added": "2026-12-30"
 },
@@ -21051,7 +21051,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/base-power/c52ee85f-368f-4fdf-ad6d-b44b5c4a9977",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:base-power",
 "added": "2026-12-30"
 },
@@ -21080,7 +21080,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/base-power/b6b2332e-1226-4575-b2c9-9e5258f2540e",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:base-power",
 "added": "2026-12-30"
 },
@@ -21107,7 +21107,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/base-power/a92c9d93-eac0-4da5-b3f2-edf1eeef146b",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:base-power",
 "added": "2026-12-30"
 },
@@ -21137,7 +21137,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/base-power/a8ee9a66-e90b-42c2-a4a2-28d997c3e8c7",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:base-power",
 "added": "2026-12-30"
 },
@@ -21166,7 +21166,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/base-power/7fce3b16-c132-453b-a836-a3bcbd21abd2",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:base-power",
 "added": "2026-12-30"
 },
@@ -21195,7 +21195,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/base-power/7be0dc29-e42c-4a1f-8512-fd94c13aabf2",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:base-power",
 "added": "2026-12-30"
 },
@@ -21225,7 +21225,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/base-power/7ba325d9-4256-4567-83a4-8dd9c72a0d10",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:base-power",
 "added": "2026-12-30"
 },
@@ -21254,7 +21254,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/base-power/78e16b51-faf1-4c80-93d5-8c3b078195ee",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:base-power",
 "added": "2026-12-30"
 },
@@ -21281,7 +21281,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/base-power/7284737d-7e04-43e0-af1f-858103f64e97",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:base-power",
 "added": "2026-12-30"
 },
@@ -21310,7 +21310,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/base-power/6c56e236-888e-423d-9f68-764bd9a4742d",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:base-power",
 "added": "2026-12-30"
 },
@@ -21339,7 +21339,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/base-power/61f6d0de-3a8e-4c53-90bc-eb5a9f890de9",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:base-power",
 "added": "2026-12-30"
 },
@@ -21368,7 +21368,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/base-power/5edd4bd5-ed18-4bb6-bad4-ab67d95f00bd",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:base-power",
 "added": "2026-12-30"
 },
@@ -21397,7 +21397,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/base-power/5353ea33-57d4-46fa-9a96-e392a3f841bc",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:base-power",
 "added": "2026-12-30"
 },
@@ -21426,7 +21426,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/base-power/21470d4f-c3bd-4e04-a15a-2b45f8fe7b64",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:base-power",
 "added": "2026-12-30"
 },
@@ -21455,7 +21455,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/base-power/0f7fefdb-7218-40c6-893f-859b08fb3935",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:base-power",
 "added": "2026-12-30"
 },
@@ -21482,7 +21482,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.ashbyhq.com/base-power/0594dd17-1291-4802-90fb-14e0d775d2d6",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "ab:base-power",
 "added": "2026-12-30"
 },
@@ -21511,7 +21511,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.smartrecruiters.com/AveryDennison/744000156046639",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sr:AveryDennison",
 "added": "2026-12-30"
 },
@@ -21540,7 +21540,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.smartrecruiters.com/AveryDennison/744000153738779",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sr:AveryDennison",
 "added": "2026-12-30"
 },
@@ -21569,7 +21569,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/astranis/jobs/4718206006",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:astranis",
 "added": "2026-12-30"
 },
@@ -21598,7 +21598,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/astranis/jobs/4715788006",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:astranis",
 "added": "2026-12-30"
 },
@@ -21627,7 +21627,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/astranis/jobs/4705648006",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:astranis",
 "added": "2026-12-30"
 },
@@ -21656,7 +21656,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/astranis/jobs/4705255006",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:astranis",
 "added": "2026-12-30"
 },
@@ -21685,7 +21685,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/astranis/jobs/4705214006",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:astranis",
 "added": "2026-12-30"
 },
@@ -21714,7 +21714,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/astranis/jobs/4704805006",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:astranis",
 "added": "2026-12-30"
 },
@@ -21743,7 +21743,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/astranis/jobs/4704784006",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:astranis",
 "added": "2026-12-30"
 },
@@ -21772,7 +21772,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/astranis/jobs/4704779006",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:astranis",
 "added": "2026-12-30"
 },
@@ -21801,7 +21801,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/astranis/jobs/4704761006",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:astranis",
 "added": "2026-12-30"
 },
@@ -21830,7 +21830,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/astranis/jobs/4704598006",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:astranis",
 "added": "2026-12-30"
 },
@@ -21860,7 +21860,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/astranis/jobs/4704569006",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:astranis",
 "added": "2026-12-30"
 },
@@ -21889,7 +21889,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://boards.greenhouse.io/andurilindustries/jobs/5312278007?gh_jid=5312278007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:andurilindustries",
 "added": "2026-12-30"
 },
@@ -21918,7 +21918,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://boards.greenhouse.io/andurilindustries/jobs/5302147007?gh_jid=5302147007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:andurilindustries",
 "added": "2026-12-30"
 },
@@ -21948,7 +21948,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://boards.greenhouse.io/andurilindustries/jobs/5300647007?gh_jid=5300647007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:andurilindustries",
 "added": "2026-12-30"
 },
@@ -21977,7 +21977,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://boards.greenhouse.io/andurilindustries/jobs/5297134007?gh_jid=5297134007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:andurilindustries",
 "added": "2026-12-30"
 },
@@ -22006,7 +22006,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://boards.greenhouse.io/andurilindustries/jobs/5296825007?gh_jid=5296825007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:andurilindustries",
 "added": "2026-12-30"
 },
@@ -22035,7 +22035,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://boards.greenhouse.io/andurilindustries/jobs/5278662007?gh_jid=5278662007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:andurilindustries",
 "added": "2026-12-30"
 },
@@ -22065,7 +22065,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://boards.greenhouse.io/andurilindustries/jobs/5275848007?gh_jid=5275848007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:andurilindustries",
 "added": "2026-12-30"
 },
@@ -22094,7 +22094,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:andurilindustries",
 "added": "2026-12-30"
 },
@@ -22123,7 +22123,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://boards.greenhouse.io/andurilindustries/jobs/5274037007?gh_jid=5274037007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:andurilindustries",
 "added": "2026-12-30"
 },
@@ -22152,7 +22152,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://boards.greenhouse.io/andurilindustries/jobs/5271826007?gh_jid=5271826007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:andurilindustries",
 "added": "2026-12-30"
 },
@@ -22181,7 +22181,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://boards.greenhouse.io/andurilindustries/jobs/5271672007?gh_jid=5271672007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:andurilindustries",
 "added": "2026-12-30"
 },
@@ -22210,7 +22210,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://boards.greenhouse.io/andurilindustries/jobs/5268752007?gh_jid=5268752007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:andurilindustries",
 "added": "2026-12-30"
 },
@@ -22239,7 +22239,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://boards.greenhouse.io/andurilindustries/jobs/5268736007?gh_jid=5268736007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:andurilindustries",
 "added": "2026-12-30"
 },
@@ -22268,7 +22268,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://boards.greenhouse.io/andurilindustries/jobs/5268689007?gh_jid=5268689007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:andurilindustries",
 "added": "2026-12-30"
 },
@@ -22298,7 +22298,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://boards.greenhouse.io/andurilindustries/jobs/5265158007?gh_jid=5265158007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:andurilindustries",
 "added": "2026-12-30"
 },
@@ -22327,7 +22327,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://boards.greenhouse.io/andurilindustries/jobs/5265097007?gh_jid=5265097007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:andurilindustries",
 "added": "2026-12-30"
 },
@@ -22355,7 +22355,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://boards.greenhouse.io/andurilindustries/jobs/5261735007?gh_jid=5261735007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:andurilindustries",
 "added": "2026-12-30"
 },
@@ -22383,7 +22383,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://boards.greenhouse.io/andurilindustries/jobs/5261731007?gh_jid=5261731007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:andurilindustries",
 "added": "2026-12-30"
 },
@@ -22412,7 +22412,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://boards.greenhouse.io/andurilindustries/jobs/5257709007?gh_jid=5257709007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:andurilindustries",
 "added": "2026-12-30"
 },
@@ -22441,7 +22441,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://boards.greenhouse.io/andurilindustries/jobs/5255593007?gh_jid=5255593007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:andurilindustries",
 "added": "2026-12-30"
 },
@@ -22470,7 +22470,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://boards.greenhouse.io/andurilindustries/jobs/5153218007?gh_jid=5153218007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:andurilindustries",
 "added": "2026-12-30"
 },
@@ -22499,7 +22499,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://boards.greenhouse.io/andurilindustries/jobs/5148101007?gh_jid=5148101007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:andurilindustries",
 "added": "2026-12-30"
 },
@@ -22528,7 +22528,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://boards.greenhouse.io/andurilindustries/jobs/5148079007?gh_jid=5148079007",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:andurilindustries",
 "added": "2026-12-30"
 },
@@ -22582,7 +22582,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://www.akunacapital.com/careers/job/8021481/?gh_jid=8021481",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:akunacapital",
 "added": "2026-12-30"
 },
@@ -22611,7 +22611,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/affirm/jobs/8011590003",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:affirm",
 "added": "2026-12-30"
 },
@@ -22640,7 +22640,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://job-boards.greenhouse.io/affirm/jobs/8011375003",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "gh:affirm",
 "added": "2026-12-30"
 },
@@ -22670,7 +22670,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.smartrecruiters.com/AECOM2/744000169430784",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sr:AECOM2",
 "added": "2026-12-30"
 },
@@ -22699,7 +22699,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.smartrecruiters.com/AECOM2/744000169355199",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sr:AECOM2",
 "added": "2026-12-30"
 },
@@ -22728,7 +22728,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.smartrecruiters.com/AECOM2/744000169274592",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sr:AECOM2",
 "added": "2026-12-30"
 },
@@ -22757,7 +22757,7 @@
 "src": "official",
 "hbcu": 0,
 "url": "https://jobs.smartrecruiters.com/AECOM2/744000168771364",
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "feed": "sr:AECOM2",
 "added": "2026-12-30"
 },
